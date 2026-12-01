@@ -1,7 +1,7 @@
 # 规则名称: China
 # 上游: https://magicrule.pages.dev/data/_shared/artifacts/China_rules_25adbc0394103807.list
-# 规则统计: 10312
-# 更新时间：2026-11-27 21:41:35
+# 规则统计: 10306
+# 更新时间：2026-12-01 18:34:56
 
 DOMAIN,api.blipsandchitz.me
 DOMAIN,client.amplifi.com
@@ -80,8 +80,6 @@ DOMAIN-SUFFIX,123860.com
 DOMAIN-SUFFIX,123912.com
 DOMAIN-SUFFIX,123952.com
 DOMAIN-SUFFIX,123957.com
-DOMAIN-SUFFIX,123juzi.com
-DOMAIN-SUFFIX,123juzi.net
 DOMAIN-SUFFIX,123pan.com
 DOMAIN-SUFFIX,123panpay.com
 DOMAIN-SUFFIX,123u.com
@@ -1274,6 +1272,7 @@ DOMAIN-SUFFIX,chaspark.com
 DOMAIN-SUFFIX,chat.top
 DOMAIN-SUFFIX,chatdrama.net
 DOMAIN-SUFFIX,chatqidian.net
+DOMAIN-SUFFIX,chatterflycdn.com
 DOMAIN-SUFFIX,chatwrite.net
 DOMAIN-SUFFIX,chatxiaoxiang.com
 DOMAIN-SUFFIX,chaz.fun
@@ -2414,6 +2413,7 @@ DOMAIN-SUFFIX,gitcode.com
 DOMAIN-SUFFIX,gitcode.net
 DOMAIN-SUFFIX,gitee.com
 DOMAIN-SUFFIX,gitee.io
+DOMAIN-SUFFIX,giteeusercontent.com
 DOMAIN-SUFFIX,gitv.tv
 DOMAIN-SUFFIX,gk100.com
 DOMAIN-SUFFIX,globrand.com
@@ -5753,6 +5753,7 @@ DOMAIN-SUFFIX,wondercv.com
 DOMAIN-SUFFIX,wonnder.com
 DOMAIN-SUFFIX,wooyun.org
 DOMAIN-SUFFIX,woozooo.com
+DOMAIN-SUFFIX,workbuddy.host
 DOMAIN-SUFFIX,worktile.com
 DOMAIN-SUFFIX,wosaimg.com
 DOMAIN-SUFFIX,woshipm.com
@@ -6515,7 +6516,7 @@ IP-CIDR,101.246.176.0/20,no-resolve
 IP-CIDR,101.248.0.0/15,no-resolve
 IP-CIDR,101.251.0.0/22,no-resolve
 IP-CIDR,101.251.128.0/19,no-resolve
-IP-CIDR,101.251.176.0/22,no-resolve
+IP-CIDR,101.251.176.0/21,no-resolve
 IP-CIDR,101.251.192.0/18,no-resolve
 IP-CIDR,101.251.80.0/20,no-resolve
 IP-CIDR,101.252.0.0/15,no-resolve
@@ -6805,6 +6806,7 @@ IP-CIDR,103.222.32.0/23,no-resolve
 IP-CIDR,103.222.40.0/22,no-resolve
 IP-CIDR,103.223.132.0/22,no-resolve
 IP-CIDR,103.223.144.0/20,no-resolve
+IP-CIDR,103.223.16.0/22,no-resolve
 IP-CIDR,103.224.232.0/22,no-resolve
 IP-CIDR,103.226.57.0/24,no-resolve
 IP-CIDR,103.227.120.0/22,no-resolve
@@ -6915,7 +6917,6 @@ IP-CIDR,103.250.104.0/22,no-resolve
 IP-CIDR,103.250.124.0/22,no-resolve
 IP-CIDR,103.250.192.0/22,no-resolve
 IP-CIDR,103.250.216.0/22,no-resolve
-IP-CIDR,103.250.248.0/22,no-resolve
 IP-CIDR,103.250.32.0/22,no-resolve
 IP-CIDR,103.251.124.0/22,no-resolve
 IP-CIDR,103.251.160.0/22,no-resolve
@@ -8281,8 +8282,6 @@ IP-CIDR,132.232.0.0/16,no-resolve
 IP-CIDR,132.237.134.0/24,no-resolve
 IP-CIDR,133.226.32.0/20,no-resolve
 IP-CIDR,134.175.0.0/16,no-resolve
-IP-CIDR,135.84.80.0/22,no-resolve
-IP-CIDR,136.143.176.0/23,no-resolve
 IP-CIDR,138.252.72.0/23,no-resolve
 IP-CIDR,139.129.0.0/16,no-resolve
 IP-CIDR,139.148.0.0/16,no-resolve
@@ -8494,9 +8493,6 @@ IP-CIDR,163.61.178.0/23,no-resolve
 IP-CIDR,163.61.202.0/23,no-resolve
 IP-CIDR,163.61.214.0/23,no-resolve
 IP-CIDR,165.101.70.0/24,no-resolve
-IP-CIDR,165.173.128.0/23,no-resolve
-IP-CIDR,165.173.174.0/23,no-resolve
-IP-CIDR,165.173.180.0/22,no-resolve
 IP-CIDR,166.111.0.0/16,no-resolve
 IP-CIDR,167.139.0.0/16,no-resolve
 IP-CIDR,167.220.244.0/22,no-resolve
@@ -8670,7 +8666,6 @@ IP-CIDR,198.208.61.0/24,no-resolve
 IP-CIDR,198.208.63.0/24,no-resolve
 IP-CIDR,198.208.67.0/24,no-resolve
 IP-CIDR,199.244.144.0/24,no-resolve
-IP-CIDR,199.67.64.0/23,no-resolve
 IP-CIDR,2.56.255.0/24,no-resolve
 IP-CIDR,2.58.242.0/24,no-resolve
 IP-CIDR,2.59.151.0/24,no-resolve
@@ -10269,7 +10264,6 @@ IP-CIDR,8.164.0.0/14,no-resolve
 IP-CIDR,8.168.0.0/14,no-resolve
 IP-CIDR,8.176.0.0/17,no-resolve
 IP-CIDR,8.176.128.0/19,no-resolve
-IP-CIDR,8.39.54.0/23,no-resolve
 IP-CIDR,81.173.18.0/23,no-resolve
 IP-CIDR,81.173.20.0/22,no-resolve
 IP-CIDR,81.23.208.0/20,no-resolve

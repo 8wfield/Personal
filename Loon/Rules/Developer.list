@@ -1,7 +1,7 @@
 # 规则名称: Developer
 # 上游: https://magicrule.pages.dev/data/_shared/artifacts/Developer_rules_1adf00c0c6256ea5.list
-# 规则统计: 743
-# 更新时间：2026-11-17 19:06:38
+# 规则统计: 752
+# 更新时间：2026-11-28 18:23:53
 
 DOMAIN,amp.akamaized.net
 DOMAIN,android.googlesource.com
@@ -158,6 +158,7 @@ DOMAIN-SUFFIX,buckbuild.com
 DOMAIN-SUFFIX,bugsnag.com
 DOMAIN-SUFFIX,builtwithnix.org
 DOMAIN-SUFFIX,busybox.net
+DOMAIN-SUFFIX,cachix.org
 DOMAIN-SUFFIX,cafe.github.com
 DOMAIN-SUFFIX,calendarserver.org
 DOMAIN-SUFFIX,canonical.com
@@ -195,6 +196,7 @@ DOMAIN-SUFFIX,dart.dev
 DOMAIN-SUFFIX,dartlang.org
 DOMAIN-SUFFIX,dartpad.dev
 DOMAIN-SUFFIX,datalore.io
+DOMAIN-SUFFIX,debian.map.fastlydns.net
 DOMAIN-SUFFIX,debian.org
 DOMAIN-SUFFIX,deno.com
 DOMAIN-SUFFIX,deno.land
@@ -250,6 +252,7 @@ DOMAIN-SUFFIX,fedorapeople.org
 DOMAIN-SUFFIX,fedoraproject.org
 DOMAIN-SUFFIX,ffmpeg.org
 DOMAIN-SUFFIX,fightforux.com
+DOMAIN-SUFFIX,figma.com
 DOMAIN-SUFFIX,filezilla-project.org
 DOMAIN-SUFFIX,firebase.com
 DOMAIN-SUFFIX,firebase.dev
@@ -413,6 +416,7 @@ DOMAIN-SUFFIX,launchpadlibrarian.net
 DOMAIN-SUFFIX,launchpadlibrarian.org
 DOMAIN-SUFFIX,lede-project.org
 DOMAIN-SUFFIX,lfai.foundation
+DOMAIN-SUFFIX,linear.app
 DOMAIN-SUFFIX,linux.org
 DOMAIN-SUFFIX,linuxfoundation.org
 DOMAIN-SUFFIX,linuxfromscratch.org
@@ -472,6 +476,7 @@ DOMAIN-SUFFIX,mynixos.com
 DOMAIN-SUFFIX,myoctocat.com
 DOMAIN-SUFFIX,mysql.com
 DOMAIN-SUFFIX,mystrikingly.com
+DOMAIN-SUFFIX,neon.com
 DOMAIN-SUFFIX,neovim.io
 DOMAIN-SUFFIX,netfilter.org
 DOMAIN-SUFFIX,newpipe.net
@@ -582,6 +587,7 @@ DOMAIN-SUFFIX,registry.gitlab.com
 DOMAIN-SUFFIX,registry.k8s.io
 DOMAIN-SUFFIX,remirepo.net
 DOMAIN-SUFFIX,renderingtoolkit.org
+DOMAIN-SUFFIX,replit.com
 DOMAIN-SUFFIX,repo.new
 DOMAIN-SUFFIX,researchandcare.org
 DOMAIN-SUFFIX,researchkit.cn
@@ -673,6 +679,7 @@ DOMAIN-SUFFIX,timelinestoryteller.com
 DOMAIN-SUFFIX,timestamp.apple.com
 DOMAIN-SUFFIX,tmimgcdn.com
 DOMAIN-SUFFIX,topcoder.com
+DOMAIN-SUFFIX,tortoisegit.org
 DOMAIN-SUFFIX,ubuntu-touch.io
 DOMAIN-SUFFIX,ubuntu.com
 DOMAIN-SUFFIX,ubuntu.net
@@ -688,6 +695,7 @@ DOMAIN-SUFFIX,v8project.org
 DOMAIN-SUFFIX,vagrantcloud.com
 DOMAIN-SUFFIX,vagrantup.com
 DOMAIN-SUFFIX,vaultproject.io
+DOMAIN-SUFFIX,vercel.com
 DOMAIN-SUFFIX,vfsforgit.com
 DOMAIN-SUFFIX,vfsforgit.org
 DOMAIN-SUFFIX,videojs.com
@@ -700,6 +708,7 @@ DOMAIN-SUFFIX,visualstudio.co.uk
 DOMAIN-SUFFIX,visualstudio.com
 DOMAIN-SUFFIX,visualstudio.eu
 DOMAIN-SUFFIX,visualstudio.net
+DOMAIN-SUFFIX,vivox.com
 DOMAIN-SUFFIX,vsassets.io
 DOMAIN-SUFFIX,vscode-cdn.net
 DOMAIN-SUFFIX,vscode-unpkg.net

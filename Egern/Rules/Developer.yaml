@@ -1,7 +1,7 @@
 # 规则名称: Developer
 # 上游: https://magicrule.pages.dev/data/_shared/artifacts/Developer_rules_1adf00c0c6256ea5.list
-# 规则统计: 743
-# 更新时间：2026-11-17 19:06:38
+# 规则统计: 752
+# 更新时间：2026-11-28 18:23:53
 
 domain_set:
   - amp.akamaized.net
@@ -161,6 +161,7 @@ domain_suffix_set:
   - bugsnag.com
   - builtwithnix.org
   - busybox.net
+  - cachix.org
   - cafe.github.com
   - calendarserver.org
   - canonical.com
@@ -198,6 +199,7 @@ domain_suffix_set:
   - dartlang.org
   - dartpad.dev
   - datalore.io
+  - debian.map.fastlydns.net
   - debian.org
   - deno.com
   - deno.land
@@ -253,6 +255,7 @@ domain_suffix_set:
   - fedoraproject.org
   - ffmpeg.org
   - fightforux.com
+  - figma.com
   - filezilla-project.org
   - firebase.com
   - firebase.dev
@@ -416,6 +419,7 @@ domain_suffix_set:
   - launchpadlibrarian.org
   - lede-project.org
   - lfai.foundation
+  - linear.app
   - linux.org
   - linuxfoundation.org
   - linuxfromscratch.org
@@ -475,6 +479,7 @@ domain_suffix_set:
   - myoctocat.com
   - mysql.com
   - mystrikingly.com
+  - neon.com
   - neovim.io
   - netfilter.org
   - newpipe.net
@@ -585,6 +590,7 @@ domain_suffix_set:
   - registry.k8s.io
   - remirepo.net
   - renderingtoolkit.org
+  - replit.com
   - repo.new
   - researchandcare.org
   - researchkit.cn
@@ -676,6 +682,7 @@ domain_suffix_set:
   - timestamp.apple.com
   - tmimgcdn.com
   - topcoder.com
+  - tortoisegit.org
   - ubuntu-touch.io
   - ubuntu.com
   - ubuntu.net
@@ -691,6 +698,7 @@ domain_suffix_set:
   - vagrantcloud.com
   - vagrantup.com
   - vaultproject.io
+  - vercel.com
   - vfsforgit.com
   - vfsforgit.org
   - videojs.com
@@ -703,6 +711,7 @@ domain_suffix_set:
   - visualstudio.com
   - visualstudio.eu
   - visualstudio.net
+  - vivox.com
   - vsassets.io
   - vscode-cdn.net
   - vscode-unpkg.net
