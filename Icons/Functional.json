@@ -1,6 +1,6 @@
 {
   "name": "Functional",
-  "description": "功能类（直连 / 拒绝 / 邮件 / NAS ...） · 81 枚",
+  "description": "功能类（直连 / 拒绝 / 邮件 / NAS ...） · 82 枚",
   "icons": [
     {
       "name": "NAS(1)",
@@ -13,6 +13,10 @@
     {
       "name": "NAS",
       "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/05icon/NAS.png"
+    },
+    {
+      "name": "Proxy",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/05icon/Proxy.png"
     },
     {
       "name": "ad(2)",
