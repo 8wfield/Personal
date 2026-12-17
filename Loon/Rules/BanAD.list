@@ -3,8 +3,8 @@
 # 上游: https://anti-ad.net/surge.txt
 # 上游: https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/reject.txt
 # 上游: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET.list
-# 规则统计: 314064
-# 更新时间：2026-12-17 08:25:29
+# 规则统计: 314062
+# 更新时间：2026-12-17 13:27:42
 
 DOMAIN,1500020991.vodplayer.wxamedia.com
 DOMAIN,1500022744.vodplayer.wxamedia.com
@@ -55190,7 +55190,6 @@ DOMAIN-SUFFIX,click.mkt.grab.com
 DOMAIN-SUFFIX,click.mmosite.com
 DOMAIN-SUFFIX,click.mmotoplay.com
 DOMAIN-SUFFIX,click.moselo.com
-DOMAIN-SUFFIX,click.mz.simba.taobao.com
 DOMAIN-SUFFIX,click.news.vans.com
 DOMAIN-SUFFIX,click.newviralmobistore.com
 DOMAIN-SUFFIX,click.nl.npr.org
@@ -55244,7 +55243,6 @@ DOMAIN-SUFFIX,click.trycaviar.com
 DOMAIN-SUFFIX,click.trycobble.com
 DOMAIN-SUFFIX,click.tumtomom.com
 DOMAIN-SUFFIX,click.tv.repubblica.it
-DOMAIN-SUFFIX,click.tz.simba.taobao.com
 DOMAIN-SUFFIX,click.uber.com
 DOMAIN-SUFFIX,click.udimg.com
 DOMAIN-SUFFIX,click.union.vip.com
