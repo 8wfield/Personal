@@ -1,6 +1,6 @@
 {
   "name": "Flags",
-  "description": "国旗 / 地区 / 地图 · 131 枚",
+  "description": "国旗 / 地区 / 地图 · 134 枚",
   "icons": [
     {
       "name": "AU",
@@ -75,8 +75,20 @@
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/CN.png"
     },
     {
+      "name": "Canada(1)",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Canada(1).png"
+    },
+    {
+      "name": "Canada(2)",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Canada(2).png"
+    },
+    {
       "name": "Canada",
       "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Canada.png"
+    },
+    {
+      "name": "Canada",
+      "url": "https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/01Country/Canada.png"
     },
     {
       "name": "China",
