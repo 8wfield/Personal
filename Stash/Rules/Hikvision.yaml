@@ -1,0 +1,18 @@
+# 规则名称: Hikvision
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 8
+# DOMAIN-SUFFIX: 8
+
+payload:
+- 'DOMAIN-SUFFIX,eziot.com'
+- 'DOMAIN-SUFFIX,ezviz.com'
+- 'DOMAIN-SUFFIX,hik-cloud.com'
+- 'DOMAIN-SUFFIX,hik-express.com'
+- 'DOMAIN-SUFFIX,hikiot.com'
+- 'DOMAIN-SUFFIX,hikmall.com'
+- 'DOMAIN-SUFFIX,hikvision.com'
+- 'DOMAIN-SUFFIX,ys7.com'

@@ -1,0 +1,22 @@
+# 规则名称: LineTV
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/LineTV.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/LineTV.list
+# LICENSE: CC BY-SA 4.0; 未声明许可证
+# 规则统计: 9
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 6
+# USER-AGENT: 1
+# PROCESS-NAME: 1
+
+DOMAIN,d17lx9ucc6k9fc.cloudfront.net
+DOMAIN,d3c7rimkq79yfu.cloudfront.net
+DOMAIN-SUFFIX,chocotv.com.tw
+DOMAIN-SUFFIX,d3c7rimkq79yfu.cloudfront.net
+DOMAIN-SUFFIX,line-cdn.net
+DOMAIN-SUFFIX,line-scdn.net
+DOMAIN-SUFFIX,linetv.tw
+DOMAIN-SUFFIX,profile.line-scdn.net
+USER-AGENT,LINE%20TV*

@@ -1,0 +1,23 @@
+# 规则名称: RTHK
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/RTHK.list
+# LICENSE: 未声明许可证
+# 规则统计: 13
+# DOMAIN: 11
+# DOMAIN-SUFFIX: 2
+
+HOST,rthklive2-lh.akamaihd.net,RTHK
+HOST,rthkradio1-live.akamaized.net,RTHK
+HOST,rthkradio2-live.akamaized.net,RTHK
+HOST,rthkradio3-live.akamaized.net,RTHK
+HOST,rthkradio4-live.akamaized.net,RTHK
+HOST,rthkradio5-live.akamaized.net,RTHK
+HOST,rthkradiocmgrgb-live.akamaized.net,RTHK
+HOST,rthkradiocnrhk-live.akamaized.net,RTHK
+HOST,rthkradiopth-live.akamaized.net,RTHK
+HOST,rthktv31-live.akamaized.net,RTHK
+HOST,rthktv32-live.akamaized.net,RTHK
+HOST-SUFFIX,rthk.hk,RTHK
+HOST-SUFFIX,rthk.org.hk,RTHK

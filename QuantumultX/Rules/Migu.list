@@ -1,0 +1,25 @@
+# 规则名称: Migu
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Migu.list
+# LICENSE: 未声明许可证
+# 规则统计: 15
+# DOMAIN-SUFFIX: 13
+# USER-AGENT: 2
+
+HOST-SUFFIX,12530.com,Migu
+HOST-SUFFIX,cmvideo.cn,Migu
+HOST-SUFFIX,lovev.cn,Migu
+HOST-SUFFIX,lovev.com,Migu
+HOST-SUFFIX,migu.cn,Migu
+HOST-SUFFIX,migucc.cn,Migu
+HOST-SUFFIX,migucdn.cn,Migu
+HOST-SUFFIX,migucloud.com,Migu
+HOST-SUFFIX,migufm.com,Migu
+HOST-SUFFIX,migugk.com,Migu
+HOST-SUFFIX,migutv.com,Migu
+HOST-SUFFIX,miguvideo.com,Migu
+HOST-SUFFIX,miguvideo.com.cn,Migu
+USER-AGENT,%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91,Migu
+USER-AGENT,MiguVideo*,Migu

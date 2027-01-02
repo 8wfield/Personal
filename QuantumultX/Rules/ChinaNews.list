@@ -1,0 +1,18 @@
+# 规则名称: ChinaNews
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ChinaNews.list
+# LICENSE: 未声明许可证
+# 规则统计: 9
+# DOMAIN-SUFFIX: 9
+
+HOST-SUFFIX,chinanews.com,ChinaNews
+HOST-SUFFIX,chinanews.com.cn,ChinaNews
+HOST-SUFFIX,chinaqw.com,ChinaNews
+HOST-SUFFIX,cns.com.cn,ChinaNews
+HOST-SUFFIX,cnsimg.net,ChinaNews
+HOST-SUFFIX,ecns.cn,ChinaNews
+HOST-SUFFIX,inewsweek.cn,ChinaNews
+HOST-SUFFIX,jwview.com,ChinaNews
+HOST-SUFFIX,xinmeng.info,ChinaNews

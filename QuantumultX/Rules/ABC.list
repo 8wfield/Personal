@@ -1,0 +1,22 @@
+# 规则名称: ABC
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/ABC.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ABC.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# 规则统计: 11
+# DOMAIN-SUFFIX: 11
+
+HOST-SUFFIX,95599.cn,ABC
+HOST-SUFFIX,abc-studios.com,ABC
+HOST-SUFFIX,abc.com,ABC
+HOST-SUFFIX,abchina.com,ABC
+HOST-SUFFIX,abcnews.com,ABC
+HOST-SUFFIX,bscabank.com,ABC
+HOST-SUFFIX,edgedatg.com,ABC
+HOST-SUFFIX,go.com,ABC
+HOST-SUFFIX,openaboc.cn,ABC
+HOST-SUFFIX,openaboc.com,ABC
+HOST-SUFFIX,openaboc.com.cn,ABC

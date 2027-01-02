@@ -1,0 +1,12 @@
+# 规则名称: Haskell
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 3
+# DOMAIN-SUFFIX: 3
+
+HOST-SUFFIX,haskell.org,Haskell
+HOST-SUFFIX,haskellstack.org,Haskell
+HOST-SUFFIX,stackage.org,Haskell

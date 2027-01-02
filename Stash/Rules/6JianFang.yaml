@@ -1,0 +1,29 @@
+# 规则名称: 6JianFang
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/6JianFang.list
+# LICENSE: 未声明许可证
+# 规则统计: 19
+# DOMAIN-SUFFIX: 19
+
+payload:
+- 'DOMAIN-SUFFIX,6.cn'
+- 'DOMAIN-SUFFIX,6.com.cn'
+- 'DOMAIN-SUFFIX,6imgcss.cn'
+- 'DOMAIN-SUFFIX,6resource.cn'
+- 'DOMAIN-SUFFIX,6rooms.com'
+- 'DOMAIN-SUFFIX,6static.cn'
+- 'DOMAIN-SUFFIX,6staticcdn.cn'
+- 'DOMAIN-SUFFIX,6webimg.cn'
+- 'DOMAIN-SUFFIX,ccpod.com'
+- 'DOMAIN-SUFFIX,faceroom.cn'
+- 'DOMAIN-SUFFIX,footbig.com'
+- 'DOMAIN-SUFFIX,huanpeng.com'
+- 'DOMAIN-SUFFIX,imgjs6.cn'
+- 'DOMAIN-SUFFIX,luyanhui.com'
+- 'DOMAIN-SUFFIX,sixresource.cn'
+- 'DOMAIN-SUFFIX,sixstatic.cn'
+- 'DOMAIN-SUFFIX,webimgs.cn'
+- 'DOMAIN-SUFFIX,wwwstatic.cn'
+- 'DOMAIN-SUFFIX,xiu123.cn'

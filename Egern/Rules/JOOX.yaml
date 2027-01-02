@@ -1,0 +1,22 @@
+# 规则名称: JOOX
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/JOOX.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/JOOX.list
+# LICENSE: CC BY-SA 4.0; 未声明许可证
+# 规则统计: 4
+# DOMAIN-SUFFIX: 1
+# DOMAIN-KEYWORD: 1
+# USER-AGENT: 2
+# PROCESS-NAME: 1
+
+domain_suffix_set:
+  - joox.com
+
+domain_keyword_set:
+  - jooxweb-api
+
+user_agent_set:
+  - 'JOOX*'
+  - 'WeMusic*'

@@ -1,0 +1,17 @@
+# 规则名称: Picsee
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Picsee.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Picsee.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 6
+# DOMAIN-SUFFIX: 6
+
+DOMAIN-SUFFIX,pics.ee
+DOMAIN-SUFFIX,picsee.co
+DOMAIN-SUFFIX,picsee.pro
+DOMAIN-SUFFIX,pise.pw
+DOMAIN-SUFFIX,pros.ee
+DOMAIN-SUFFIX,pse.is

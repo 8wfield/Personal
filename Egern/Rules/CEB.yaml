@@ -1,0 +1,25 @@
+# 规则名称: CEB
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/CEB.list
+# LICENSE: 未声明许可证
+# 规则统计: 15
+# DOMAIN-SUFFIX: 15
+
+domain_suffix_set:
+  - cebbank.com
+  - ceblease.com
+  - eb-ind.com
+  - ebasset.com
+  - ebchina.com
+  - ebchinaintl.com
+  - ebf.com.cn
+  - ebfcn.com
+  - ebfortune.com
+  - ebscn-am.com
+  - ebscn.com
+  - ebtrust.com
+  - everbright.com
+  - secec.com
+  - sunlife-everbright.com

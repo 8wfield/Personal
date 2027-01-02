@@ -1,0 +1,15 @@
+# 规则名称: SublimeText
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/SublimeText.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/SublimeText.list
+# LICENSE: 未声明许可证
+# 规则统计: 4
+# DOMAIN-SUFFIX: 4
+
+payload:
+- 'DOMAIN-SUFFIX,packagecontrol.io'
+- 'DOMAIN-SUFFIX,sublimehq.com'
+- 'DOMAIN-SUFFIX,sublimemerge.com'
+- 'DOMAIN-SUFFIX,sublimetext.com'

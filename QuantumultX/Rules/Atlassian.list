@@ -1,0 +1,22 @@
+# 规则名称: Atlassian
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Atlassian.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Atlassian.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 11
+# DOMAIN-SUFFIX: 11
+
+HOST-SUFFIX,atl-paas.net,Atlassian
+HOST-SUFFIX,atlassian-dev.net,Atlassian
+HOST-SUFFIX,atlassian.com,Atlassian
+HOST-SUFFIX,atlassian.net,Atlassian
+HOST-SUFFIX,bitbucket.io,Atlassian
+HOST-SUFFIX,bitbucket.org,Atlassian
+HOST-SUFFIX,jira.com,Atlassian
+HOST-SUFFIX,ss-inf.net,Atlassian
+HOST-SUFFIX,statuspage.io,Atlassian
+HOST-SUFFIX,trello.com,Atlassian
+HOST-SUFFIX,trellocdn.com,Atlassian

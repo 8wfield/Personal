@@ -1,0 +1,23 @@
+# 规则名称: QingCloud
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/QingCloud.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 12
+# DOMAIN-SUFFIX: 12
+
+payload:
+- 'DOMAIN-SUFFIX,anybox.com'
+- 'DOMAIN-SUFFIX,frontwize.com'
+- 'DOMAIN-SUFFIX,kubesphere.com.cn'
+- 'DOMAIN-SUFFIX,qingcache.com'
+- 'DOMAIN-SUFFIX,qingcloud.cn'
+- 'DOMAIN-SUFFIX,qingcloud.com'
+- 'DOMAIN-SUFFIX,qingcloud.com.cn'
+- 'DOMAIN-SUFFIX,qingstor.com'
+- 'DOMAIN-SUFFIX,qingstorage.com'
+- 'DOMAIN-SUFFIX,quanxiangyun.com'
+- 'DOMAIN-SUFFIX,routewize.com'
+- 'DOMAIN-SUFFIX,yunify.com'

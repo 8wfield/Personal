@@ -1,0 +1,26 @@
+# 规则名称: HunanTV
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/HunanTV.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 15
+# DOMAIN-SUFFIX: 14
+# USER-AGENT: 1
+
+HOST-SUFFIX,click.hunantv.com,HunanTV
+HOST-SUFFIX,da.hunantv.com,HunanTV
+HOST-SUFFIX,da.mgtv.com,HunanTV
+HOST-SUFFIX,hifuntv.com,HunanTV
+HOST-SUFFIX,hitv.com,HunanTV
+HOST-SUFFIX,hnbntv.com,HunanTV
+HOST-SUFFIX,hunaniptv.com,HunanTV
+HOST-SUFFIX,hunantv.com,HunanTV
+HOST-SUFFIX,imgo.tv,HunanTV
+HOST-SUFFIX,log.hunantv.com,HunanTV
+HOST-SUFFIX,log.v2.hunantv.com,HunanTV
+HOST-SUFFIX,mgtv.com,HunanTV
+HOST-SUFFIX,res.hunantv.com,HunanTV
+HOST-SUFFIX,tazai.com,HunanTV
+USER-AGENT,MGTV*,HunanTV

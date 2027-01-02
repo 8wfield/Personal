@@ -1,0 +1,39 @@
+# 规则名称: DiDi
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/DiDi.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/DiDi.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# 规则统计: 27
+# DOMAIN-SUFFIX: 27
+
+domain_suffix_set:
+  - apptaxi.com.cn
+  - cxyule.com
+  - didi-food.com
+  - didi.cn
+  - didi.xin
+  - didialift.com
+  - didiapp.net.cn
+  - didiaustralia.blog
+  - didichuxing.com
+  - didiglobal.com
+  - didimobility.co.jp
+  - didimobility.com
+  - didiopenapi.com
+  - didipayment.com.cn
+  - didiqiche.com
+  - didistatic.com
+  - diditaxi.com
+  - diditaxi.com.cn
+  - didiwuxian.com
+  - didiyun.com
+  - didiyun.org
+  - didiyunapi.com
+  - hongyibo.com.cn
+  - juyanwenjuan.com
+  - udache.com
+  - xiaojuchefu.cn
+  - xiaojukeji.com

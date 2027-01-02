@@ -1,0 +1,37 @@
+# 规则名称: Stackexchange
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Stackexchange.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Stackexchange.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 25
+# DOMAIN-SUFFIX: 25
+
+payload:
+- 'DOMAIN-SUFFIX,askubuntu.com'
+- 'DOMAIN-SUFFIX,blogoverflow.com'
+- 'DOMAIN-SUFFIX,codeforaliving.io'
+- 'DOMAIN-SUFFIX,mathoverflow.net'
+- 'DOMAIN-SUFFIX,serverfault.com'
+- 'DOMAIN-SUFFIX,sstatic.net'
+- 'DOMAIN-SUFFIX,stackapps.com'
+- 'DOMAIN-SUFFIX,stackauth.com'
+- 'DOMAIN-SUFFIX,stackexchange.com'
+- 'DOMAIN-SUFFIX,stackmod.blog'
+- 'DOMAIN-SUFFIX,stackoverflow.blog'
+- 'DOMAIN-SUFFIX,stackoverflow.co'
+- 'DOMAIN-SUFFIX,stackoverflow.com'
+- 'DOMAIN-SUFFIX,stackoverflow.email'
+- 'DOMAIN-SUFFIX,stackoverflow.help'
+- 'DOMAIN-SUFFIX,stackoverflow.net'
+- 'DOMAIN-SUFFIX,stackoverflowbusiness.com'
+- 'DOMAIN-SUFFIX,stackoverflowcareers.com'
+- 'DOMAIN-SUFFIX,stackoverflowjobs.com'
+- 'DOMAIN-SUFFIX,stackoverflowsolutions.com'
+- 'DOMAIN-SUFFIX,stackoverflowteams.com'
+- 'DOMAIN-SUFFIX,stacksnippets.net'
+- 'DOMAIN-SUFFIX,superuser.com'
+- 'DOMAIN-SUFFIX,tex-talk.net'
+- 'DOMAIN-SUFFIX,thesffblog.com'

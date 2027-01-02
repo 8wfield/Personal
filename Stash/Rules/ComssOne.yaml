@@ -1,0 +1,19 @@
+# 规则名称: ComssOne
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 9
+# DOMAIN-SUFFIX: 9
+
+payload:
+- 'DOMAIN-SUFFIX,comss.club'
+- 'DOMAIN-SUFFIX,comss.info'
+- 'DOMAIN-SUFFIX,comss.me'
+- 'DOMAIN-SUFFIX,comss.net'
+- 'DOMAIN-SUFFIX,comss.news'
+- 'DOMAIN-SUFFIX,comss.one'
+- 'DOMAIN-SUFFIX,comss.online'
+- 'DOMAIN-SUFFIX,comss.org'
+- 'DOMAIN-SUFFIX,comss.ru'

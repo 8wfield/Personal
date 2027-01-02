@@ -1,0 +1,24 @@
+# 规则名称: Pixiv
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Pixiv.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Pixiv.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Pixiv.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# 规则统计: 12
+# DOMAIN-SUFFIX: 12
+
+HOST-SUFFIX,ads-pixiv.net,Pixiv
+HOST-SUFFIX,booth.pm,Pixiv
+HOST-SUFFIX,fanbox.cc,Pixiv
+HOST-SUFFIX,pixiv-recommend.net,Pixiv
+HOST-SUFFIX,pixiv.cat,Pixiv
+HOST-SUFFIX,pixiv.co.jp,Pixiv
+HOST-SUFFIX,pixiv.help,Pixiv
+HOST-SUFFIX,pixiv.me,Pixiv
+HOST-SUFFIX,pixiv.net,Pixiv
+HOST-SUFFIX,pixiv.org,Pixiv
+HOST-SUFFIX,pixivision.net,Pixiv
+HOST-SUFFIX,pximg.net,Pixiv

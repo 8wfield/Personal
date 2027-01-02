@@ -1,0 +1,23 @@
+# 规则名称: GitLab
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Gitlab.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Gitlab.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 8
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 7
+
+domain_set:
+  - gitlab-assets.oss-cn-hongkong.aliyuncs.com
+
+domain_suffix_set:
+  - gitlab-assets.oss-cn-hongkong.aliyuncs.com
+  - gitlab-static.net
+  - gitlab.com
+  - gitlab.io
+  - gitlab.net
+  - gitter-static.net
+  - gitter.im

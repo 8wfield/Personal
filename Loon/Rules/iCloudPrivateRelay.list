@@ -1,0 +1,20 @@
+# 规则名称: iCloudPrivateRelay
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-17 15:29:00
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://ruleset.skk.moe/List/domainset/icloud_private_relay.conf
+# LICENSE: MIT; AGPL-3.0
+# 规则统计: 9
+# DOMAIN: 6
+# DOMAIN-SUFFIX: 3
+
+DOMAIN,canary.mask.apple-dns.net
+DOMAIN,mask-api.icloud.com
+DOMAIN,mask-canary.icloud.com
+DOMAIN,mask-h2.icloud.com
+DOMAIN,mask.apple-dns.net
+DOMAIN,mask.icloud.com
+DOMAIN-SUFFIX,mask-api.icloud.com
+DOMAIN-SUFFIX,mask-h2.icloud.com
+DOMAIN-SUFFIX,mask.icloud.com

@@ -1,0 +1,25 @@
+# 规则名称: GovCN
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Special/Government-CN.list
+# LICENSE: 未声明许可证
+# 规则统计: 16
+# DOMAIN-SUFFIX: 16
+
+HOST-SUFFIX,91huayi.cn,GovCN
+HOST-SUFFIX,91huayi.com,GovCN
+HOST-SUFFIX,91huayi.net,GovCN
+HOST-SUFFIX,gov.cn,GovCN
+HOST-SUFFIX,heart301.cn,GovCN
+HOST-SUFFIX,henancme.net,GovCN
+HOST-SUFFIX,huayi.cn,GovCN
+HOST-SUFFIX,huayiweibo.com,GovCN
+HOST-SUFFIX,huayiyuan.com,GovCN
+HOST-SUFFIX,robot301.net,GovCN
+HOST-SUFFIX,roboticsurg301.net,GovCN
+HOST-SUFFIX,scncrc.com,GovCN
+HOST-SUFFIX,shiyanma.org.cn,GovCN
+HOST-SUFFIX,sqpx.org,GovCN
+HOST-SUFFIX,wsglw.com,GovCN
+HOST-SUFFIX,wsglw.net,GovCN

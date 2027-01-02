@@ -1,0 +1,13 @@
+# 规则名称: CGB
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/CGB.list
+# LICENSE: 未声明许可证
+# 规则统计: 4
+# DOMAIN-SUFFIX: 4
+
+HOST-SUFFIX,95508.com,CGB
+HOST-SUFFIX,cgbchina.cn,CGB
+HOST-SUFFIX,cgbchina.com.cn,CGB
+HOST-SUFFIX,gdb.com.cn,CGB

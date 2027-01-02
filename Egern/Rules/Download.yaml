@@ -1,0 +1,35 @@
+# 规则名称: Download
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Download.list
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Download.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Special/Download.list
+# 上游: https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Download.list
+# LICENSE: CC BY-SA 4.0; 未声明许可证; GPL-3.0
+# 规则统计: 15
+# DOMAIN-SUFFIX: 2
+# DOMAIN-KEYWORD: 5
+# URL-REGEX: 8
+# PROCESS-NAME: 24
+
+domain_suffix_set:
+  - qbittorrent.org
+  - smtp
+
+domain_keyword_set:
+  - aria2
+  - thunder
+  - xlliveud
+  - xunlei
+  - yunpan
+
+url_regex_set:
+  - '(.+.)?(torrent|announce.php?passkey=|tracker|BitTorrent|bt_key|ed2k|find_node|get_peers|info_hash|magnet:|peer_id=|xunlei)(..+)?'
+  - '(.+.|^)(360|so|qihoo|360safe|qhimg|360totalsecurity|yunpan).(cn|com)'
+  - '(.+\.|^)(360|so)\.(cn|com)'
+  - '(.?)(xunlei|sandai|Thunder|XLLiveUD)(.)'
+  - '(Subject|HELO|SMTP)'
+  - '(api|ps|sv|offnavi|newvector|ulog.imap|newloc)(.map|).(baidu|n.shifen).com'
+  - '(torrent|announce.php\?passkey=|tracker|BitTorrent|bt_key|ed2k|find_node|get_peers|info_hash|magnet:|peer_id=)'
+  - 'assets\d+\.xboxlive\.(com|cn)'

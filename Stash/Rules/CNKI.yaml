@@ -1,0 +1,29 @@
+# 规则名称: CNKI
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/CNKI.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 18
+# DOMAIN-SUFFIX: 18
+
+payload:
+- 'DOMAIN-SUFFIX,bbf.org.cn'
+- 'DOMAIN-SUFFIX,bjsbnet.com'
+- 'DOMAIN-SUFFIX,chndoi.cn'
+- 'DOMAIN-SUFFIX,chndoi.com'
+- 'DOMAIN-SUFFIX,chndoi.com.cn'
+- 'DOMAIN-SUFFIX,chndoi.net'
+- 'DOMAIN-SUFFIX,chndoi.org'
+- 'DOMAIN-SUFFIX,cnki.com.cn'
+- 'DOMAIN-SUFFIX,cnki.net'
+- 'DOMAIN-SUFFIX,cnkidoi.cn'
+- 'DOMAIN-SUFFIX,cnkidoi.com'
+- 'DOMAIN-SUFFIX,cnkidoi.net'
+- 'DOMAIN-SUFFIX,cnkidoi.org'
+- 'DOMAIN-SUFFIX,wuxizazhi.cn'
+- 'DOMAIN-SUFFIX,wuxizazhi.com'
+- 'DOMAIN-SUFFIX,wuxizazhi.com.cn'
+- 'DOMAIN-SUFFIX,wuxizazhi.net'
+- 'DOMAIN-SUFFIX,wuxizazhi.net.cn'

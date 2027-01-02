@@ -1,0 +1,34 @@
+# 规则名称: Verizon
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Verizon.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Verizon.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 22
+# DOMAIN-SUFFIX: 22
+
+domain_suffix_set:
+  - advertising.com
+  - flickr.com
+  - flickr.net
+  - oath.cloud
+  - oath.com
+  - ouroath.com
+  - static-verizon.com
+  - staticflickr.com
+  - uplynk.com
+  - verizon.com
+  - verizon.net
+  - verizonbusiness.com
+  - verizonbusinessfios.com
+  - verizondigitalmedia.com
+  - verizonenterprise.com
+  - verizonfios.com
+  - verizonmedia.com
+  - verizonwireless.com
+  - vidible.tv
+  - vzw.com
+  - xo.com
+  - yourdigitalrebatecenter.com

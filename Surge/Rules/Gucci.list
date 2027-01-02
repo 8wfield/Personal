@@ -1,0 +1,18 @@
+# 规则名称: Gucci
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Gucci.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Gucci.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 7
+# DOMAIN-SUFFIX: 7
+
+DOMAIN-SUFFIX,chimeforchange.org
+DOMAIN-SUFFIX,gucci
+DOMAIN-SUFFIX,gucci.cn
+DOMAIN-SUFFIX,gucci.com
+DOMAIN-SUFFIX,guccimuseo.com
+DOMAIN-SUFFIX,guccitimeless.com
+DOMAIN-SUFFIX,regiongold.com

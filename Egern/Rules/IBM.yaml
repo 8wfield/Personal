@@ -1,0 +1,33 @@
+# 规则名称: IBM
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/IBM.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/IBM.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 21
+# DOMAIN-SUFFIX: 21
+
+domain_suffix_set:
+  - appdomain.cloud
+  - bluemix.com
+  - bluemix.net
+  - consul.io
+  - hashicorp.com
+  - ibm
+  - ibm.com
+  - ibm.eu
+  - ibm.net
+  - ibm.us
+  - nic.ibm
+  - nomadproject.io
+  - packer.io
+  - s-bluemix.net
+  - s81c.com
+  - terraform.io
+  - vagrantcloud.com
+  - vagrantup.com
+  - vaultproject.io
+  - weather
+  - weatherchannel

@@ -1,0 +1,13 @@
+# 规则名称: ChengTongWangPan
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ChengTongWangPan.list
+# LICENSE: 未声明许可证
+# 规则统计: 4
+# DOMAIN-SUFFIX: 4
+
+DOMAIN-SUFFIX,ctfile.com
+DOMAIN-SUFFIX,ctfile.net
+DOMAIN-SUFFIX,n802.com
+DOMAIN-SUFFIX,tv002.com

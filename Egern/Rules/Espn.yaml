@@ -1,0 +1,24 @@
+# 规则名称: Espn
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 11
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 8
+
+domain_set:
+  - espn.api.edge.bamgrid.com
+  - espn.hb.omtrdc.net
+  - espndotcom.tt.omtrdc.net
+
+domain_suffix_set:
+  - dtci.co
+  - dtci.technology
+  - espn.co.uk
+  - espn.com
+  - espn.net
+  - espncdn.com
+  - espnqa.com
+  - watchespn.com

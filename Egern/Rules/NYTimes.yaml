@@ -1,0 +1,26 @@
+# 规则名称: NYTimes
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/NYTimes.list
+# LICENSE: 未声明许可证
+# 规则统计: 16
+# DOMAIN-SUFFIX: 16
+
+domain_suffix_set:
+  - d1f1eryiqyjs0r.cloudfront.net
+  - d3lar09xbwlsge.cloudfront.net
+  - d3q1qj9jzsu8nw.cloudfront.net
+  - dc8xl0ndzn2cb.cloudfront.net
+  - nyt.com
+  - nyt.net
+  - nytchina.com
+  - nytcn.me
+  - nytco.com
+  - nyti.ms
+  - nytimes.com
+  - nytimg.com
+  - nytlog.com
+  - nytstyle.com
+  - timestalks.com
+  - tynt.com

@@ -1,0 +1,15 @@
+# 规则名称: HuluJP
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-27 11:50:41
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/HuluJapan.list
+# LICENSE: CC BY-SA 4.0
+# 规则统计: 6
+# DOMAIN-SUFFIX: 6
+
+HOST-SUFFIX,happyon.jp,HuluJP
+HOST-SUFFIX,hjholdings.jp,HuluJP
+HOST-SUFFIX,hulu.jp,HuluJP
+HOST-SUFFIX,prod.hjholdings.tv,HuluJP
+HOST-SUFFIX,streaks.jp,HuluJP
+HOST-SUFFIX,yb.uncn.jp,HuluJP

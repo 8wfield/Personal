@@ -1,0 +1,15 @@
+# 规则名称: XiamiMusic
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/XiamiMusic.list
+# LICENSE: 未声明许可证
+# 规则统计: 5
+# DOMAIN-SUFFIX: 3
+# USER-AGENT: 2
+
+DOMAIN-SUFFIX,xiami.com
+DOMAIN-SUFFIX,xiami.fm
+DOMAIN-SUFFIX,xiami.net
+USER-AGENT,walkman*
+USER-AGENT,xiami*

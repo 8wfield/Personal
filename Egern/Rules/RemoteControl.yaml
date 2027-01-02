@@ -1,0 +1,21 @@
+# 规则名称: RemoteControl
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 8
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 6
+
+domain_set:
+  - client-teamviewer-com.trafficmanager.net
+  - teamviewer.com.cdn.cloudflare.net
+
+domain_suffix_set:
+  - anydesk.com
+  - nomachine.com
+  - rustdesk.com
+  - teamviewer.cn
+  - teamviewer.com
+  - teamviewer.us

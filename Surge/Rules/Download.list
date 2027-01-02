@@ -1,0 +1,30 @@
+# 规则名称: Download
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Download.list
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Download.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Special/Download.list
+# 上游: https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Download.list
+# LICENSE: CC BY-SA 4.0; 未声明许可证; GPL-3.0
+# 规则统计: 15
+# DOMAIN-SUFFIX: 2
+# DOMAIN-KEYWORD: 5
+# URL-REGEX: 8
+# PROCESS-NAME: 24
+
+DOMAIN-KEYWORD,aria2
+DOMAIN-KEYWORD,thunder
+DOMAIN-KEYWORD,xlliveud
+DOMAIN-KEYWORD,xunlei
+DOMAIN-KEYWORD,yunpan
+DOMAIN-SUFFIX,qbittorrent.org
+DOMAIN-SUFFIX,smtp
+URL-REGEX,(.+.)?(torrent|announce.php?passkey=|tracker|BitTorrent|bt_key|ed2k|find_node|get_peers|info_hash|magnet:|peer_id=|xunlei)(..+)?
+URL-REGEX,(.+.|^)(360|so|qihoo|360safe|qhimg|360totalsecurity|yunpan).(cn|com)
+URL-REGEX,(.+\.|^)(360|so)\.(cn|com)
+URL-REGEX,(.?)(xunlei|sandai|Thunder|XLLiveUD)(.)
+URL-REGEX,(Subject|HELO|SMTP)
+URL-REGEX,(api|ps|sv|offnavi|newvector|ulog.imap|newloc)(.map|).(baidu|n.shifen).com
+URL-REGEX,(torrent|announce.php\?passkey=|tracker|BitTorrent|bt_key|ed2k|find_node|get_peers|info_hash|magnet:|peer_id=)
+URL-REGEX,assets\d+\.xboxlive\.(com|cn)

@@ -1,0 +1,24 @@
+# 规则名称: Hupu
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Hupu.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 13
+# DOMAIN-SUFFIX: 13
+
+domain_suffix_set:
+  - afpchinesesports.com
+  - goalhi.cn
+  - hellof1.com
+  - hoopchina.com
+  - hoopchina.com.cn
+  - hupu.com
+  - hupu.gg
+  - hupu.io
+  - hupucdn.com
+  - hupujrs.com
+  - shihuo.cn
+  - shihuocdn.cn
+  - vwanjia.com

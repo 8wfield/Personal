@@ -1,0 +1,18 @@
+# 规则名称: TheGuardian
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 9
+# DOMAIN-SUFFIX: 9
+
+HOST-SUFFIX,dev-guardianapis.com,TheGuardian
+HOST-SUFFIX,dev-theguardian.com,TheGuardian
+HOST-SUFFIX,gu-web.net,TheGuardian
+HOST-SUFFIX,guardianapis.com,TheGuardian
+HOST-SUFFIX,guardianapps.co.uk,TheGuardian
+HOST-SUFFIX,guim.co.uk,TheGuardian
+HOST-SUFFIX,guimcode.co.uk,TheGuardian
+HOST-SUFFIX,theguardian.com,TheGuardian
+HOST-SUFFIX,theguardiandns.com,TheGuardian

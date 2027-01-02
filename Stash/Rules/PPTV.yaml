@@ -1,0 +1,31 @@
+# 规则名称: PPTV
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/PPTVPPLive.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/PPTV.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# 规则统计: 19
+# DOMAIN-SUFFIX: 19
+
+payload:
+- 'DOMAIN-SUFFIX,bkrent.cn'
+- 'DOMAIN-SUFFIX,g1d.net'
+- 'DOMAIN-SUFFIX,iptv.com.cn'
+- 'DOMAIN-SUFFIX,jiwunote.com.cn'
+- 'DOMAIN-SUFFIX,kidkk.cn'
+- 'DOMAIN-SUFFIX,kidpp.cn'
+- 'DOMAIN-SUFFIX,kidsn.cn'
+- 'DOMAIN-SUFFIX,kidyy.cn'
+- 'DOMAIN-SUFFIX,pplive.cn'
+- 'DOMAIN-SUFFIX,pplive.com'
+- 'DOMAIN-SUFFIX,pplive.com.cn'
+- 'DOMAIN-SUFFIX,pplive.net'
+- 'DOMAIN-SUFFIX,pptv.com'
+- 'DOMAIN-SUFFIX,pptvdata.com'
+- 'DOMAIN-SUFFIX,pptvimg.com'
+- 'DOMAIN-SUFFIX,pptvnet.com'
+- 'DOMAIN-SUFFIX,pptvyun.com'
+- 'DOMAIN-SUFFIX,snrent.cn'
+- 'DOMAIN-SUFFIX,synacast.com'

@@ -1,0 +1,19 @@
+# 规则名称: Osu
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 9
+# DOMAIN: 9
+
+payload:
+- 'DOMAIN,a.ppy.sh'
+- 'DOMAIN,assets.ppy.sh'
+- 'DOMAIN,c.ppy.sh'
+- 'DOMAIN,lazer.ppy.sh'
+- 'DOMAIN,m1.ppy.sh'
+- 'DOMAIN,notify.ppy.sh'
+- 'DOMAIN,osu.ppy.sh'
+- 'DOMAIN,sentry.ppy.sh'
+- 'DOMAIN,spectator.ppy.sh'

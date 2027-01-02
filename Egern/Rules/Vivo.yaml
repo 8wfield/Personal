@@ -1,0 +1,28 @@
+# 规则名称: Vivo
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Vivo.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 17
+# DOMAIN-SUFFIX: 17
+
+domain_suffix_set:
+  - bbk.com
+  - bbktel.com.cn
+  - blueos.com.cn
+  - budingscan.com
+  - funtouchos.com
+  - gdbbk.com
+  - iqoo.com
+  - vivo.cn
+  - vivo.com
+  - vivo.com.cn
+  - vivo.xyz
+  - vivoglobal.com
+  - vivosjpt.com
+  - vivotc.com
+  - vmic.xyz
+  - vsearch.club
+  - vvstc.com

@@ -1,0 +1,39 @@
+# 规则名称: OneDrive
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-27 11:50:41
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/OneDrive.list
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/OneDrive.yaml
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/OneDrive.list
+# LICENSE: MIT; CC BY-SA 4.0
+# 规则统计: 22
+# DOMAIN-SUFFIX: 19
+# DOMAIN-KEYWORD: 3
+# PROCESS-NAME: 2
+
+domain_suffix_set:
+  - 1drv.com
+  - 1drv.ms
+  - livefilestore.com
+  - microsoftpersonalcontent.com
+  - oneclient.sfx.ms
+  - onedrive.co
+  - onedrive.co.uk
+  - onedrive.com
+  - onedrive.eu
+  - onedrive.live.com
+  - onedrive.net
+  - onedrive.org
+  - photos.live.com
+  - sharepoint.com
+  - sharepointonline.com
+  - skydrive.wns.windows.com
+  - spoprod-a.akamaihd.net
+  - storage.live.com
+  - storage.msn.com
+
+domain_keyword_set:
+  - 1drv
+  - onedrive
+  - skydrive

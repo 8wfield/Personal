@@ -1,0 +1,44 @@
+# 规则名称: EastMoney
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/EastMoney.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 33
+# DOMAIN-SUFFIX: 33
+
+domain_suffix_set:
+  - 1234567.com.cn
+  - 18.cn
+  - 18.com.cn
+  - 95021.com
+  - caifutong.com.cn
+  - caimi.cn
+  - caimi.com.cn
+  - dfcfs.cn
+  - dfcfs.com
+  - dfcfw.com
+  - dingqibao.cn
+  - dingqibao.com
+  - dingqibao.com.cn
+  - dongfanglicaishi.com
+  - eastmoney.com
+  - eastmoneyfutures.com
+  - emsec.hk
+  - guba.com.cn
+  - haitunzhibo.com
+  - huoqibao.cn
+  - huoqibao.com
+  - huoqibao.com.cn
+  - langke.tv
+  - samacn.org.cn
+  - tiantianfunds.cn
+  - txjhqh.com
+  - uufund.cn
+  - uufund.com
+  - xzsec.com
+  - zhaiba.com
+  - zhongcaisuo.cn
+  - zhongcaisuo.com
+  - zhongcaisuo.com.cn

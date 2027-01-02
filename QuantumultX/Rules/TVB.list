@@ -1,0 +1,34 @@
+# 规则名称: TVB
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/TVB.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 22
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 18
+# USER-AGENT: 2
+
+HOST,bcbolt446c5271-a.akamaihd.net,TVB
+HOST,edge.api.brightcove.com,TVB
+HOST-SUFFIX,bigbigchannel.com.hk,TVB
+HOST-SUFFIX,bigbigshop.com,TVB
+HOST-SUFFIX,content.jwplatform.com,TVB
+HOST-SUFFIX,encoretvb.com,TVB
+HOST-SUFFIX,mytvsuper.com,TVB
+HOST-SUFFIX,mytvsuperlimited.hb.omtrdc.net,TVB
+HOST-SUFFIX,mytvsuperlimited.sc.omtrdc.net,TVB
+HOST-SUFFIX,neigbuy.com,TVB
+HOST-SUFFIX,tvb.com,TVB
+HOST-SUFFIX,tvb.com.au,TVB
+HOST-SUFFIX,tvbanywhere.com,TVB
+HOST-SUFFIX,tvbanywhere.com.sg,TVB
+HOST-SUFFIX,tvbc.com.cn,TVB
+HOST-SUFFIX,tvbeventpower.com.hk,TVB
+HOST-SUFFIX,tvbusa.com,TVB
+HOST-SUFFIX,tvbweekly.com,TVB
+HOST-SUFFIX,tvmedia.net.au,TVB
+HOST-SUFFIX,videos-f.jwpsrv.com,TVB
+USER-AGENT,encoreTVB*,TVB
+USER-AGENT,mytv*,TVB

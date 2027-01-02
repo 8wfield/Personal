@@ -1,0 +1,34 @@
+# 规则名称: Dynu
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Dynu.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Dynu.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 23
+# DOMAIN-SUFFIX: 23
+
+HOST-SUFFIX,1cooldns.com,Dynu
+HOST-SUFFIX,4cloud.click,Dynu
+HOST-SUFFIX,accesscam.org,Dynu
+HOST-SUFFIX,bumbleshrimp.com,Dynu
+HOST-SUFFIX,camdvr.org,Dynu
+HOST-SUFFIX,casacam.net,Dynu
+HOST-SUFFIX,ddnsfree.com,Dynu
+HOST-SUFFIX,ddnsgeek.com,Dynu
+HOST-SUFFIX,ddnsguru.com,Dynu
+HOST-SUFFIX,dynu.com,Dynu
+HOST-SUFFIX,dynu.net,Dynu
+HOST-SUFFIX,dynuddns.com,Dynu
+HOST-SUFFIX,dynuddns.net,Dynu
+HOST-SUFFIX,freeddns.org,Dynu
+HOST-SUFFIX,giize.com,Dynu
+HOST-SUFFIX,gleeze.com,Dynu
+HOST-SUFFIX,kozow.com,Dynu
+HOST-SUFFIX,loseyourip.com,Dynu
+HOST-SUFFIX,mysynology.net,Dynu
+HOST-SUFFIX,mywire.org,Dynu
+HOST-SUFFIX,ooguy.com,Dynu
+HOST-SUFFIX,theworkpc.com,Dynu
+HOST-SUFFIX,webredirect.org,Dynu

@@ -1,0 +1,24 @@
+# 规则名称: Logitech
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Logitech.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Logitech.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 13
+# DOMAIN-SUFFIX: 13
+
+HOST-SUFFIX,logi.com,Logitech
+HOST-SUFFIX,logicool.co.jp,Logitech
+HOST-SUFFIX,logicoolg.com,Logitech
+HOST-SUFFIX,logitech.biz,Logitech
+HOST-SUFFIX,logitech.com,Logitech
+HOST-SUFFIX,logitech.com.cn,Logitech
+HOST-SUFFIX,logitech.fr,Logitech
+HOST-SUFFIX,logitech.io,Logitech
+HOST-SUFFIX,logitechg.com,Logitech
+HOST-SUFFIX,logitechg.com.cn,Logitech
+HOST-SUFFIX,logitechg.fr,Logitech
+HOST-SUFFIX,logitechio.com.cn,Logitech
+HOST-SUFFIX,worldsfastestgamer.net,Logitech

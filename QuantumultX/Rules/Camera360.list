@@ -1,0 +1,17 @@
+# 规则名称: Camera360
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Camera360.list
+# LICENSE: 未声明许可证
+# 规则统计: 8
+# DOMAIN-SUFFIX: 8
+
+HOST-SUFFIX,360in.com,Camera360
+HOST-SUFFIX,52photo.com,Camera360
+HOST-SUFFIX,c360dn.com,Camera360
+HOST-SUFFIX,camera360.com,Camera360
+HOST-SUFFIX,saladvideo.com,Camera360
+HOST-SUFFIX,yipai.info,Camera360
+HOST-SUFFIX,yipai360.com,Camera360
+HOST-SUFFIX,ypjc.cloud,Camera360

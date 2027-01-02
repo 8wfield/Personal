@@ -1,0 +1,21 @@
+# 规则名称: HanYi
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/HanYi.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 10
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 8
+
+HOST,hellofontpreview.oss-cn-beijing.aliyuncs.com,HanYi
+HOST,hellowebfonts.oss-cn-beijing.aliyuncs.com,HanYi
+HOST-SUFFIX,fontstar.com.cn,HanYi
+HOST-SUFFIX,fontstudio.cn,HanYi
+HOST-SUFFIX,hanyi.com,HanYi
+HOST-SUFFIX,hanyi.com.cn,HanYi
+HOST-SUFFIX,hellofont.cn,HanYi
+HOST-SUFFIX,hellowebfont.com,HanYi
+HOST-SUFFIX,ifont.cn,HanYi
+HOST-SUFFIX,joytype.com,HanYi

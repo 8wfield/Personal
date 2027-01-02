@@ -1,0 +1,13 @@
+# 规则名称: Dubox
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Dubox.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Dubox.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Dubox.list
+# LICENSE: CC BY-SA 4.0; 未声明许可证
+# 规则统计: 2
+# DOMAIN-SUFFIX: 2
+
+HOST-SUFFIX,dubox.com,Dubox
+HOST-SUFFIX,duboxcdn.com,Dubox

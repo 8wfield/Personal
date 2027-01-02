@@ -1,0 +1,21 @@
+# 规则名称: AndroidDownload
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 11
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 10
+
+HOST,apkmirror.disqus.com,AndroidDownload
+HOST-SUFFIX,apkcombo.com,AndroidDownload
+HOST-SUFFIX,apkmirror.com,AndroidDownload
+HOST-SUFFIX,apkpure.com,AndroidDownload
+HOST-SUFFIX,apkpure.net,AndroidDownload
+HOST-SUFFIX,apkpures.xyz,AndroidDownload
+HOST-SUFFIX,cdnpure.com,AndroidDownload
+HOST-SUFFIX,pureapk.com,AndroidDownload
+HOST-SUFFIX,uptodown.com,AndroidDownload
+HOST-SUFFIX,utdstc.com,AndroidDownload
+HOST-SUFFIX,winudf.com,AndroidDownload

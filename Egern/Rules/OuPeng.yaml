@@ -1,0 +1,19 @@
+# 规则名称: OuPeng
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/OuPeng.list
+# LICENSE: 未声明许可证
+# 规则统计: 9
+# DOMAIN-SUFFIX: 9
+
+domain_suffix_set:
+  - adbxb.cn
+  - adbxb.com
+  - opfed.com
+  - opthink.cn
+  - oupeng.com
+  - oupeng.net.cn
+  - oupeng9.com
+  - oupengcloud.cn
+  - oupengcloud.net

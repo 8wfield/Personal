@@ -1,0 +1,47 @@
+# 规则名称: Discord
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Discord.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Discord.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Discord.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# 规则统计: 31
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 29
+
+domain_set:
+  - discord-attachments-uploads-prd.storage.googleapis.com
+  - hammerandchisel.ssl.zendesk.com
+
+domain_suffix_set:
+  - airhorn.solutions
+  - airhornbot.com
+  - bigbeans.solutions
+  - dis.gd
+  - discord-activities.com
+  - discord-attachments-uploads-prd.storage.googleapis.com
+  - discord.co
+  - discord.com
+  - discord.design
+  - discord.dev
+  - discord.gg
+  - discord.gift
+  - discord.gifts
+  - discord.media
+  - discord.new
+  - discord.store
+  - discord.tools
+  - discordactivities.com
+  - discordapp.com
+  - discordapp.io
+  - discordapp.net
+  - discordapp.page.link
+  - discordcdn.com
+  - discordmerch.com
+  - discordpartygames.com
+  - discordsays.com
+  - discordstatus.com
+  - hammerandchisel.ssl.zendesk.com
+  - watchanimeattheoffice.com

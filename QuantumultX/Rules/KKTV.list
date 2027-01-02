@@ -1,0 +1,16 @@
+# 规则名称: KKTV
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-27 11:50:41
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/KKTV.list
+# LICENSE: MIT; CC BY-SA 4.0
+# 规则统计: 5
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
+
+HOST,kktv-theater.kk.stream,KKTV
+HOST,theater-kktv.cdn.hinet.net,KKTV
+HOST-SUFFIX,kktv.com.tw,KKTV
+HOST-SUFFIX,kktv.me,KKTV
+HOST-SUFFIX,theater-kktv.cdn.hinet.net,KKTV

@@ -1,0 +1,23 @@
+# 规则名称: ShenMa
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ShenMa.list
+# LICENSE: 未声明许可证
+# 规则统计: 13
+# DOMAIN-SUFFIX: 13
+
+payload:
+- 'DOMAIN-SUFFIX,shenma-inc.com'
+- 'DOMAIN-SUFFIX,sm.cn'
+- 'DOMAIN-SUFFIX,smapi.cn'
+- 'DOMAIN-SUFFIX,uczzd.cn'
+- 'DOMAIN-SUFFIX,uczzd.com'
+- 'DOMAIN-SUFFIX,uczzd.com.cn'
+- 'DOMAIN-SUFFIX,uczzd.net'
+- 'DOMAIN-SUFFIX,xiaoshuo1-sm.com'
+- 'DOMAIN-SUFFIX,xiaoshuo2-sm.com'
+- 'DOMAIN-SUFFIX,xiaoshuo3-sm.com'
+- 'DOMAIN-SUFFIX,xiaoshuo4-sm.com'
+- 'DOMAIN-SUFFIX,xiaoshuo5-sm.com'
+- 'DOMAIN-SUFFIX,yisou.com'

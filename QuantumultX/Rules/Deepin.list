@@ -1,0 +1,26 @@
+# 规则名称: Deepin
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Deepin.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 16
+# DOMAIN-SUFFIX: 16
+
+HOST-SUFFIX,51changxie.com,Deepin
+HOST-SUFFIX,51jianxie.cn,Deepin
+HOST-SUFFIX,91changxie.com,Deepin
+HOST-SUFFIX,changxie.com,Deepin
+HOST-SUFFIX,chinauos.com,Deepin
+HOST-SUFFIX,deepin.cn,Deepin
+HOST-SUFFIX,deepin.com,Deepin
+HOST-SUFFIX,deepin.io,Deepin
+HOST-SUFFIX,deepin.org,Deepin
+HOST-SUFFIX,deepin.org.cn,Deepin
+HOST-SUFFIX,linglong.dev,Deepin
+HOST-SUFFIX,linglong.space,Deepin
+HOST-SUFFIX,linyaps.org.cn,Deepin
+HOST-SUFFIX,sndu.cn,Deepin
+HOST-SUFFIX,uniontech.cn,Deepin
+HOST-SUFFIX,uniontech.com,Deepin

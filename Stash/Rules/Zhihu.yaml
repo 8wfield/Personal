@@ -1,0 +1,16 @@
+# 规则名称: Zhihu
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 6
+# DOMAIN-SUFFIX: 6
+
+payload:
+- 'DOMAIN-SUFFIX,crash2.zhihu.com'
+- 'DOMAIN-SUFFIX,laiyagushi.com'
+- 'DOMAIN-SUFFIX,vzuu.com'
+- 'DOMAIN-SUFFIX,zhihu-web-analytics.zhihu.com'
+- 'DOMAIN-SUFFIX,zhihu.com'
+- 'DOMAIN-SUFFIX,zhimg.com'

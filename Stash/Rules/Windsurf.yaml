@@ -1,0 +1,14 @@
+# 规则名称: Windsurf
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 4
+# DOMAIN-SUFFIX: 4
+
+payload:
+- 'DOMAIN-SUFFIX,codeium.com'
+- 'DOMAIN-SUFFIX,codeiumdata.com'
+- 'DOMAIN-SUFFIX,windsurf.build'
+- 'DOMAIN-SUFFIX,windsurf.com'

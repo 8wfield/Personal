@@ -1,0 +1,19 @@
+# 规则名称: MicrosoftPKI
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 6
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 1
+
+domain_set:
+  - crl.microsoft.com
+  - mscrl.microsoft.com
+  - ocsp.microsoft.com
+  - oneocsp.microsoft.com
+  - www.microsoft.com
+
+domain_suffix_set:
+  - msocsp.com

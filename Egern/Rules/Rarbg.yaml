@@ -1,0 +1,33 @@
+# 规则名称: Rarbg
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Rarbg.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Rarbg.list
+# LICENSE: 未声明许可证
+# 规则统计: 22
+# DOMAIN-SUFFIX: 22
+
+domain_suffix_set:
+  - dyncdn.me
+  - proxyrarbg.org
+  - rarbg.bypassed.org
+  - rarbg.is
+  - rarbg.link
+  - rarbg.me
+  - rarbg.to
+  - rarbg.unblocked.vc
+  - rarbgaccess.org
+  - rarbgaccessed.org
+  - rarbgget.org
+  - rarbggo.org
+  - rarbgmirror.com
+  - rarbgmirror.org
+  - rarbgmirror.xyz
+  - rarbgproxy.org
+  - rarbgprx.org
+  - rarbgs.com
+  - rarbgto.org
+  - rarbgunblock.com
+  - rarbgunblock.org
+  - rarbgway.org

@@ -1,0 +1,30 @@
+# 规则名称: 51Job
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/51Job.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 19
+# DOMAIN-SUFFIX: 19
+
+domain_suffix_set:
+  - 51hr.com
+  - 51ideal.com
+  - 51jingying.com
+  - 51job.com
+  - 51jobcdn.com
+  - 51laiqiang.com
+  - 51mdd.com
+  - 51miduoduo.com
+  - coolping.com
+  - correlation-one.cn
+  - ibmcampus.com
+  - maketion.com
+  - myyjs.com
+  - wuyoudagong.com
+  - xinghua.org.cn
+  - yingjiesheng.com
+  - yingjiesheng.net
+  - yingjiesheng.org
+  - zhiding.com.cn

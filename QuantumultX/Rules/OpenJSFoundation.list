@@ -1,0 +1,23 @@
+# 规则名称: OpenJSFoundation
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 13
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 11
+
+HOST,amp.akamaized.net,OpenJSFoundation
+HOST,cdn.ampproject.org,OpenJSFoundation
+HOST-SUFFIX,amp.dev,OpenJSFoundation
+HOST-SUFFIX,ampproject.com,OpenJSFoundation
+HOST-SUFFIX,ampproject.net,OpenJSFoundation
+HOST-SUFFIX,ampproject.org,OpenJSFoundation
+HOST-SUFFIX,electronjs.org,OpenJSFoundation
+HOST-SUFFIX,jquery.com,OpenJSFoundation
+HOST-SUFFIX,jquerymobile.com,OpenJSFoundation
+HOST-SUFFIX,jqueryui.com,OpenJSFoundation
+HOST-SUFFIX,mochajs.org,OpenJSFoundation
+HOST-SUFFIX,nodejs.org,OpenJSFoundation
+HOST-SUFFIX,openjsf.org,OpenJSFoundation

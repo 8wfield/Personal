@@ -1,0 +1,23 @@
+# 规则名称: ZDNS
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ZDNS.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 12
+# DOMAIN-SUFFIX: 12
+
+payload:
+- 'DOMAIN-SUFFIX,zcmbc.com.cn'
+- 'DOMAIN-SUFFIX,zdns.cn'
+- 'DOMAIN-SUFFIX,zdns.net.cn'
+- 'DOMAIN-SUFFIX,zdns.org.cn'
+- 'DOMAIN-SUFFIX,zdnscloud.biz'
+- 'DOMAIN-SUFFIX,zdnscloud.cn'
+- 'DOMAIN-SUFFIX,zdnscloud.com'
+- 'DOMAIN-SUFFIX,zdnscloud.com.cn'
+- 'DOMAIN-SUFFIX,zdnscloud.info'
+- 'DOMAIN-SUFFIX,zdnscloud.net'
+- 'DOMAIN-SUFFIX,zdnscloud.net.cn'
+- 'DOMAIN-SUFFIX,zdnscloud.org.cn'

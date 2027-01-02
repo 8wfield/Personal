@@ -1,0 +1,24 @@
+# 规则名称: DiLianWangLuo
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/DiLianWangLuo.list
+# LICENSE: 未声明许可证
+# 规则统计: 14
+# DOMAIN-SUFFIX: 14
+
+payload:
+- 'DOMAIN-SUFFIX,acadn.cn'
+- 'DOMAIN-SUFFIX,acadn.com'
+- 'DOMAIN-SUFFIX,bbbcdns.com'
+- 'DOMAIN-SUFFIX,dlgslb.cn'
+- 'DOMAIN-SUFFIX,dlgslb.net'
+- 'DOMAIN-SUFFIX,dwion.com'
+- 'DOMAIN-SUFFIX,fastcdn.com'
+- 'DOMAIN-SUFFIX,fastcdn.com.cn'
+- 'DOMAIN-SUFFIX,flxdns.cn'
+- 'DOMAIN-SUFFIX,flxdns.com'
+- 'DOMAIN-SUFFIX,globalcdn.cn'
+- 'DOMAIN-SUFFIX,mcadn.cn'
+- 'DOMAIN-SUFFIX,tlgslb.cn'
+- 'DOMAIN-SUFFIX,tlgslb.com'

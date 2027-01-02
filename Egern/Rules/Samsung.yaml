@@ -1,0 +1,40 @@
+# 规则名称: Samsung
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Samsung.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Samsung.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 28
+# DOMAIN-SUFFIX: 28
+
+domain_suffix_set:
+  - anrdoezrs.net
+  - galaxyappstore.com
+  - galaxymobile.jp
+  - game-platform.net
+  - knoxemm.com
+  - ospserver.net
+  - samsung
+  - samsung.com
+  - samsung.com.cn
+  - samsungadhub.com
+  - samsungads.com
+  - samsungapps.com
+  - samsungcloud.com
+  - samsungcloudcn.com
+  - samsungconsent.com
+  - samsungdm.com
+  - samsungeshop.com.cn
+  - samsunggalaxyfriends.com
+  - samsunghealth.com
+  - samsunghealthcn.com
+  - samsungiotcloud.com
+  - samsungiots.com
+  - samsungknox.com
+  - samsungosp.com
+  - samsungqbe.com
+  - samsungrs.com
+  - smartthings.com
+  - xn--cg4bki

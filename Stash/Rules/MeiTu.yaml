@@ -1,0 +1,24 @@
+# 规则名称: MeiTu
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-27 11:50:41
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Meitu.list
+# LICENSE: MIT; CC BY-SA 4.0
+# 规则统计: 13
+# DOMAIN-SUFFIX: 13
+
+payload:
+- 'DOMAIN-SUFFIX,designkit.cn'
+- 'DOMAIN-SUFFIX,kaipai.com'
+- 'DOMAIN-SUFFIX,meipai.com'
+- 'DOMAIN-SUFFIX,meitu.com'
+- 'DOMAIN-SUFFIX,meitudata.com'
+- 'DOMAIN-SUFFIX,meitustat.com'
+- 'DOMAIN-SUFFIX,meituxiuxiu.com'
+- 'DOMAIN-SUFFIX,meiyan.com'
+- 'DOMAIN-SUFFIX,miraclevision.com'
+- 'DOMAIN-SUFFIX,roboneo.com'
+- 'DOMAIN-SUFFIX,whee.com'
+- 'DOMAIN-SUFFIX,wink.cn'
+- 'DOMAIN-SUFFIX,zcool.com.cn'

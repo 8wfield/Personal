@@ -1,0 +1,34 @@
+# 规则名称: Faronics
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Faronics.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Faronics.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 19
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 18
+
+domain_set:
+  - faronics.kayako.com
+
+domain_suffix_set:
+  - clickedu.co.uk
+  - deepfreeze.co.uk
+  - deepfreeze.com
+  - deepfreeze.com.br
+  - deepfreeze.eu
+  - deepfreeze.net
+  - deepfreeze.tech
+  - faronics.ca
+  - faronics.co.uk
+  - faronics.com
+  - faronics.com.au
+  - faronics.com.sg
+  - faronics.eu
+  - faronics.kayako.com
+  - faronics.tech
+  - faronicslabs.com
+  - faronicswise.co.uk
+  - faronicswise.com

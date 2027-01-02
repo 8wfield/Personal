@@ -1,0 +1,19 @@
+# 规则名称: OKX
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 10
+# DOMAIN-SUFFIX: 10
+
+HOST-SUFFIX,okex.com,OKX
+HOST-SUFFIX,oklink.com,OKX
+HOST-SUFFIX,okx-dns.com,OKX
+HOST-SUFFIX,okx-dns1.com,OKX
+HOST-SUFFIX,okx-dns2.com,OKX
+HOST-SUFFIX,okx.ac,OKX
+HOST-SUFFIX,okx.cab,OKX
+HOST-SUFFIX,okx.com,OKX
+HOST-SUFFIX,okx.com.cdn.cloudflare.net,OKX
+HOST-SUFFIX,xlayer.tech,OKX

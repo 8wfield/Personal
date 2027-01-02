@@ -1,0 +1,17 @@
+# 规则名称: Golang
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 8
+# DOMAIN-SUFFIX: 8
+
+HOST-SUFFIX,go-lang.com,Golang
+HOST-SUFFIX,go-lang.net,Golang
+HOST-SUFFIX,go-lang.org,Golang
+HOST-SUFFIX,go.dev,Golang
+HOST-SUFFIX,godoc.org,Golang
+HOST-SUFFIX,golang.com,Golang
+HOST-SUFFIX,golang.net,Golang
+HOST-SUFFIX,golang.org,Golang

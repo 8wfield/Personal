@@ -1,0 +1,18 @@
+# 规则名称: TVer
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/TVER.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 7
+# DOMAIN-SUFFIX: 6
+# USER-AGENT: 1
+
+HOST-SUFFIX,dogatch.jp,TVer
+HOST-SUFFIX,edge.api.brightcove.com,TVer
+HOST-SUFFIX,gorin.jp,TVer
+HOST-SUFFIX,screens-lab.jp,TVer
+HOST-SUFFIX,tver.co.jp,TVer
+HOST-SUFFIX,tver.jp,TVer
+USER-AGENT,TVer-Release*,TVer

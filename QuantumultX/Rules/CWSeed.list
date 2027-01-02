@@ -1,0 +1,16 @@
+# 规则名称: CWSeed
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/CWSeed.list
+# LICENSE: 未声明许可证
+# 规则统计: 5
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
+# PROCESS-NAME: 2
+
+HOST,cwtv-amd-akamai.akamaized.net,CWSeed
+HOST,edge.cwtv-vod-ext.top.comcast.net,CWSeed
+HOST-SUFFIX,cwseed.com,CWSeed
+HOST-SUFFIX,cwtv.com,CWSeed
+HOST-SUFFIX,thecwvideo.com,CWSeed

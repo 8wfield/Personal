@@ -1,0 +1,13 @@
+# 规则名称: Plex
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 4
+# DOMAIN-SUFFIX: 4
+
+HOST-SUFFIX,plex.com,Plex
+HOST-SUFFIX,plex.services,Plex
+HOST-SUFFIX,plex.tv,Plex
+HOST-SUFFIX,plexapp.com,Plex

@@ -1,0 +1,17 @@
+# 规则名称: Viki
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Viki.list
+# LICENSE: 未声明许可证
+# 规则统计: 8
+# DOMAIN-SUFFIX: 8
+
+HOST-SUFFIX,kalhlspd-a.akamaihd.net,Viki
+HOST-SUFFIX,m-content-viki.s.llnwi.net,Viki
+HOST-SUFFIX,twemoji.maxcdn.com,Viki
+HOST-SUFFIX,viki.com,Viki
+HOST-SUFFIX,viki.io,Viki
+HOST-SUFFIX,viki.net,Viki
+HOST-SUFFIX,vikidash.akamaized.net,Viki
+HOST-SUFFIX,vikiplatform.com,Viki

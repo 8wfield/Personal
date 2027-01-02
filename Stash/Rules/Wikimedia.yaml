@@ -1,0 +1,32 @@
+# 规则名称: Wikimedia
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Wikimedia.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Wikimedia.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 20
+# DOMAIN-SUFFIX: 20
+
+payload:
+- 'DOMAIN-SUFFIX,mediawiki.org'
+- 'DOMAIN-SUFFIX,toolforge.org'
+- 'DOMAIN-SUFFIX,w.wiki'
+- 'DOMAIN-SUFFIX,wikibooks.org'
+- 'DOMAIN-SUFFIX,wikidata.org'
+- 'DOMAIN-SUFFIX,wikileaks.org'
+- 'DOMAIN-SUFFIX,wikimedia.org'
+- 'DOMAIN-SUFFIX,wikimediacloud.org'
+- 'DOMAIN-SUFFIX,wikimediafoundation.org'
+- 'DOMAIN-SUFFIX,wikinews.org'
+- 'DOMAIN-SUFFIX,wikipedia.com'
+- 'DOMAIN-SUFFIX,wikipedia.org'
+- 'DOMAIN-SUFFIX,wikiquote.org'
+- 'DOMAIN-SUFFIX,wikisource.org'
+- 'DOMAIN-SUFFIX,wikiversity.org'
+- 'DOMAIN-SUFFIX,wikivoyage.org'
+- 'DOMAIN-SUFFIX,wiktionary.org'
+- 'DOMAIN-SUFFIX,wmcloud.org'
+- 'DOMAIN-SUFFIX,wmflabs.org'
+- 'DOMAIN-SUFFIX,wmfusercontent.org'

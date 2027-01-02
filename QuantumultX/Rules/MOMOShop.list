@@ -1,0 +1,14 @@
+# 规则名称: MOMOShop
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/momoshop.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/momoshop.list
+# LICENSE: 未声明许可证
+# 规则统计: 4
+# DOMAIN-SUFFIX: 4
+
+HOST-SUFFIX,momo.dm,MOMOShop
+HOST-SUFFIX,momo5188.com,MOMOShop
+HOST-SUFFIX,momomall.com.tw,MOMOShop
+HOST-SUFFIX,momoshop.com.tw,MOMOShop

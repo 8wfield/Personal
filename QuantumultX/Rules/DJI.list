@@ -1,0 +1,19 @@
+# 规则名称: DJI
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 10
+# DOMAIN-SUFFIX: 10
+
+HOST-SUFFIX,dji.com,DJI
+HOST-SUFFIX,dji.ink,DJI
+HOST-SUFFIX,dji.net,DJI
+HOST-SUFFIX,djicdn.com,DJI
+HOST-SUFFIX,djigate.com,DJI
+HOST-SUFFIX,djiits.com,DJI
+HOST-SUFFIX,djiops.com,DJI
+HOST-SUFFIX,djiservice.org,DJI
+HOST-SUFFIX,robomaster.com,DJI
+HOST-SUFFIX,skypixel.com,DJI

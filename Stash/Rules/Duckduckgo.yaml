@@ -1,0 +1,56 @@
+# 规则名称: Duckduckgo
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Duckduckgo.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Duckduckgo.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 44
+# DOMAIN-SUFFIX: 44
+
+payload:
+- 'DOMAIN-SUFFIX,cispaletter.com'
+- 'DOMAIN-SUFFIX,cispaletter.org'
+- 'DOMAIN-SUFFIX,cometotheduckside.com'
+- 'DOMAIN-SUFFIX,ddg.co'
+- 'DOMAIN-SUFFIX,ddg.gg'
+- 'DOMAIN-SUFFIX,ddh.gg'
+- 'DOMAIN-SUFFIX,dgg.gg'
+- 'DOMAIN-SUFFIX,dontbubble.us'
+- 'DOMAIN-SUFFIX,donttrack.us'
+- 'DOMAIN-SUFFIX,duck.ai'
+- 'DOMAIN-SUFFIX,duck.co'
+- 'DOMAIN-SUFFIX,duck.com'
+- 'DOMAIN-SUFFIX,duckduckco.com'
+- 'DOMAIN-SUFFIX,duckduckco.de'
+- 'DOMAIN-SUFFIX,duckduckgo.ca'
+- 'DOMAIN-SUFFIX,duckduckgo.co'
+- 'DOMAIN-SUFFIX,duckduckgo.co.uk'
+- 'DOMAIN-SUFFIX,duckduckgo.com'
+- 'DOMAIN-SUFFIX,duckduckgo.com.mx'
+- 'DOMAIN-SUFFIX,duckduckgo.com.tw'
+- 'DOMAIN-SUFFIX,duckduckgo.de'
+- 'DOMAIN-SUFFIX,duckduckgo.dk'
+- 'DOMAIN-SUFFIX,duckduckgo.in'
+- 'DOMAIN-SUFFIX,duckduckgo.jp'
+- 'DOMAIN-SUFFIX,duckduckgo.ke'
+- 'DOMAIN-SUFFIX,duckduckgo.mx'
+- 'DOMAIN-SUFFIX,duckduckgo.nl'
+- 'DOMAIN-SUFFIX,duckduckgo.org'
+- 'DOMAIN-SUFFIX,duckduckgo.pl'
+- 'DOMAIN-SUFFIX,duckduckgo.sg'
+- 'DOMAIN-SUFFIX,duckduckgo.uk'
+- 'DOMAIN-SUFFIX,duckduckhack.com'
+- 'DOMAIN-SUFFIX,duckgo.com'
+- 'DOMAIN-SUFFIX,ducksear.ch'
+- 'DOMAIN-SUFFIX,duckside.com'
+- 'DOMAIN-SUFFIX,dukgo.com'
+- 'DOMAIN-SUFFIX,enteentegeh.de'
+- 'DOMAIN-SUFFIX,fixtracking.com'
+- 'DOMAIN-SUFFIX,goduckgo.com'
+- 'DOMAIN-SUFFIX,hacksear.ch'
+- 'DOMAIN-SUFFIX,justduckit.com'
+- 'DOMAIN-SUFFIX,privacysimplified.com'
+- 'DOMAIN-SUFFIX,privatebrowsingmyths.com'
+- 'DOMAIN-SUFFIX,spreadprivacy.com'

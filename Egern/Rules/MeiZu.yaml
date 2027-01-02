@@ -1,0 +1,26 @@
+# 规则名称: MeiZu
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/MeiZu.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 15
+# DOMAIN-SUFFIX: 15
+
+domain_suffix_set:
+  - flyme.cn
+  - flyme.com
+  - flyme.net
+  - flymeauto.com
+  - lipro.com
+  - lipro.net
+  - mblu.com
+  - meiklife.cn
+  - meizu.cn
+  - meizu.com
+  - meizu.com.hk
+  - meizuapi.com
+  - mklink.com.cn
+  - mzres.com
+  - mzssp.cn

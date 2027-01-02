@@ -1,0 +1,15 @@
+# 规则名称: LvMiLianChuang
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/LvMiLianChuang.list
+# LICENSE: 未声明许可证
+# 规则统计: 6
+# DOMAIN-SUFFIX: 6
+
+HOST-SUFFIX,aqara.cn,LvMiLianChuang
+HOST-SUFFIX,aqara.com,LvMiLianChuang
+HOST-SUFFIX,aqara.com.cn,LvMiLianChuang
+HOST-SUFFIX,lumiunited.cn,LvMiLianChuang
+HOST-SUFFIX,lumiunited.com,LvMiLianChuang
+HOST-SUFFIX,lumiunited.com.cn,LvMiLianChuang

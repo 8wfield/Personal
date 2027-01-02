@@ -1,0 +1,13 @@
+# 规则名称: PotatoChat
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-02-09 18:58:17
+# 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/PotatoChat.list
+# LICENSE: MIT
+# 规则统计: 4
+# IP-CIDR: 4
+
+IP-CIDR,13.251.24.157/24,PotatoChat
+IP-CIDR,13.251.41.203/24,PotatoChat
+IP-CIDR,17.252.156.147/24,PotatoChat
+IP-CIDR,17.252.157.26/24,PotatoChat

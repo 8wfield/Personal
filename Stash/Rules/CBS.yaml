@@ -1,0 +1,54 @@
+# 规则名称: CBS
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/CBS.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 40
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 35
+# USER-AGENT: 1
+# PROCESS-NAME: 2
+
+payload:
+- 'DOMAIN,cbsi.live.ott.irdeto.com'
+- 'DOMAIN,cbsplaylistserver.aws.syncbak.com'
+- 'DOMAIN,cbsservice.aws.syncbak.com'
+- 'DOMAIN,link.theplatform.com'
+- 'DOMAIN-SUFFIX,amlg.io'
+- 'DOMAIN-SUFFIX,cbs'
+- 'DOMAIN-SUFFIX,cbs.com'
+- 'DOMAIN-SUFFIX,cbsaavideo.com'
+- 'DOMAIN-SUFFIX,cbscorporation.com'
+- 'DOMAIN-SUFFIX,cbsi.com'
+- 'DOMAIN-SUFFIX,cbsi.live.ott.irdeto.com'
+- 'DOMAIN-SUFFIX,cbsi.video'
+- 'DOMAIN-SUFFIX,cbsiam.com'
+- 'DOMAIN-SUFFIX,cbsig.net'
+- 'DOMAIN-SUFFIX,cbsimg.net'
+- 'DOMAIN-SUFFIX,cbsinteractive.com'
+- 'DOMAIN-SUFFIX,cbsistatic.com'
+- 'DOMAIN-SUFFIX,cbsivideo.com'
+- 'DOMAIN-SUFFIX,cbsnews.com'
+- 'DOMAIN-SUFFIX,cbsplaylistserver.aws.syncbak.com'
+- 'DOMAIN-SUFFIX,cbspressexpress.com'
+- 'DOMAIN-SUFFIX,cbsradio.com'
+- 'DOMAIN-SUFFIX,cbsservice.aws.syncbak.com'
+- 'DOMAIN-SUFFIX,cbssports.com'
+- 'DOMAIN-SUFFIX,cbsstatic.com'
+- 'DOMAIN-SUFFIX,cbsstore.com'
+- 'DOMAIN-SUFFIX,cbssvideo.com'
+- 'DOMAIN-SUFFIX,cbstelevisioncity.com'
+- 'DOMAIN-SUFFIX,mtvnservices.com'
+- 'DOMAIN-SUFFIX,paramount.com'
+- 'DOMAIN-SUFFIX,paramountplus.com'
+- 'DOMAIN-SUFFIX,pluto.tv'
+- 'DOMAIN-SUFFIX,plutotv.net'
+- 'DOMAIN-SUFFIX,pplusstatic.com'
+- 'DOMAIN-SUFFIX,showtime.com'
+- 'DOMAIN-SUFFIX,viacbs.com'
+- 'DOMAIN-SUFFIX,viacom.com'
+- 'DOMAIN-SUFFIX,viacomcbs.com'
+- 'DOMAIN-SUFFIX,viacomcbspressexpress.com'
+- 'USER-AGENT,PPlus*'

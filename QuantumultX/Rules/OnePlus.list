@@ -1,0 +1,19 @@
+# 规则名称: OnePlus
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/OnePlus.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 8
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 7
+
+HOST,community.oneplus.com,OnePlus
+HOST-SUFFIX,h2os.com,OnePlus
+HOST-SUFFIX,oneplus.cn,OnePlus
+HOST-SUFFIX,oneplus.com,OnePlus
+HOST-SUFFIX,oneplus.net,OnePlus
+HOST-SUFFIX,oneplusbbs.com,OnePlus
+HOST-SUFFIX,oneplusmobile.com,OnePlus
+HOST-SUFFIX,opstatics.com,OnePlus

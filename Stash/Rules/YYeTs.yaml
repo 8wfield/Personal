@@ -1,0 +1,32 @@
+# 规则名称: YYeTs
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/YYeTs.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/YYeTs.list
+# LICENSE: CC BY-SA 4.0; 未声明许可证
+# 规则统计: 21
+# DOMAIN-SUFFIX: 21
+
+payload:
+- 'DOMAIN-SUFFIX,got001.com'
+- 'DOMAIN-SUFFIX,got002.com'
+- 'DOMAIN-SUFFIX,jstucdn.com'
+- 'DOMAIN-SUFFIX,p4pfile.com'
+- 'DOMAIN-SUFFIX,playcvn.com'
+- 'DOMAIN-SUFFIX,rrys.tv'
+- 'DOMAIN-SUFFIX,rrys2019.com'
+- 'DOMAIN-SUFFIX,rrys2020.com'
+- 'DOMAIN-SUFFIX,rrysapp.com'
+- 'DOMAIN-SUFFIX,yyets.com'
+- 'DOMAIN-SUFFIX,zimuzu.com'
+- 'DOMAIN-SUFFIX,zimuzu.io'
+- 'DOMAIN-SUFFIX,zimuzu.tv'
+- 'DOMAIN-SUFFIX,zmz001.com'
+- 'DOMAIN-SUFFIX,zmz002.com'
+- 'DOMAIN-SUFFIX,zmz003.com'
+- 'DOMAIN-SUFFIX,zmz004.com'
+- 'DOMAIN-SUFFIX,zmz2019.com'
+- 'DOMAIN-SUFFIX,zmzapi.com'
+- 'DOMAIN-SUFFIX,zmzapi.net'
+- 'DOMAIN-SUFFIX,zmzfile.com'

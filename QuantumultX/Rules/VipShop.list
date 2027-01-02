@@ -1,0 +1,13 @@
+# 规则名称: VipShop
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-27 11:50:41
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Vip.list
+# LICENSE: CC BY-SA 4.0
+# 规则统计: 4
+# DOMAIN-SUFFIX: 4
+
+HOST-SUFFIX,appsimg.com,VipShop
+HOST-SUFFIX,appvipshop.com,VipShop
+HOST-SUFFIX,vip.com,VipShop
+HOST-SUFFIX,vipstatic.com,VipShop

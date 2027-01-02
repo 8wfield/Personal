@@ -1,0 +1,33 @@
+# 规则名称: SkyGO
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/SkyGO.list
+# LICENSE: 未声明许可证
+# 规则统计: 17
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 10
+# DOMAIN-KEYWORD: 3
+
+domain_set:
+  - 7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com
+  - clientstream.launchdarkly.com
+  - sky.com
+  - sky.com.ssl.d1.sc.omtrdc.net
+
+domain_suffix_set:
+  - 2cnt.net
+  - epgsky.com
+  - eu.ems.eos.comcast.com
+  - sky.com
+  - skyanywhere.com
+  - skycdp.com
+  - skygo.co.nz
+  - skysports.com
+  - xcal.tv
+  - xmidt-eu.comcast.net
+
+domain_keyword_set:
+  - bskyb
+  - skygo
+  - skyliveuk

@@ -1,0 +1,17 @@
+# 规则名称: Nikkei
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Nikkei.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 6
+# DOMAIN-SUFFIX: 6
+
+domain_suffix_set:
+  - nikkei-cnbc.co.jp
+  - nikkei.co.jp
+  - nikkei.com
+  - nikkei.jp
+  - nikkei4946.com
+  - nikkeibp.co.jp

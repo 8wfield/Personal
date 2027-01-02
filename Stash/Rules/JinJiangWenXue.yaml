@@ -1,0 +1,18 @@
+# 规则名称: JinJiangWenXue
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/JinJiangWenXue.list
+# LICENSE: 未声明许可证
+# 规则统计: 7
+# DOMAIN-SUFFIX: 7
+# PROCESS-NAME: 1
+
+payload:
+- 'DOMAIN-SUFFIX,chaba123.com'
+- 'DOMAIN-SUFFIX,jjwxc.cn'
+- 'DOMAIN-SUFFIX,jjwxc.com'
+- 'DOMAIN-SUFFIX,jjwxc.net'
+- 'DOMAIN-SUFFIX,jjwxc.org'
+- 'DOMAIN-SUFFIX,jjycw.net'
+- 'DOMAIN-SUFFIX,robook.com'

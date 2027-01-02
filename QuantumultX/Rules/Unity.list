@@ -1,0 +1,29 @@
+# 规则名称: Unity
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Unity.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Unity.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 18
+# DOMAIN-SUFFIX: 18
+
+HOST-SUFFIX,analytics.cloud.unity3d.com,Unity
+HOST-SUFFIX,cdp.cloud.unity3d.com,Unity
+HOST-SUFFIX,config.uca.cloud.unity3d.com,Unity
+HOST-SUFFIX,iads.unity3d.com,Unity
+HOST-SUFFIX,multiplay.cn,Unity
+HOST-SUFFIX,perf-events.cloud.unity3d.com,Unity
+HOST-SUFFIX,perf.cloud.unity3d.com,Unity
+HOST-SUFFIX,prd-lender.cdp.internal.unity3d.com,Unity
+HOST-SUFFIX,unity.cn,Unity
+HOST-SUFFIX,unity.com,Unity
+HOST-SUFFIX,unity3d.com,Unity
+HOST-SUFFIX,unity3dusercontent.com,Unity
+HOST-SUFFIX,unityads.unity3d.com,Unity
+HOST-SUFFIX,unitychina.cn,Unity
+HOST-SUFFIX,unityedu.cn,Unity
+HOST-SUFFIX,unityedu.com,Unity
+HOST-SUFFIX,unityedu.com.cn,Unity
+HOST-SUFFIX,vivox.com,Unity

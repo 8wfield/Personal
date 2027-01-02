@@ -1,0 +1,20 @@
+# 规则名称: SouFang
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/SouFang.list
+# LICENSE: 未声明许可证
+# 规则统计: 11
+# DOMAIN-SUFFIX: 11
+
+HOST-SUFFIX,fang.com,SouFang
+HOST-SUFFIX,hkproperty.com,SouFang
+HOST-SUFFIX,houselight.cn,SouFang
+HOST-SUFFIX,nree.cn,SouFang
+HOST-SUFFIX,soufun.com,SouFang
+HOST-SUFFIX,soufun.com.cn,SouFang
+HOST-SUFFIX,soufunimg.com,SouFang
+HOST-SUFFIX,txsf.com,SouFang
+HOST-SUFFIX,villachina.com,SouFang
+HOST-SUFFIX,villachina.com.cn,SouFang
+HOST-SUFFIX,社集网.com,SouFang

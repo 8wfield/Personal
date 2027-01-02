@@ -1,0 +1,27 @@
+# 规则名称: DtDNS
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/DtDNS.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/DtDNS.list
+# LICENSE: 未声明许可证
+# 规则统计: 17
+# DOMAIN-SUFFIX: 17
+
+HOST-SUFFIX,3d-game.com,DtDNS
+HOST-SUFFIX,4irc.com,DtDNS
+HOST-SUFFIX,b0ne.com,DtDNS
+HOST-SUFFIX,chatnook.com,DtDNS
+HOST-SUFFIX,darktech.org,DtDNS
+HOST-SUFFIX,deaftone.com,DtDNS
+HOST-SUFFIX,dtdns.com,DtDNS
+HOST-SUFFIX,dtdns.net,DtDNS
+HOST-SUFFIX,effers.com,DtDNS
+HOST-SUFFIX,etowns.net,DtDNS
+HOST-SUFFIX,etowns.org,DtDNS
+HOST-SUFFIX,flnet.org,DtDNS
+HOST-SUFFIX,gotgeeks.com,DtDNS
+HOST-SUFFIX,scieron.com,DtDNS
+HOST-SUFFIX,slyip.com,DtDNS
+HOST-SUFFIX,slyip.net,DtDNS
+HOST-SUFFIX,suroot.com,DtDNS

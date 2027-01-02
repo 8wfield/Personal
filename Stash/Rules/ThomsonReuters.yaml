@@ -1,0 +1,44 @@
+# 规则名称: ThomsonReuters
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/ThomsonReuters.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/ThomsonReuters.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 32
+# DOMAIN-SUFFIX: 32
+
+payload:
+- 'DOMAIN-SUFFIX,aranzadi.es'
+- 'DOMAIN-SUFFIX,corepublishingsolutions.com'
+- 'DOMAIN-SUFFIX,elite.com'
+- 'DOMAIN-SUFFIX,legaltracker.com'
+- 'DOMAIN-SUFFIX,livrariart.com.br'
+- 'DOMAIN-SUFFIX,reut.rs'
+- 'DOMAIN-SUFFIX,reuters.com'
+- 'DOMAIN-SUFFIX,reuters.tv'
+- 'DOMAIN-SUFFIX,reutersagency.cn'
+- 'DOMAIN-SUFFIX,reutersmedia.net'
+- 'DOMAIN-SUFFIX,sweetandmaxwell.co.uk'
+- 'DOMAIN-SUFFIX,thomsonreuters.ca'
+- 'DOMAIN-SUFFIX,thomsonreuters.cn'
+- 'DOMAIN-SUFFIX,thomsonreuters.co.jp'
+- 'DOMAIN-SUFFIX,thomsonreuters.co.kr'
+- 'DOMAIN-SUFFIX,thomsonreuters.co.nz'
+- 'DOMAIN-SUFFIX,thomsonreuters.co.uk'
+- 'DOMAIN-SUFFIX,thomsonreuters.com'
+- 'DOMAIN-SUFFIX,thomsonreuters.com.ar'
+- 'DOMAIN-SUFFIX,thomsonreuters.com.au'
+- 'DOMAIN-SUFFIX,thomsonreuters.com.br'
+- 'DOMAIN-SUFFIX,thomsonreuters.com.hk'
+- 'DOMAIN-SUFFIX,thomsonreuters.com.my'
+- 'DOMAIN-SUFFIX,thomsonreuters.com.pe'
+- 'DOMAIN-SUFFIX,thomsonreuters.com.sg'
+- 'DOMAIN-SUFFIX,thomsonreuters.com.tr'
+- 'DOMAIN-SUFFIX,thomsonreuters.es'
+- 'DOMAIN-SUFFIX,thomsonreuters.in'
+- 'DOMAIN-SUFFIX,thomsonreuters.ru'
+- 'DOMAIN-SUFFIX,thomsonreutersmexico.com'
+- 'DOMAIN-SUFFIX,tmsnrt.rs'
+- 'DOMAIN-SUFFIX,tr.com'

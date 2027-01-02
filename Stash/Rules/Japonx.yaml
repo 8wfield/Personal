@@ -1,0 +1,27 @@
+# 规则名称: Japonx
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Japonx.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Japonx.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
+# 规则统计: 14
+# DOMAIN-SUFFIX: 12
+# DOMAIN-KEYWORD: 2
+
+payload:
+- 'DOMAIN-KEYWORD,japonx'
+- 'DOMAIN-KEYWORD,japronx'
+- 'DOMAIN-SUFFIX,japonx.com'
+- 'DOMAIN-SUFFIX,japonx.net'
+- 'DOMAIN-SUFFIX,japonx.tv'
+- 'DOMAIN-SUFFIX,japonx.vip'
+- 'DOMAIN-SUFFIX,japronx.com'
+- 'DOMAIN-SUFFIX,japronx.net'
+- 'DOMAIN-SUFFIX,japronx.tv'
+- 'DOMAIN-SUFFIX,japronx.vip'
+- 'DOMAIN-SUFFIX,x18r.co'
+- 'DOMAIN-SUFFIX,x18r.com'
+- 'DOMAIN-SUFFIX,z18r.co'
+- 'DOMAIN-SUFFIX,z18r.com'

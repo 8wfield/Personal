@@ -1,0 +1,33 @@
+# 规则名称: Shopee
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Shopee.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Shopee.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 21
+# DOMAIN-SUFFIX: 21
+
+payload:
+- 'DOMAIN-SUFFIX,shopee.cl'
+- 'DOMAIN-SUFFIX,shopee.cn'
+- 'DOMAIN-SUFFIX,shopee.co.id'
+- 'DOMAIN-SUFFIX,shopee.co.th'
+- 'DOMAIN-SUFFIX,shopee.com'
+- 'DOMAIN-SUFFIX,shopee.com.br'
+- 'DOMAIN-SUFFIX,shopee.com.co'
+- 'DOMAIN-SUFFIX,shopee.com.mx'
+- 'DOMAIN-SUFFIX,shopee.com.my'
+- 'DOMAIN-SUFFIX,shopee.es'
+- 'DOMAIN-SUFFIX,shopee.fr'
+- 'DOMAIN-SUFFIX,shopee.id'
+- 'DOMAIN-SUFFIX,shopee.in'
+- 'DOMAIN-SUFFIX,shopee.io'
+- 'DOMAIN-SUFFIX,shopee.ph'
+- 'DOMAIN-SUFFIX,shopee.sg'
+- 'DOMAIN-SUFFIX,shopee.tw'
+- 'DOMAIN-SUFFIX,shopee.vn'
+- 'DOMAIN-SUFFIX,shopeemobile.com'
+- 'DOMAIN-SUFFIX,shopeesz.com'
+- 'DOMAIN-SUFFIX,shp.ee'

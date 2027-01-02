@@ -1,0 +1,36 @@
+# 规则名称: GlobalSign
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Globalsign.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Globalsign.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 21
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 19
+
+domain_set:
+  - cdn.globalsigncdn.com.cdn.cloudflare.net
+  - crl.globalsign.net
+
+domain_suffix_set:
+  - alphassl.com
+  - easy-signing.com
+  - globalsign-media.com
+  - globalsign.be
+  - globalsign.ch
+  - globalsign.cloud
+  - globalsign.cn
+  - globalsign.co.uk
+  - globalsign.com
+  - globalsign.com.au
+  - globalsign.com.br
+  - globalsign.com.hk
+  - globalsign.com.sg
+  - globalsign.es
+  - globalsign.eu
+  - globalsign.fr
+  - globalsign.net
+  - globalsign.nl
+  - globalsigncdn.com

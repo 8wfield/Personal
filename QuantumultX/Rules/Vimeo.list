@@ -1,0 +1,28 @@
+# 规则名称: Vimeo
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Vimeo.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 17
+# DOMAIN-SUFFIX: 16
+# DOMAIN-REGEX: 1
+
+DOMAIN-REGEX,^[0-9]+vod-adaptive\.akamaized\.net$,Vimeo
+HOST-SUFFIX,livestream.com,Vimeo
+HOST-SUFFIX,vhx.tv,Vimeo
+HOST-SUFFIX,vhxqa1.com,Vimeo
+HOST-SUFFIX,vhxqa2.com,Vimeo
+HOST-SUFFIX,vhxqa3.com,Vimeo
+HOST-SUFFIX,vhxqa4.com,Vimeo
+HOST-SUFFIX,vhxqa6.com,Vimeo
+HOST-SUFFIX,vimeo-staging.com,Vimeo
+HOST-SUFFIX,vimeo-staging2.com,Vimeo
+HOST-SUFFIX,vimeo.com,Vimeo
+HOST-SUFFIX,vimeo.fr,Vimeo
+HOST-SUFFIX,vimeobusiness.com,Vimeo
+HOST-SUFFIX,vimeocdn.com,Vimeo
+HOST-SUFFIX,vimeogoods.com,Vimeo
+HOST-SUFFIX,vimeoondemand.com,Vimeo
+HOST-SUFFIX,vimeostatus.com,Vimeo

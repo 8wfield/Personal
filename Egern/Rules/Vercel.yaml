@@ -1,0 +1,46 @@
+# 规则名称: Vercel
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Vercel.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Vercel.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 34
+# DOMAIN-SUFFIX: 34
+
+domain_suffix_set:
+  - ai-sdk.dev
+  - err.sh
+  - hyper.is
+  - nextjs.org
+  - now.sh
+  - skills.sh
+  - static.fun
+  - title.sh
+  - turborepo.dev
+  - turborepo.org
+  - v0.app
+  - v0.com
+  - vercel-analytics.com
+  - vercel-dns.com
+  - vercel-insights.com
+  - vercel-status.com
+  - vercel-storage.com
+  - vercel.app
+  - vercel.blog
+  - vercel.com
+  - vercel.dev
+  - vercel.events
+  - vercel.link
+  - vercel.live
+  - vercel.pub
+  - vercel.sh
+  - vercel.store
+  - zeit-world.co.uk
+  - zeit-world.com
+  - zeit-world.net
+  - zeit-world.org
+  - zeit.co
+  - zeit.sh
+  - zeitworld.com

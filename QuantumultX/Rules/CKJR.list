@@ -1,0 +1,22 @@
+# 规则名称: CKJR
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/CKJR.list
+# LICENSE: 未声明许可证
+# 规则统计: 13
+# DOMAIN-SUFFIX: 13
+
+HOST-SUFFIX,51ckjr.com,CKJR
+HOST-SUFFIX,ckjr001.cn,CKJR
+HOST-SUFFIX,ckjr001.com,CKJR
+HOST-SUFFIX,ckjryy.com,CKJR
+HOST-SUFFIX,meituo.shop,CKJR
+HOST-SUFFIX,myckjr.cn,CKJR
+HOST-SUFFIX,myckjr.com,CKJR
+HOST-SUFFIX,qxckjr.com,CKJR
+HOST-SUFFIX,sxyckjr.com,CKJR
+HOST-SUFFIX,tengkackjr.com,CKJR
+HOST-SUFFIX,tengkaxx.com,CKJR
+HOST-SUFFIX,tjckjr.com,CKJR
+HOST-SUFFIX,tkckjr.com,CKJR

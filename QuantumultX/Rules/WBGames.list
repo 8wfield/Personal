@@ -1,0 +1,16 @@
+# 规则名称: WBGames
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:15:27
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 6
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 4
+
+HOST,datarouter.apps.netherrealm.com,WBGames
+HOST,wb-agora-hydra-file-storage-k1.s3.amazonaws.com,WBGames
+HOST-SUFFIX,warnerbrosgames.com,WBGames
+HOST-SUFFIX,wbagora.com,WBGames
+HOST-SUFFIX,wbgames.com,WBGames
+HOST-SUFFIX,wbinsights.com,WBGames

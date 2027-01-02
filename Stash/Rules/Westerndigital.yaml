@@ -1,0 +1,35 @@
+# 规则名称: Westerndigital
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-28 15:41:48
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Westerndigital.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Westerndigital.list
+# LICENSE: MIT; 未声明许可证
+# 规则统计: 23
+# DOMAIN-SUFFIX: 23
+
+payload:
+- 'DOMAIN-SUFFIX,g-technology.com'
+- 'DOMAIN-SUFFIX,sandisk.ae'
+- 'DOMAIN-SUFFIX,sandisk.cn'
+- 'DOMAIN-SUFFIX,sandisk.co.jp'
+- 'DOMAIN-SUFFIX,sandisk.co.kr'
+- 'DOMAIN-SUFFIX,sandisk.co.uk'
+- 'DOMAIN-SUFFIX,sandisk.com'
+- 'DOMAIN-SUFFIX,sandisk.com.au'
+- 'DOMAIN-SUFFIX,sandisk.com.br'
+- 'DOMAIN-SUFFIX,sandisk.com.tr'
+- 'DOMAIN-SUFFIX,sandisk.com.tw'
+- 'DOMAIN-SUFFIX,sandisk.de'
+- 'DOMAIN-SUFFIX,sandisk.es'
+- 'DOMAIN-SUFFIX,sandisk.fr'
+- 'DOMAIN-SUFFIX,sandisk.hk'
+- 'DOMAIN-SUFFIX,sandisk.id'
+- 'DOMAIN-SUFFIX,sandisk.in'
+- 'DOMAIN-SUFFIX,sandisk.it'
+- 'DOMAIN-SUFFIX,sandisk.nl'
+- 'DOMAIN-SUFFIX,sandisk.sg'
+- 'DOMAIN-SUFFIX,wd.com'
+- 'DOMAIN-SUFFIX,wdc.com'
+- 'DOMAIN-SUFFIX,westerndigital.com'
