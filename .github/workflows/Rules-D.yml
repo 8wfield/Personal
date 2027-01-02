@@ -2,11 +2,11 @@
 # 上游分流规则同步（五平台）
 # 作用：拉取 MultiClientProxyCore 种子表中的全部规则组，
 #       每组从多个上游源抓取、合并去重，生成五平台格式：
-#         rules/Egern/*.yaml        分组集合（domain_suffix_set 等）
-#         rules/Surge/*.list        TYPE,value[,no-resolve]
-#         rules/Loon/*.list         TYPE,value[,no-resolve]
-#         rules/QuantumultX/*.list  HOST,value,策略名
-#         rules/Stash/*.yaml        classical payload
+#         Egern/Rules/*.yaml        分组集合（domain_suffix_set 等）
+#         Surge/Rules/*.list        TYPE,value[,no-resolve]
+#         Loon/Rules/*.list         TYPE,value[,no-resolve]
+#         QuantumultX/Rules/*.list  HOST,value,策略名
+#         Stash/Rules/*.yaml        classical payload
 # 触发：每 8 小时自动跑一次，也可在 Actions 页面手动触发。
 # 说明：只有分流规则，不含图标/README；种子表每次拉最新版，
 #       上游新增规则组会自动包含，无需改本文件。
@@ -77,8 +77,8 @@ jobs:
           DLC_OVERRIDES = {"360": "qihoo360", "AppleTV": "apple-tvplus", "BaiShanYunKeJi": "baishancloud", "Bootcss": "bootcdn", "ChineseAcademyOfSciences": "cas", "Copilot": "github-copilot", "Epic": "epicgames", "GaoDe": "amap", "GlobalAI": "category-ai-!cn", "JingDong": "jd", "KakaoTalk": "kakao", "KugouKuwo": "kugou", "LeTV": "le", "NTPService": "category-ntp", "QiNiuYun": "qiniu", "Scholar": "category-scholar-!cn", "ShiJiChaoXing": "chaoxing", "TaiheMusic": "taihe", "TigerFintech": "itiger", "WangSuKeJi": "wangsu", "WanMeiShiJie": "wanmei", "XieCheng": "ctrip", "China": "geolocation-cn", "Game": "category-games", "Developer": "category-dev", "BiliBiliGame": "bilibili-game", "ByteDanceAI": "bytedance-ai-!cn", "CSPAN": "c-span", "CityUHK": "cityu-hk", "DoH": "category-doh", "ECommerce": "category-ecommerce", "Gemini": "google-gemini", "GoogleDeepMind": "google-deepmind", "JetBrainsAI": "jetbrains-ai", "NICru": "nic-ru", "NPM": "npmjs", "Showtime": "showtimeanytime", "SingTaoNews": "singtaonewscorp", "VoIP": "category-voip", "WholeFoods": "wholefoodsmarket", "ChinaGame": "category-games-cn", "GlobalGame": "category-games-!cn", "GlobalCDN": "category-cdn-!cn", "AndroidDownload": "category-android-app-download", "PasswordManager": "category-password-management", "Grok": "xai", "SocialMediaGlobal": "category-social-media-!cn", "URLShortener": "shorturl"}
 
           # 五平台输出目录
-          DIRS = {"Egern": "rules/Egern", "Surge": "rules/Surge", "Loon": "rules/Loon",
-                  "QuantumultX": "rules/QuantumultX", "Stash": "rules/Stash"}
+          DIRS = {"Egern": "Egern/Rules", "Surge": "Surge/Rules", "Loon": "Loon/Rules",
+                  "QuantumultX": "QuantumultX/Rules", "Stash": "Stash/Rules"}
           # QX 类型名 <-> 统一模型类型名
           QX_MAP = {"HOST": "DOMAIN", "HOST-SUFFIX": "DOMAIN-SUFFIX", "HOST-KEYWORD": "DOMAIN-KEYWORD",
                     "HOST-WILDCARD": "DOMAIN-WILDCARD", "IP6-CIDR": "IP-CIDR6"}
