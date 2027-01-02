@@ -1,0 +1,19 @@
+# 规则名称: Container
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 11
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - azurecr.cn
+  - azurecr.io
+  - docker.io
+  - ecr.aws
+  - gcr.io
+  - ghcr.io
+  - mcr.microsoft.com
+  - quay.io
+  - registry.gitlab.com
+  - registry.k8s.io
+
+domain_regex_set:
+  - '.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$'

@@ -1,0 +1,20 @@
+# 规则名称: Wordpress
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Wordpress.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Wordpress.list
+# 规则统计: 12
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN,stats.wordpress.com'
+- 'DOMAIN,stats.wp.com'
+- 'DOMAIN-SUFFIX,videopress.com'
+- 'DOMAIN-SUFFIX,w.org'
+- 'DOMAIN-SUFFIX,wordcamp.org'
+- 'DOMAIN-SUFFIX,wordpress.com'
+- 'DOMAIN-SUFFIX,wordpress.net'
+- 'DOMAIN-SUFFIX,wordpress.org'
+- 'DOMAIN-SUFFIX,wordpress.tv'
+- 'DOMAIN-SUFFIX,wp-themes.com'
+- 'DOMAIN-SUFFIX,wp.com'
+- 'DOMAIN-SUFFIX,wpvip.com'

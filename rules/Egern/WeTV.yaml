@@ -1,0 +1,11 @@
+# 规则名称: WeTV
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/WeTV.list
+# 规则统计: 5
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - iflix-images.akamaized.net
+  - iflix.com
+  - vv.video.qq.com
+  - wetv.vip
+  - wetvinfo.com

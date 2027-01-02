@@ -1,0 +1,17 @@
+# 规则名称: Teambition
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Teambition.list
+# 规则统计: 10
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - jianliao.com
+  - project.ai
+  - talk.ai
+  - tbapp.com
+  - tburl.in
+  - teambition.com
+  - teambition.io
+  - teambition.net
+  - teambitionapis.com
+  - today.ai

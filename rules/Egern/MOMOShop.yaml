@@ -1,0 +1,11 @@
+# 规则名称: MOMOShop
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/momoshop.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/momoshop.list
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - momo.dm
+  - momo5188.com
+  - momomall.com.tw
+  - momoshop.com.tw

@@ -1,0 +1,19 @@
+# 规则名称: Slack
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Slack.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Slack.list
+# 规则统计: 11
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - slack-core.com
+  - slack-edge.com
+  - slack-files.com
+  - slack-imgs.com
+  - slack-msgs.com
+  - slack-redir.net
+  - slack.com
+  - slackb.com
+  - slackcertified.com
+  - slackdemo.com
+  - slackhq.com

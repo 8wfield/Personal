@@ -1,0 +1,12 @@
+# 规则名称: BOCOM
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/BOCOM.list
+# 规则统计: 6
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,95559.com.cn'
+- 'DOMAIN-SUFFIX,95559.sh.cn'
+- 'DOMAIN-SUFFIX,bankcomm.com'
+- 'DOMAIN-SUFFIX,bankcomm.com.au'
+- 'DOMAIN-SUFFIX,bankcomm.com.mo'
+- 'DOMAIN-SUFFIX,bankcomm.com.tw'

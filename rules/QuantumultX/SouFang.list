@@ -1,0 +1,16 @@
+# 规则名称: SouFang
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/SouFang.list
+# 规则统计: 11
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,fang.com,SouFang
+HOST-SUFFIX,hkproperty.com,SouFang
+HOST-SUFFIX,houselight.cn,SouFang
+HOST-SUFFIX,nree.cn,SouFang
+HOST-SUFFIX,soufun.com,SouFang
+HOST-SUFFIX,soufun.com.cn,SouFang
+HOST-SUFFIX,soufunimg.com,SouFang
+HOST-SUFFIX,txsf.com,SouFang
+HOST-SUFFIX,villachina.com,SouFang
+HOST-SUFFIX,villachina.com.cn,SouFang
+HOST-SUFFIX,社集网.com,SouFang

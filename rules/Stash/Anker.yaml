@@ -1,0 +1,18 @@
+# 规则名称: Anker
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 12
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,anker-in.com'
+- 'DOMAIN-SUFFIX,anker.com'
+- 'DOMAIN-SUFFIX,anker.com.cn'
+- 'DOMAIN-SUFFIX,ankersolix.com'
+- 'DOMAIN-SUFFIX,ankerwork.cn'
+- 'DOMAIN-SUFFIX,eufy.com'
+- 'DOMAIN-SUFFIX,eufycn.com'
+- 'DOMAIN-SUFFIX,eufylife.com'
+- 'DOMAIN-SUFFIX,eufymake.com'
+- 'DOMAIN-SUFFIX,eufymake.com.cn'
+- 'DOMAIN-SUFFIX,soundcore.com'
+- 'DOMAIN-SUFFIX,soundcore.com.cn'

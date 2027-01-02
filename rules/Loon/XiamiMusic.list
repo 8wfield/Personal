@@ -1,0 +1,10 @@
+# 规则名称: XiamiMusic
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/XiamiMusic.list
+# 规则统计: 5
+# 更新时间：2027-01-02 18:04:21
+
+DOMAIN-SUFFIX,xiami.com
+DOMAIN-SUFFIX,xiami.fm
+DOMAIN-SUFFIX,xiami.net
+USER-AGENT,walkman*
+USER-AGENT,xiami*

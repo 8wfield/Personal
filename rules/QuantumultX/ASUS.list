@@ -1,0 +1,9 @@
+# 规则名称: ASUS
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,asus.com,ASUS
+HOST-SUFFIX,asus.com.cn,ASUS
+HOST-SUFFIX,asuscloud.com,ASUS
+HOST-SUFFIX,asuswebstorage.com,ASUS

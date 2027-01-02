@@ -1,0 +1,12 @@
+# 规则名称: All4
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/All4.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/All4.list
+# 规则统计: 3
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - c4assets.com
+  - channel4.com
+
+user_agent_set:
+  - 'All4*'

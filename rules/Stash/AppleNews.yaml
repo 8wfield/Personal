@@ -1,0 +1,7 @@
+# 规则名称: AppleNews
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AppleNews.list
+# 规则统计: 1
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN,gspe1-ssl.ls.apple.com'

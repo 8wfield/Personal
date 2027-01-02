@@ -1,0 +1,20 @@
+# 规则名称: Dwion
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 14
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,acadn.cn'
+- 'DOMAIN-SUFFIX,acadn.com'
+- 'DOMAIN-SUFFIX,bbbcdns.com'
+- 'DOMAIN-SUFFIX,dlgslb.cn'
+- 'DOMAIN-SUFFIX,dlgslb.net'
+- 'DOMAIN-SUFFIX,dwion.com'
+- 'DOMAIN-SUFFIX,fastcdn.com'
+- 'DOMAIN-SUFFIX,fastcdn.com.cn'
+- 'DOMAIN-SUFFIX,flxdns.cn'
+- 'DOMAIN-SUFFIX,flxdns.com'
+- 'DOMAIN-SUFFIX,globalcdn.cn'
+- 'DOMAIN-SUFFIX,mcadn.cn'
+- 'DOMAIN-SUFFIX,tlgslb.cn'
+- 'DOMAIN-SUFFIX,tlgslb.com'

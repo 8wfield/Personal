@@ -1,0 +1,14 @@
+# 规则名称: Viki
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Viki.list
+# 规则统计: 8
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - kalhlspd-a.akamaihd.net
+  - m-content-viki.s.llnwi.net
+  - twemoji.maxcdn.com
+  - viki.com
+  - viki.io
+  - viki.net
+  - vikidash.akamaized.net
+  - vikiplatform.com

@@ -1,0 +1,20 @@
+# 规则名称: Hetzner
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 15
+# 更新时间：2027-01-02 18:04:21
+
+HOST,sentry.hetzner.company,Hetzner
+HOST-SUFFIX,first-ns.de,Hetzner
+HOST-SUFFIX,hetzner-cloud.de,Hetzner
+HOST-SUFFIX,hetzner.cloud,Hetzner
+HOST-SUFFIX,hetzner.com,Hetzner
+HOST-SUFFIX,hetzner.company,Hetzner
+HOST-SUFFIX,hetzner.de,Hetzner
+HOST-SUFFIX,hetzner.social,Hetzner
+HOST-SUFFIX,htznr.li,Hetzner
+HOST-SUFFIX,second-ns.com,Hetzner
+HOST-SUFFIX,second-ns.de,Hetzner
+HOST-SUFFIX,your-objectstorage.com,Hetzner
+HOST-SUFFIX,your-server.de,Hetzner
+HOST-SUFFIX,your-storagebox.de,Hetzner
+HOST-SUFFIX,your-storageshare.de,Hetzner

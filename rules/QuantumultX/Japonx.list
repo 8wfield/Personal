@@ -1,0 +1,21 @@
+# 规则名称: Japonx
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Japonx.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Japonx.list
+# 规则统计: 14
+# 更新时间：2027-01-02 18:04:21
+
+HOST-KEYWORD,japonx,Japonx
+HOST-KEYWORD,japronx,Japonx
+HOST-SUFFIX,japonx.com,Japonx
+HOST-SUFFIX,japonx.net,Japonx
+HOST-SUFFIX,japonx.tv,Japonx
+HOST-SUFFIX,japonx.vip,Japonx
+HOST-SUFFIX,japronx.com,Japonx
+HOST-SUFFIX,japronx.net,Japonx
+HOST-SUFFIX,japronx.tv,Japonx
+HOST-SUFFIX,japronx.vip,Japonx
+HOST-SUFFIX,x18r.co,Japonx
+HOST-SUFFIX,x18r.com,Japonx
+HOST-SUFFIX,z18r.co,Japonx
+HOST-SUFFIX,z18r.com,Japonx

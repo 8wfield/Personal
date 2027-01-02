@@ -1,0 +1,16 @@
+# 规则名称: GuiGuDongLi
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/GuiGuDongLi.list
+# 规则统计: 11
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,ciweekforum.com,GuiGuDongLi
+HOST-SUFFIX,enet.com.cn,GuiGuDongLi
+HOST-SUFFIX,enet16.cn,GuiGuDongLi
+HOST-SUFFIX,enet16.com,GuiGuDongLi
+HOST-SUFFIX,enet16.com.cn,GuiGuDongLi
+HOST-SUFFIX,enet16.net,GuiGuDongLi
+HOST-SUFFIX,enet369.com,GuiGuDongLi
+HOST-SUFFIX,ezhu.cn,GuiGuDongLi
+HOST-SUFFIX,ezhu.com,GuiGuDongLi
+HOST-SUFFIX,mydor.com,GuiGuDongLi
+HOST-SUFFIX,xingzhiheyi.com,GuiGuDongLi

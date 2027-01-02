@@ -1,0 +1,13 @@
+# 规则名称: Stripe
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 8
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,link.com,Stripe
+HOST-SUFFIX,stripe-terminal-local-reader.net,Stripe
+HOST-SUFFIX,stripe.com,Stripe
+HOST-SUFFIX,stripe.dev,Stripe
+HOST-SUFFIX,stripe.events,Stripe
+HOST-SUFFIX,stripe.global,Stripe
+HOST-SUFFIX,stripe.network,Stripe
+HOST-SUFFIX,stripecdn.com,Stripe

@@ -1,0 +1,11 @@
+# 规则名称: PChomeTW
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/PChome.list
+# 规则统计: 5
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - ecapi-pchome.cdn.hinet.net
+  - ecimg.tw
+  - pchome.com.tw
+  - pchomepay.com.tw
+  - pcloud.tw

@@ -1,0 +1,21 @@
+# 规则名称: Tesla
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Tesla.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Tesla.list
+# 规则统计: 13
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - solarcity.com
+  - tesla-cdn.thron.cn
+  - tesla-cdn.thron.com
+  - tesla.cn
+  - tesla.com
+  - tesla.com.cn
+  - tesla.services
+  - teslaenergy.services
+  - teslamotors.cn
+  - teslamotors.com
+  - teslamotors.com.cn
+  - teslazta.net
+  - ts.la

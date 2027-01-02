@@ -1,0 +1,12 @@
+# 规则名称: Viu
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 7
+# 更新时间：2027-01-02 18:04:21
+
+DOMAIN,api.viu.now.com
+DOMAIN,d1k2us671qcoau.cloudfront.net
+DOMAIN,d2anahhhmp1ffz.cloudfront.net
+DOMAIN,dfp6rglgjqszk.cloudfront.net
+DOMAIN-REGEX,^ewcdn[0-9]+\.nowe\.com$
+DOMAIN-SUFFIX,viu.com
+DOMAIN-SUFFIX,viu.tv

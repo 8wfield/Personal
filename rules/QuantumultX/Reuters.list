@@ -1,0 +1,9 @@
+# 规则名称: Reuters
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,reut.rs,Reuters
+HOST-SUFFIX,reuters.com,Reuters
+HOST-SUFFIX,reuters.tv,Reuters
+HOST-SUFFIX,reutersmedia.net,Reuters

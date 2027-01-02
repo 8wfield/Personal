@@ -1,0 +1,20 @@
+# 规则名称: ViuTV
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/ViuTV.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/ViuTV.list
+# 规则统计: 13
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN,api.viu.now.com'
+- 'DOMAIN,d1k2us671qcoau.cloudfront.net'
+- 'DOMAIN,d2anahhhmp1ffz.cloudfront.net'
+- 'DOMAIN,dfp6rglgjqszk.cloudfront.net'
+- 'DOMAIN-REGEX,^ewcdn[0-9]+\.nowe\.com$'
+- 'DOMAIN-SUFFIX,cognito-identity.us-east-1.amazonaws.com'
+- 'DOMAIN-SUFFIX,d1k2us671qcoau.cloudfront.net'
+- 'DOMAIN-SUFFIX,d2anahhhmp1ffz.cloudfront.net'
+- 'DOMAIN-SUFFIX,dfp6rglgjqszk.cloudfront.net'
+- 'DOMAIN-SUFFIX,mobileanalytics.us-east-1.amazonaws.com'
+- 'DOMAIN-SUFFIX,viu.com'
+- 'DOMAIN-SUFFIX,viu.now.com'
+- 'DOMAIN-SUFFIX,viu.tv'

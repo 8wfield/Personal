@@ -1,0 +1,27 @@
+# 规则名称: MeiTuan
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/MeiTuan.list
+# 规则统计: 21
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,100.me,MeiTuan
+HOST-SUFFIX,51ping.com,MeiTuan
+HOST-SUFFIX,baobaoaichi.cn,MeiTuan
+HOST-SUFFIX,ddcorp.net,MeiTuan
+HOST-SUFFIX,ddfresh.net,MeiTuan
+HOST-SUFFIX,ddimg.mobi,MeiTuan
+HOST-SUFFIX,ddmaicai.net,MeiTuan
+HOST-SUFFIX,ddmc.mobi,MeiTuan
+HOST-SUFFIX,dduser.mobi,MeiTuan
+HOST-SUFFIX,ddxq.mobi,MeiTuan
+HOST-SUFFIX,dianping.com,MeiTuan
+HOST-SUFFIX,dpfile.com,MeiTuan
+HOST-SUFFIX,imaicai.mobi,MeiTuan
+HOST-SUFFIX,maoyan.com,MeiTuan
+HOST-SUFFIX,meituan.com,MeiTuan
+HOST-SUFFIX,meituan.net,MeiTuan
+HOST-SUFFIX,mt.cn,MeiTuan
+HOST-SUFFIX,mtyun.com,MeiTuan
+HOST-SUFFIX,neixin.cn,MeiTuan
+HOST-SUFFIX,qiandai.com,MeiTuan
+HOST-SUFFIX,sankuai.com,MeiTuan

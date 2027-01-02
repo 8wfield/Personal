@@ -1,0 +1,16 @@
+# 规则名称: AndroidDownload
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 11
+# 更新时间：2027-01-02 18:04:21
+
+HOST,apkmirror.disqus.com,AndroidDownload
+HOST-SUFFIX,apkcombo.com,AndroidDownload
+HOST-SUFFIX,apkmirror.com,AndroidDownload
+HOST-SUFFIX,apkpure.com,AndroidDownload
+HOST-SUFFIX,apkpure.net,AndroidDownload
+HOST-SUFFIX,apkpures.xyz,AndroidDownload
+HOST-SUFFIX,cdnpure.com,AndroidDownload
+HOST-SUFFIX,pureapk.com,AndroidDownload
+HOST-SUFFIX,uptodown.com,AndroidDownload
+HOST-SUFFIX,utdstc.com,AndroidDownload
+HOST-SUFFIX,winudf.com,AndroidDownload

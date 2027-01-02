@@ -1,0 +1,13 @@
+# 规则名称: KuaiDi100
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/KuaiDi100.list
+# 规则统计: 6
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,baidiapp.com'
+- 'DOMAIN-SUFFIX,baidinet.com'
+- 'DOMAIN-SUFFIX,ckd.im'
+- 'DOMAIN-SUFFIX,kd100.com'
+- 'DOMAIN-SUFFIX,kuaidi100.com'
+- 'DOMAIN-SUFFIX,kuaidilab.com'

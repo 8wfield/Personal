@@ -1,0 +1,14 @@
+# 规则名称: TaiWanGood
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TaiWanGood.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/TaiWanGood.list
+# 规则统计: 3
+# 更新时间：2027-01-02 18:04:21
+
+domain_set:
+  - hamifans.emome.net
+
+domain_suffix_set:
+  - skyking.com.tw
+
+user_agent_set:
+  - 'TaiwanGood*'

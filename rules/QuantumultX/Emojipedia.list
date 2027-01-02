@@ -1,0 +1,11 @@
+# 规则名称: Emojipedia
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Emojipedia.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Emojipedia.list
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,emojipedia.org,Emojipedia
+HOST-SUFFIX,worldemojiawards.com,Emojipedia
+HOST-SUFFIX,worldemojiday.com,Emojipedia
+HOST-SUFFIX,xn--yt8h.la,Emojipedia

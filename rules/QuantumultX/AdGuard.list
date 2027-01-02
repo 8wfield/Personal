@@ -1,0 +1,24 @@
+# 规则名称: AdGuard
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 19
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,adguard-dns.com,AdGuard
+HOST-SUFFIX,adguard-dns.io,AdGuard
+HOST-SUFFIX,adguard-mail.com,AdGuard
+HOST-SUFFIX,adguard-vpn.com,AdGuard
+HOST-SUFFIX,adguard-vpn.online,AdGuard
+HOST-SUFFIX,adguard.app,AdGuard
+HOST-SUFFIX,adguard.com,AdGuard
+HOST-SUFFIX,adguard.info,AdGuard
+HOST-SUFFIX,adguard.io,AdGuard
+HOST-SUFFIX,adguard.org,AdGuard
+HOST-SUFFIX,adguardaccount.com,AdGuard
+HOST-SUFFIX,adguardaccount.net,AdGuard
+HOST-SUFFIX,adguardcdn.com,AdGuard
+HOST-SUFFIX,adguardvpn.com,AdGuard
+HOST-SUFFIX,adtidy.net,AdGuard
+HOST-SUFFIX,adtidy.org,AdGuard
+HOST-SUFFIX,agrd.eu,AdGuard
+HOST-SUFFIX,agrd.io,AdGuard
+HOST-SUFFIX,mask.me,AdGuard

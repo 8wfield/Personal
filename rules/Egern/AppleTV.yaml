@@ -1,0 +1,17 @@
+# 规则名称: AppleTV
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AppleTV.list
+# 规则统计: 8
+# 更新时间：2027-01-02 18:04:21
+
+domain_set:
+  - apple-tv-plus-press.apple.com
+  - hls-amt.itunes.apple.com
+  - hls.itunes.apple.com
+  - np-edge.itunes.apple.com
+  - play-edge.itunes.apple.com
+  - tv.applemusic.com
+  - uts-api.itunes.apple.com
+
+domain_suffix_set:
+  - tv.apple.com

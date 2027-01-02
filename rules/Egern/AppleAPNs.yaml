@@ -1,0 +1,26 @@
+# 规则名称: AppleAPNs
+# 上游: https://raw.githubusercontent.com/ttyyss2233/Tool/main/shadowrocket/rules/apns.list
+# 规则统计: 12
+# 更新时间：2027-01-02 18:04:21
+
+no_resolve: true
+
+domain_suffix_set:
+  - akadns.net
+  - push.apple.com
+
+domain_keyword_set:
+  - apple.com.edgekey.net
+
+ip_cidr_set:
+  - 17.188.128.0/18
+  - 17.188.20.0/23
+  - 17.249.0.0/16
+  - 17.252.0.0/16
+  - 17.57.144.0/22
+
+ip_cidr6_set:
+  - 2403:300:a42::/48
+  - 2403:300:a51::/48
+  - 2620:149:a44::/48
+  - 2a01:b740:a42::/48

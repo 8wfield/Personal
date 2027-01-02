@@ -1,0 +1,21 @@
+# 规则名称: Logitech
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Logitech.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Logitech.list
+# 规则统计: 13
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,logi.com'
+- 'DOMAIN-SUFFIX,logicool.co.jp'
+- 'DOMAIN-SUFFIX,logicoolg.com'
+- 'DOMAIN-SUFFIX,logitech.biz'
+- 'DOMAIN-SUFFIX,logitech.com'
+- 'DOMAIN-SUFFIX,logitech.com.cn'
+- 'DOMAIN-SUFFIX,logitech.fr'
+- 'DOMAIN-SUFFIX,logitech.io'
+- 'DOMAIN-SUFFIX,logitechg.com'
+- 'DOMAIN-SUFFIX,logitechg.com.cn'
+- 'DOMAIN-SUFFIX,logitechg.fr'
+- 'DOMAIN-SUFFIX,logitechio.com.cn'
+- 'DOMAIN-SUFFIX,worldsfastestgamer.net'

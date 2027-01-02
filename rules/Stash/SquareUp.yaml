@@ -1,0 +1,18 @@
+# 规则名称: SquareUp
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 12
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,cash.app'
+- 'DOMAIN-SUFFIX,cashbycashapp.com'
+- 'DOMAIN-SUFFIX,gosq.co'
+- 'DOMAIN-SUFFIX,gosq.com'
+- 'DOMAIN-SUFFIX,issquaredown.com'
+- 'DOMAIN-SUFFIX,issquareup.com'
+- 'DOMAIN-SUFFIX,mkt.com'
+- 'DOMAIN-SUFFIX,sellercommunity.com'
+- 'DOMAIN-SUFFIX,squarecapital.com'
+- 'DOMAIN-SUFFIX,squarecdn.com'
+- 'DOMAIN-SUFFIX,squarecloudservices.com'
+- 'DOMAIN-SUFFIX,squareup.com'

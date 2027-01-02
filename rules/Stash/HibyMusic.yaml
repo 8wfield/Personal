@@ -1,0 +1,9 @@
+# 规则名称: HibyMusic
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/HibyMusic.list
+# 规则统计: 3
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,hiby.cd'
+- 'DOMAIN-SUFFIX,hiby.com'
+- 'DOMAIN-SUFFIX,hibymusic.com'

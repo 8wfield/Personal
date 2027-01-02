@@ -1,0 +1,10 @@
+# 规则名称: PChomeTW
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/PChome.list
+# 规则统计: 5
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,ecapi-pchome.cdn.hinet.net,PChomeTW
+HOST-SUFFIX,ecimg.tw,PChomeTW
+HOST-SUFFIX,pchome.com.tw,PChomeTW
+HOST-SUFFIX,pchomepay.com.tw,PChomeTW
+HOST-SUFFIX,pcloud.tw,PChomeTW

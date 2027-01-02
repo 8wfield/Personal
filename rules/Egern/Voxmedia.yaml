@@ -1,0 +1,23 @@
+# 规则名称: Voxmedia
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Voxmedia.list
+# 规则统计: 16
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - cstatic.net
+  - curbed.com
+  - eater.com
+  - funnyordie.com
+  - meridian.net
+  - polygon.com
+  - racked.com
+  - recode.net
+  - sbnation.com
+  - theverge.com
+  - vox-cdn.com
+  - vox.com
+  - voxcreative.com
+  - voxfieldguide.com
+  - voxmedia.com
+  - voxops.net

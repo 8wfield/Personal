@@ -1,0 +1,29 @@
+# 规则名称: CMB
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/CMB.list
+# 规则统计: 22
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - 8008205555.cn
+  - 8008205555.com
+  - cignacmb-ipmi.com
+  - cignacmb.com
+  - cignacmbamc.com
+  - cmb-leasing.com
+  - cmbchina.biz
+  - cmbchina.cn
+  - cmbchina.com
+  - cmbi.com.hk
+  - cmbimg.cn
+  - cmbimg.com
+  - cmbt.cn
+  - cmbuat.com
+  - cmburl.cn
+  - cmbwinglungbank.com
+  - cmf.biz
+  - cmf.ltd
+  - cmfchina.com
+  - cmfunds.cn
+  - joying.com
+  - test-cignacmb.com

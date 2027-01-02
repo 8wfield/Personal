@@ -1,0 +1,44 @@
+# 规则名称: PingAn
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/PingAn.list
+# 规则统计: 38
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,1010-0000.com,PingAn
+HOST-SUFFIX,172.com,PingAn
+HOST-SUFFIX,18ebank.com,PingAn
+HOST-SUFFIX,1qianbao.cn,PingAn
+HOST-SUFFIX,1qianbao.com,PingAn
+HOST-SUFFIX,1qianbao.com.cn,PingAn
+HOST-SUFFIX,1qianbao.net,PingAn
+HOST-SUFFIX,4008000000.com,PingAn
+HOST-SUFFIX,4008824365.com,PingAn
+HOST-SUFFIX,4008880999.cn,PingAn
+HOST-SUFFIX,4008880999.com,PingAn
+HOST-SUFFIX,4008880999.net,PingAn
+HOST-SUFFIX,eka.cn,PingAn
+HOST-SUFFIX,ekapay.cn,PingAn
+HOST-SUFFIX,lu.com,PingAn
+HOST-SUFFIX,lufax.com,PingAn
+HOST-SUFFIX,lufaxcdn.com,PingAn
+HOST-SUFFIX,lujincaifu.com,PingAn
+HOST-SUFFIX,mingyuanfund.com,PingAn
+HOST-SUFFIX,olatop.cn,PingAn
+HOST-SUFFIX,olatop.com,PingAn
+HOST-SUFFIX,olatop.net,PingAn
+HOST-SUFFIX,pacfc.com,PingAn
+HOST-SUFFIX,pafoundation.org.cn,PingAn
+HOST-SUFFIX,ph.com.cn,PingAn
+HOST-SUFFIX,pingan.cn,PingAn
+HOST-SUFFIX,pingan.com,PingAn
+HOST-SUFFIX,pingan.com.cn,PingAn
+HOST-SUFFIX,pingan.com.hk,PingAn
+HOST-SUFFIX,pinganonline.com.cn,PingAn
+HOST-SUFFIX,pinganventures.com,PingAn
+HOST-SUFFIX,yiqianbao.com,PingAn
+HOST-SUFFIX,yiqianbao.com.cn,PingAn
+HOST-SUFFIX,yiqianbao.net,PingAn
+HOST-SUFFIX,yqb.com,PingAn
+HOST-SUFFIX,yqbimg.com,PingAn
+HOST-SUFFIX,yqbimg.net,PingAn
+HOST-SUFFIX,yqbmall.com,PingAn

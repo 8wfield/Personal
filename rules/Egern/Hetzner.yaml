@@ -1,0 +1,23 @@
+# 规则名称: Hetzner
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 15
+# 更新时间：2027-01-02 18:04:21
+
+domain_set:
+  - sentry.hetzner.company
+
+domain_suffix_set:
+  - first-ns.de
+  - hetzner-cloud.de
+  - hetzner.cloud
+  - hetzner.com
+  - hetzner.company
+  - hetzner.de
+  - hetzner.social
+  - htznr.li
+  - second-ns.com
+  - second-ns.de
+  - your-objectstorage.com
+  - your-server.de
+  - your-storagebox.de
+  - your-storageshare.de

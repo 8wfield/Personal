@@ -1,0 +1,17 @@
+# 规则名称: Docker
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Docker.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Docker.list
+# 规则统计: 10
+# 更新时间：2027-01-02 18:04:21
+
+HOST,d1q6f0aelx0por.cloudfront.net,Docker
+HOST,d2wy8f7a9ursnm.cloudfront.net,Docker
+HOST,d36jcksde1wxzq.cloudfront.net,Docker
+HOST,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com,Docker
+HOST,docker-pinata-support.s3.amazonaws.com,Docker
+HOST-SUFFIX,compose-spec.io,Docker
+HOST-SUFFIX,docker.com,Docker
+HOST-SUFFIX,docker.io,Docker
+HOST-SUFFIX,dockerhub.com,Docker
+HOST-SUFFIX,dockerstatic.com,Docker

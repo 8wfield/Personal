@@ -1,0 +1,21 @@
+# 规则名称: Niconico
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Niconico.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Niconico.list
+# 规则统计: 13
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,dmc.nico'
+- 'DOMAIN-SUFFIX,nico'
+- 'DOMAIN-SUFFIX,nico.ms'
+- 'DOMAIN-SUFFIX,nicochannel.jp'
+- 'DOMAIN-SUFFIX,nicodic.jp'
+- 'DOMAIN-SUFFIX,nicomanga.jp'
+- 'DOMAIN-SUFFIX,niconico.com'
+- 'DOMAIN-SUFFIX,nicoseiga.jp'
+- 'DOMAIN-SUFFIX,nicovideo.jp'
+- 'DOMAIN-SUFFIX,nimg.jp'
+- 'DOMAIN-SUFFIX,simg.jp'
+- 'DOMAIN-SUFFIX,socdm.com'
+- 'USER-AGENT,Niconico*'

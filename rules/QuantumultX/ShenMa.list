@@ -1,0 +1,18 @@
+# 规则名称: ShenMa
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ShenMa.list
+# 规则统计: 13
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,shenma-inc.com,ShenMa
+HOST-SUFFIX,sm.cn,ShenMa
+HOST-SUFFIX,smapi.cn,ShenMa
+HOST-SUFFIX,uczzd.cn,ShenMa
+HOST-SUFFIX,uczzd.com,ShenMa
+HOST-SUFFIX,uczzd.com.cn,ShenMa
+HOST-SUFFIX,uczzd.net,ShenMa
+HOST-SUFFIX,xiaoshuo1-sm.com,ShenMa
+HOST-SUFFIX,xiaoshuo2-sm.com,ShenMa
+HOST-SUFFIX,xiaoshuo3-sm.com,ShenMa
+HOST-SUFFIX,xiaoshuo4-sm.com,ShenMa
+HOST-SUFFIX,xiaoshuo5-sm.com,ShenMa
+HOST-SUFFIX,yisou.com,ShenMa

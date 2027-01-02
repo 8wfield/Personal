@@ -1,0 +1,11 @@
+# 规则名称: CNET
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 5
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,cnet.co.kr'
+- 'DOMAIN-SUFFIX,cnet.com'
+- 'DOMAIN-SUFFIX,cnet.de'
+- 'DOMAIN-SUFFIX,cnetfrance.fr'
+- 'DOMAIN-SUFFIX,download.com'

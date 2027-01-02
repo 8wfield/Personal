@@ -1,0 +1,16 @@
+# 规则名称: BaiFenDian
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/BaiFenDian.list
+# 规则统计: 10
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - baifendian.com
+  - bfdcdn.com
+  - bfdcloud.com
+  - blingoffice.com
+  - marimall.cn
+  - mediaforce.cn
+  - pdeepmatrix.com
+  - percent.cn
+  - pertalk.cn
+  - xworld.net.cn

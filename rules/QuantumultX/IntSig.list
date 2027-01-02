@@ -1,0 +1,10 @@
+# 规则名称: IntSig
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 5
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,camcard.com,IntSig
+HOST-SUFFIX,camscanner.com,IntSig
+HOST-SUFFIX,intsig.com,IntSig
+HOST-SUFFIX,intsig.net,IntSig
+HOST-SUFFIX,qixin.com,IntSig

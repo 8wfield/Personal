@@ -1,0 +1,12 @@
+# 规则名称: StandardChartered
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+domain_set:
+  - standchartbank.sc.omtrdc.net
+  - standchartbank.tt.omtrdc.net
+
+domain_suffix_set:
+  - sc.com
+  - standardchartered.com

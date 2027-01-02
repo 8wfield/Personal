@@ -1,0 +1,10 @@
+# 规则名称: Shanling
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Shanling.list
+# 规则统计: 5
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,onixhiend.com,Shanling
+HOST-SUFFIX,shanling.com,Shanling
+HOST-SUFFIX,山灵.com,Shanling
+HOST-SUFFIX,山灵数码.com,Shanling
+HOST-SUFFIX,山灵音响.com,Shanling

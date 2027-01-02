@@ -1,0 +1,9 @@
+# 规则名称: KingSmith
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/KingSmith.list
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,kingsmith.cn,KingSmith
+HOST-SUFFIX,kingsmith.com.cn,KingSmith
+HOST-SUFFIX,walkingpad.cn,KingSmith
+HOST-SUFFIX,walkingpad.com,KingSmith

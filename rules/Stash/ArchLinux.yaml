@@ -1,0 +1,12 @@
+# 规则名称: ArchLinux
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 6
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,archlinux.de'
+- 'DOMAIN-SUFFIX,archlinux.org'
+- 'DOMAIN-SUFFIX,archlinux.page'
+- 'DOMAIN-SUFFIX,archlinuxarm.org'
+- 'DOMAIN-SUFFIX,archlinuxcn.org'
+- 'DOMAIN-SUFFIX,pkgbuild.com'

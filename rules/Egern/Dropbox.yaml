@@ -1,0 +1,37 @@
+# 规则名称: Dropbox
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Dropbox.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Dropbox.list
+# 规则统计: 27
+# 更新时间：2027-01-02 18:04:21
+
+domain_set:
+  - dropbox.zendesk.com
+  - paper-attachments.s3.amazonaws.com
+
+domain_suffix_set:
+  - addtodropbox.com
+  - dash.ai
+  - db.tt
+  - docsend.com
+  - dropbox-dns.com
+  - dropbox.com
+  - dropbox.tech
+  - dropbox.zendesk.com
+  - dropboxapi.com
+  - dropboxbusiness.com
+  - dropboxcaptcha.com
+  - dropboxexperiment.com
+  - dropboxforum.com
+  - dropboxforums.com
+  - dropboxinsiders.com
+  - dropboxlegal.com
+  - dropboxmail.com
+  - dropboxpartners.com
+  - dropboxstatic.com
+  - dropboxteam.com
+  - dropboxusercontent.com
+  - getdropbox.com
+  - hellofax.com
+  - hellosign.com
+  - paper-attachments.s3.amazonaws.com

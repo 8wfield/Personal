@@ -1,0 +1,14 @@
+# 规则名称: HuYa
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/HuYa.list
+# 规则统计: 7
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - huya.com
+  - huyagame.cn
+  - huyaos.com
+  - msstatic.com
+  - peiwanlu.com
+  - snapplay.com
+  - wanjiashow.com

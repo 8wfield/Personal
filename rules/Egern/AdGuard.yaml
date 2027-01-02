@@ -1,0 +1,25 @@
+# 规则名称: AdGuard
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 19
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - adguard-dns.com
+  - adguard-dns.io
+  - adguard-mail.com
+  - adguard-vpn.com
+  - adguard-vpn.online
+  - adguard.app
+  - adguard.com
+  - adguard.info
+  - adguard.io
+  - adguard.org
+  - adguardaccount.com
+  - adguardaccount.net
+  - adguardcdn.com
+  - adguardvpn.com
+  - adtidy.net
+  - adtidy.org
+  - agrd.eu
+  - agrd.io
+  - mask.me

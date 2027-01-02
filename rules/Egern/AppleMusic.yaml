@@ -1,0 +1,27 @@
+# 规则名称: AppleMusic
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 19
+# 更新时间：2027-01-02 18:04:21
+
+domain_set:
+  - amp-api-edge.media.apple.com
+  - amp-api-edge.music.apple.com
+  - amp-api.music.apple.com
+  - js-cdn.music.apple.com
+  - music.apple.com
+  - musicstatus.music.apple.com
+  - play.music.apple.com
+  - speedysub.music.apple.com
+
+domain_suffix_set:
+  - applemusic.berlin
+  - applemusic.co
+  - applemusic.com
+  - applemusic.com.au
+  - applemusic.hamburg
+  - applemusic.wang
+  - applemusicconnect.com
+  - applemusicfestival.com
+  - music.apple.com
+  - musickit.net
+  - wwwapplemusic.com

@@ -1,0 +1,11 @@
+# 规则名称: KKTV
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/KKTV.list
+# 规则统计: 5
+# 更新时间：2027-01-02 18:04:21
+
+HOST,kktv-theater.kk.stream,KKTV
+HOST,theater-kktv.cdn.hinet.net,KKTV
+HOST-SUFFIX,kktv.com.tw,KKTV
+HOST-SUFFIX,kktv.me,KKTV
+HOST-SUFFIX,theater-kktv.cdn.hinet.net,KKTV

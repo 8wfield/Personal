@@ -1,0 +1,14 @@
+# 规则名称: Python
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Python.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Python.list
+# 规则统计: 6
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,pycon.org'
+- 'DOMAIN-SUFFIX,pypa.io'
+- 'DOMAIN-SUFFIX,pypi.io'
+- 'DOMAIN-SUFFIX,pypi.org'
+- 'DOMAIN-SUFFIX,python.org'
+- 'DOMAIN-SUFFIX,pythonhosted.org'

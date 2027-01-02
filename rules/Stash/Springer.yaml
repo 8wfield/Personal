@@ -1,0 +1,11 @@
+# 规则名称: Springer
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 5
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,apress.com'
+- 'DOMAIN-SUFFIX,springer.com'
+- 'DOMAIN-SUFFIX,springerlink.com'
+- 'DOMAIN-SUFFIX,springernature.com'
+- 'DOMAIN-SUFFIX,wkap.nl'

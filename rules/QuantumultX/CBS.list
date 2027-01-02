@@ -1,0 +1,46 @@
+# 规则名称: CBS
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/CBS.list
+# 规则统计: 40
+# 更新时间：2027-01-02 18:04:21
+
+HOST,cbsi.live.ott.irdeto.com,CBS
+HOST,cbsplaylistserver.aws.syncbak.com,CBS
+HOST,cbsservice.aws.syncbak.com,CBS
+HOST,link.theplatform.com,CBS
+HOST-SUFFIX,amlg.io,CBS
+HOST-SUFFIX,cbs,CBS
+HOST-SUFFIX,cbs.com,CBS
+HOST-SUFFIX,cbsaavideo.com,CBS
+HOST-SUFFIX,cbscorporation.com,CBS
+HOST-SUFFIX,cbsi.com,CBS
+HOST-SUFFIX,cbsi.live.ott.irdeto.com,CBS
+HOST-SUFFIX,cbsi.video,CBS
+HOST-SUFFIX,cbsiam.com,CBS
+HOST-SUFFIX,cbsig.net,CBS
+HOST-SUFFIX,cbsimg.net,CBS
+HOST-SUFFIX,cbsinteractive.com,CBS
+HOST-SUFFIX,cbsistatic.com,CBS
+HOST-SUFFIX,cbsivideo.com,CBS
+HOST-SUFFIX,cbsnews.com,CBS
+HOST-SUFFIX,cbsplaylistserver.aws.syncbak.com,CBS
+HOST-SUFFIX,cbspressexpress.com,CBS
+HOST-SUFFIX,cbsradio.com,CBS
+HOST-SUFFIX,cbsservice.aws.syncbak.com,CBS
+HOST-SUFFIX,cbssports.com,CBS
+HOST-SUFFIX,cbsstatic.com,CBS
+HOST-SUFFIX,cbsstore.com,CBS
+HOST-SUFFIX,cbssvideo.com,CBS
+HOST-SUFFIX,cbstelevisioncity.com,CBS
+HOST-SUFFIX,mtvnservices.com,CBS
+HOST-SUFFIX,paramount.com,CBS
+HOST-SUFFIX,paramountplus.com,CBS
+HOST-SUFFIX,pluto.tv,CBS
+HOST-SUFFIX,plutotv.net,CBS
+HOST-SUFFIX,pplusstatic.com,CBS
+HOST-SUFFIX,showtime.com,CBS
+HOST-SUFFIX,viacbs.com,CBS
+HOST-SUFFIX,viacom.com,CBS
+HOST-SUFFIX,viacomcbs.com,CBS
+HOST-SUFFIX,viacomcbspressexpress.com,CBS
+USER-AGENT,PPlus*,CBS

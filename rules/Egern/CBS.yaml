@@ -1,0 +1,51 @@
+# 规则名称: CBS
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/CBS.list
+# 规则统计: 40
+# 更新时间：2027-01-02 18:04:21
+
+domain_set:
+  - cbsi.live.ott.irdeto.com
+  - cbsplaylistserver.aws.syncbak.com
+  - cbsservice.aws.syncbak.com
+  - link.theplatform.com
+
+domain_suffix_set:
+  - amlg.io
+  - cbs
+  - cbs.com
+  - cbsaavideo.com
+  - cbscorporation.com
+  - cbsi.com
+  - cbsi.live.ott.irdeto.com
+  - cbsi.video
+  - cbsiam.com
+  - cbsig.net
+  - cbsimg.net
+  - cbsinteractive.com
+  - cbsistatic.com
+  - cbsivideo.com
+  - cbsnews.com
+  - cbsplaylistserver.aws.syncbak.com
+  - cbspressexpress.com
+  - cbsradio.com
+  - cbsservice.aws.syncbak.com
+  - cbssports.com
+  - cbsstatic.com
+  - cbsstore.com
+  - cbssvideo.com
+  - cbstelevisioncity.com
+  - mtvnservices.com
+  - paramount.com
+  - paramountplus.com
+  - pluto.tv
+  - plutotv.net
+  - pplusstatic.com
+  - showtime.com
+  - viacbs.com
+  - viacom.com
+  - viacomcbs.com
+  - viacomcbspressexpress.com
+
+user_agent_set:
+  - 'PPlus*'

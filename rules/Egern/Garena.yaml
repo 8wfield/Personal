@@ -1,0 +1,30 @@
+# 规则名称: Garena
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Garena.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Garena.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Garena.list
+# 规则统计: 19
+# 更新时间：2027-01-02 18:04:21
+
+domain_set:
+  - avatargarenanow-a.akamaihd.net
+  - cdngarenanow-a.akamaihd.net
+  - dlgarenanow-a.akamaihd.net
+  - dlmobilegarena-a.akamaihd.net
+
+domain_suffix_set:
+  - avatargarenanow-a.akamaihd.net
+  - cdngarenanow-a.akamaihd.net
+  - dlmobilegarena-a.akamaihd.net
+  - garena.co.id
+  - garena.co.th
+  - garena.com
+  - garena.live
+  - garena.my
+  - garena.ph
+  - garena.sg
+  - garena.tv
+  - garena.tw
+  - garena.vn
+  - garenanow.com
+  - seagroup.com

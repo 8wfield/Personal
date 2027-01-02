@@ -1,0 +1,15 @@
+# 规则名称: Peppy
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 10
+# 更新时间：2027-01-02 18:04:21
+
+HOST,a.ppy.sh,Peppy
+HOST,assets.ppy.sh,Peppy
+HOST,c.ppy.sh,Peppy
+HOST,lazer.ppy.sh,Peppy
+HOST,m1.ppy.sh,Peppy
+HOST,notify.ppy.sh,Peppy
+HOST,osu.ppy.sh,Peppy
+HOST,sentry.ppy.sh,Peppy
+HOST,spectator.ppy.sh,Peppy
+HOST-SUFFIX,ppy.sh,Peppy

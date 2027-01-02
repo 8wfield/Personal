@@ -1,0 +1,12 @@
+# 规则名称: OSChina
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 6
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,gitee.com'
+- 'DOMAIN-SUFFIX,gitee.io'
+- 'DOMAIN-SUFFIX,giteeusercontent.com'
+- 'DOMAIN-SUFFIX,moark.com'
+- 'DOMAIN-SUFFIX,oschina.cn'
+- 'DOMAIN-SUFFIX,oschina.net'

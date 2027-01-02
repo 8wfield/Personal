@@ -1,0 +1,20 @@
+# 规则名称: Hupu
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Hupu.list
+# 规则统计: 13
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - afpchinesesports.com
+  - goalhi.cn
+  - hellof1.com
+  - hoopchina.com
+  - hoopchina.com.cn
+  - hupu.com
+  - hupu.gg
+  - hupu.io
+  - hupucdn.com
+  - hupujrs.com
+  - shihuo.cn
+  - shihuocdn.cn
+  - vwanjia.com

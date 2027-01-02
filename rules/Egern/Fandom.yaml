@@ -1,0 +1,20 @@
+# 规则名称: Fandom
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 12
+# 更新时间：2027-01-02 18:04:21
+
+domain_set:
+  - fandom.zendesk.com
+
+domain_suffix_set:
+  - cortexrpg.com
+  - cursecdn.com
+  - dndbeyond.com
+  - fanatical.com
+  - fandom.com
+  - futhead.com
+  - gamepedia.com
+  - muthead.com
+  - wikia.com
+  - wikia.nocookie.net
+  - wikia.org

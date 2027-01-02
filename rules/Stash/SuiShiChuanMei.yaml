@@ -1,0 +1,20 @@
+# 规则名称: SuiShiChuanMei
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/SuiShiChuanMei.list
+# 规则统计: 14
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,91friend.com'
+- 'DOMAIN-SUFFIX,adsit.cn'
+- 'DOMAIN-SUFFIX,aojiamarly.com'
+- 'DOMAIN-SUFFIX,ebaidutv.com'
+- 'DOMAIN-SUFFIX,mipujia.cn'
+- 'DOMAIN-SUFFIX,mipujia.com'
+- 'DOMAIN-SUFFIX,mobhui.cn'
+- 'DOMAIN-SUFFIX,mobhui.com'
+- 'DOMAIN-SUFFIX,quyaoya.cn'
+- 'DOMAIN-SUFFIX,quyaoya.com'
+- 'DOMAIN-SUFFIX,smartsocial.cn'
+- 'DOMAIN-SUFFIX,socialjia.com'
+- 'DOMAIN-SUFFIX,socialpls.com'
+- 'DOMAIN-SUFFIX,weibopie.com'

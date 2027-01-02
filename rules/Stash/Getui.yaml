@@ -1,0 +1,13 @@
+# 规则名称: Getui
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 7
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,gepush.com'
+- 'DOMAIN-SUFFIX,getui.cn'
+- 'DOMAIN-SUFFIX,getui.com'
+- 'DOMAIN-SUFFIX,getui.net'
+- 'DOMAIN-SUFFIX,igehuo.com'
+- 'DOMAIN-SUFFIX,igetui.com'
+- 'DOMAIN-SUFFIX,igexin.com'

@@ -1,0 +1,14 @@
+# 规则名称: DynDNS
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/DynDNS.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/DynDNS.list
+# 规则统计: 8
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,blogdns.org,DynDNS
+HOST-SUFFIX,dyn.com,DynDNS
+HOST-SUFFIX,dyndns-ip.com,DynDNS
+HOST-SUFFIX,dyndns-pics.com,DynDNS
+HOST-SUFFIX,dyndns.org,DynDNS
+HOST-SUFFIX,from-pr.com,DynDNS
+HOST-SUFFIX,from-sd.com,DynDNS
+HOST-SUFFIX,is-a-hunter.com,DynDNS

@@ -1,0 +1,18 @@
+# 规则名称: Netlify
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 10
+# 更新时间：2027-01-02 18:04:21
+
+domain_set:
+  - acd89244c803f7181.awsglobalaccelerator.com
+  - afa7f374f51cc8991.awsglobalaccelerator.com
+  - d33wubrfki0l68.cloudfront.net
+
+domain_suffix_set:
+  - bitballoon.com
+  - netlify.app
+  - netlify.com
+  - netlifydns.com
+  - netlifystatus.com
+  - netlifyusercontent.com
+  - ntl.fyi

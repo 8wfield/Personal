@@ -1,0 +1,30 @@
+# 规则名称: CSDN
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/CSDN.list
+# 规则统计: 23
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - atomgit.com
+  - codechina.net
+  - csdn.com
+  - csdn.net
+  - csdn.net.cn
+  - csdnimg.cn
+  - csto.com
+  - datasea.cn
+  - gitbook.cn
+  - gitchat.cn
+  - gitcode.com
+  - gitcode.net
+  - iteye.com
+  - kaifayun.com
+  - linuxpower.com.cn
+  - powerlinux.com.cn
+  - programmer.com.cn
+  - programmer.net.cn
+  - qualcomm-challenge.com
+  - tinymind.cn
+  - tinymind.com
+  - tinymind.com.cn
+  - topcto50.com

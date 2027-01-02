@@ -1,0 +1,32 @@
+# 规则名称: Stackexchange
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Stackexchange.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Stackexchange.list
+# 规则统计: 25
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,askubuntu.com,Stackexchange
+HOST-SUFFIX,blogoverflow.com,Stackexchange
+HOST-SUFFIX,codeforaliving.io,Stackexchange
+HOST-SUFFIX,mathoverflow.net,Stackexchange
+HOST-SUFFIX,serverfault.com,Stackexchange
+HOST-SUFFIX,sstatic.net,Stackexchange
+HOST-SUFFIX,stackapps.com,Stackexchange
+HOST-SUFFIX,stackauth.com,Stackexchange
+HOST-SUFFIX,stackexchange.com,Stackexchange
+HOST-SUFFIX,stackmod.blog,Stackexchange
+HOST-SUFFIX,stackoverflow.blog,Stackexchange
+HOST-SUFFIX,stackoverflow.co,Stackexchange
+HOST-SUFFIX,stackoverflow.com,Stackexchange
+HOST-SUFFIX,stackoverflow.email,Stackexchange
+HOST-SUFFIX,stackoverflow.help,Stackexchange
+HOST-SUFFIX,stackoverflow.net,Stackexchange
+HOST-SUFFIX,stackoverflowbusiness.com,Stackexchange
+HOST-SUFFIX,stackoverflowcareers.com,Stackexchange
+HOST-SUFFIX,stackoverflowjobs.com,Stackexchange
+HOST-SUFFIX,stackoverflowsolutions.com,Stackexchange
+HOST-SUFFIX,stackoverflowteams.com,Stackexchange
+HOST-SUFFIX,stacksnippets.net,Stackexchange
+HOST-SUFFIX,superuser.com,Stackexchange
+HOST-SUFFIX,tex-talk.net,Stackexchange
+HOST-SUFFIX,thesffblog.com,Stackexchange

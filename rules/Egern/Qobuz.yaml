@@ -1,0 +1,44 @@
+# 规则名称: Qobuz
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Qobuz.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Qobuz.list
+# 规则统计: 33
+# 更新时间：2027-01-02 18:04:21
+
+no_resolve: true
+
+domain_suffix_set:
+  - cobeuz.fr
+  - cobuz.fr
+  - cobuzz.fr
+  - kobuz.fr
+  - qobuz.at
+  - qobuz.be
+  - qobuz.biz
+  - qobuz.ca
+  - qobuz.ch
+  - qobuz.co.uk
+  - qobuz.com
+  - qobuz.de
+  - qobuz.eu
+  - qobuz.fi
+  - qobuz.fr
+  - qobuz.gr
+  - qobuz.hk
+  - qobuz.info
+  - qobuz.it
+  - qobuz.lt
+  - qobuz.lu
+  - qobuz.net
+  - qobuz.org
+  - qobuz.pl
+  - qobuz.ro
+  - qobuz.se
+  - qobuz.tv
+  - qobuz.us
+  - quobuz.com
+  - quobuz.fr
+  - static-qobuz.com
+
+ip_cidr_set:
+  - 52.211.1.180/32
+  - 99.81.97.56/32

@@ -1,0 +1,8 @@
+# 规则名称: NaverTV
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/NaverTV.list
+# 规则统计: 3
+# 更新时间：2027-01-02 18:04:21
+
+DOMAIN-SUFFIX,naver.com
+DOMAIN-SUFFIX,smartmediarep.com
+USER-AGENT,Naver%20TV*

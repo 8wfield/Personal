@@ -1,0 +1,21 @@
+# 规则名称: 115
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/115.list
+# 规则统计: 15
+# 更新时间：2027-01-02 18:04:21
+
+HOST,fhnfile.oss-cn-shenzhen.aliyuncs.com,115
+HOST-SUFFIX,115.com,115
+HOST-SUFFIX,115cdn.com,115
+HOST-SUFFIX,115cdn.net,115
+HOST-SUFFIX,115cloud.cn,115
+HOST-SUFFIX,115cloud.com,115
+HOST-SUFFIX,115cloud.net,115
+HOST-SUFFIX,115img.com,115
+HOST-SUFFIX,115meta.com,115
+HOST-SUFFIX,115vod.com,115
+HOST-SUFFIX,116cd.cn,115
+HOST-SUFFIX,116cd.com,115
+HOST-SUFFIX,116cd.net,115
+HOST-SUFFIX,anxia.com,115
+HOST-SUFFIX,sq.cc,115

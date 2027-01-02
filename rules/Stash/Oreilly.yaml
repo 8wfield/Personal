@@ -1,0 +1,14 @@
+# 规则名称: Oreilly
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Oreilly.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Oreilly.list
+# 规则统计: 6
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,oreil.ly'
+- 'DOMAIN-SUFFIX,oreilly.com'
+- 'DOMAIN-SUFFIX,oreilly.com.cn'
+- 'DOMAIN-SUFFIX,oreilly.review'
+- 'DOMAIN-SUFFIX,oreillystatic.com'
+- 'DOMAIN-SUFFIX,orl.ly'

@@ -1,0 +1,15 @@
+# 规则名称: DynDNS
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/DynDNS.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/DynDNS.list
+# 规则统计: 8
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - blogdns.org
+  - dyn.com
+  - dyndns-ip.com
+  - dyndns-pics.com
+  - dyndns.org
+  - from-pr.com
+  - from-sd.com
+  - is-a-hunter.com

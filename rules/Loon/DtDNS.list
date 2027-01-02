@@ -1,0 +1,23 @@
+# 规则名称: DtDNS
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/DtDNS.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/DtDNS.list
+# 规则统计: 17
+# 更新时间：2027-01-02 18:04:21
+
+DOMAIN-SUFFIX,3d-game.com
+DOMAIN-SUFFIX,4irc.com
+DOMAIN-SUFFIX,b0ne.com
+DOMAIN-SUFFIX,chatnook.com
+DOMAIN-SUFFIX,darktech.org
+DOMAIN-SUFFIX,deaftone.com
+DOMAIN-SUFFIX,dtdns.com
+DOMAIN-SUFFIX,dtdns.net
+DOMAIN-SUFFIX,effers.com
+DOMAIN-SUFFIX,etowns.net
+DOMAIN-SUFFIX,etowns.org
+DOMAIN-SUFFIX,flnet.org
+DOMAIN-SUFFIX,gotgeeks.com
+DOMAIN-SUFFIX,scieron.com
+DOMAIN-SUFFIX,slyip.com
+DOMAIN-SUFFIX,slyip.net
+DOMAIN-SUFFIX,suroot.com

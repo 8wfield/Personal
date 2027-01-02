@@ -1,0 +1,22 @@
+# 规则名称: LiTV
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/LiTV.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/LiTV.list
+# 规则统计: 12
+# 更新时间：2027-01-02 18:04:21
+
+domain_set:
+  - litvfreemobile-hichannel.cdn.hinet.net
+  - ntdfreemobile-tgc.cdn.hinet.net
+  - ntdfreepc-tgc.cdn.hinet.net
+  - ntdfreetv-tgc.cdn.hinet.net
+  - ntdfreevcpc-tgc.cdn.hinet.net
+  - ntdofifreemobile-tgc.cdn.hinet.net
+  - ntdofifreepc-tgc.cdn.hinet.net
+  - ntdofifreetv-tgc.cdn.hinet.net
+  - ntdofifreevcpc-tgc.cdn.hinet.net
+
+domain_suffix_set:
+  - litv.tv
+  - litvfreepc.akamaized.net
+  - ofiii.com

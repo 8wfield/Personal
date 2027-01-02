@@ -1,0 +1,23 @@
+# 规则名称: Download
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Download.list
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Download.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Special/Download.list
+# 上游: https://raw.githubusercontent.com/NobyDa/Script/master/Surge/Download.list
+# 规则统计: 15
+# 更新时间：2027-01-02 18:04:21
+
+HOST-KEYWORD,aria2,Download
+HOST-KEYWORD,thunder,Download
+HOST-KEYWORD,xlliveud,Download
+HOST-KEYWORD,xunlei,Download
+HOST-KEYWORD,yunpan,Download
+HOST-SUFFIX,qbittorrent.org,Download
+HOST-SUFFIX,smtp,Download
+URL-REGEX,(.+.)?(torrent|announce.php?passkey=|tracker|BitTorrent|bt_key|ed2k|find_node|get_peers|info_hash|magnet:|peer_id=|xunlei)(..+)?,Download
+URL-REGEX,(.+.|^)(360|so|qihoo|360safe|qhimg|360totalsecurity|yunpan).(cn|com),Download
+URL-REGEX,(.+\.|^)(360|so)\.(cn|com),Download
+URL-REGEX,(.?)(xunlei|sandai|Thunder|XLLiveUD)(.),Download
+URL-REGEX,(Subject|HELO|SMTP),Download
+URL-REGEX,(api|ps|sv|offnavi|newvector|ulog.imap|newloc)(.map|).(baidu|n.shifen).com,Download
+URL-REGEX,(torrent|announce.php\?passkey=|tracker|BitTorrent|bt_key|ed2k|find_node|get_peers|info_hash|magnet:|peer_id=),Download
+URL-REGEX,assets\d+\.xboxlive\.(com|cn),Download

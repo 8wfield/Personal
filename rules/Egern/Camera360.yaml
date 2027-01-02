@@ -1,0 +1,14 @@
+# 规则名称: Camera360
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Camera360.list
+# 规则统计: 8
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - 360in.com
+  - 52photo.com
+  - c360dn.com
+  - camera360.com
+  - saladvideo.com
+  - yipai.info
+  - yipai360.com
+  - ypjc.cloud

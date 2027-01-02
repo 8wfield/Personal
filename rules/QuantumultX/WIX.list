@@ -1,0 +1,16 @@
+# 规则名称: WIX
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/WIX.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/WIX.list
+# 规则统计: 9
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,editorx.com,WIX
+HOST-SUFFIX,parastorage.com,WIX
+HOST-SUFFIX,wix-code.com,WIX
+HOST-SUFFIX,wix.com,WIX
+HOST-SUFFIX,wixanswers.com,WIX
+HOST-SUFFIX,wixapps.net,WIX
+HOST-SUFFIX,wixmp.com,WIX
+HOST-SUFFIX,wixsite.com,WIX
+HOST-SUFFIX,wixstatic.com,WIX

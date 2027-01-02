@@ -1,0 +1,15 @@
+# 规则名称: GooglePlay
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 10
+# 更新时间：2027-01-02 18:04:21
+
+HOST,redirector.c.play.google.com,GooglePlay
+DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$,GooglePlay
+DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$,GooglePlay
+HOST-SUFFIX,googleplay.com,GooglePlay
+HOST-SUFFIX,play-fe.googleapis.com,GooglePlay
+HOST-SUFFIX,play-games.googleusercontent.com,GooglePlay
+HOST-SUFFIX,play-lh.googleusercontent.com,GooglePlay
+HOST-SUFFIX,play.google.com,GooglePlay
+HOST-SUFFIX,play.googleapis.com,GooglePlay
+HOST-SUFFIX,xn--ngstr-lra8j.com,GooglePlay

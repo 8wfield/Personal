@@ -1,0 +1,15 @@
+# 规则名称: TongCheng
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/TongCheng.list
+# 规则统计: 8
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,17u.cn'
+- 'DOMAIN-SUFFIX,17u.net'
+- 'DOMAIN-SUFFIX,17usoft.com'
+- 'DOMAIN-SUFFIX,17usoft.net'
+- 'DOMAIN-SUFFIX,40017.cn'
+- 'DOMAIN-SUFFIX,elong.com'
+- 'DOMAIN-SUFFIX,elongstatic.com'
+- 'DOMAIN-SUFFIX,ly.com'

@@ -1,0 +1,19 @@
+# 规则名称: QingCloud
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/QingCloud.list
+# 规则统计: 12
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - anybox.com
+  - frontwize.com
+  - kubesphere.com.cn
+  - qingcache.com
+  - qingcloud.cn
+  - qingcloud.com
+  - qingcloud.com.cn
+  - qingstor.com
+  - qingstorage.com
+  - quanxiangyun.com
+  - routewize.com
+  - yunify.com

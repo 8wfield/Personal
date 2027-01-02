@@ -1,0 +1,13 @@
+# 规则名称: FengXing
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 7
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,fspcdn.com'
+- 'DOMAIN-SUFFIX,fun.tv'
+- 'DOMAIN-SUFFIX,funshion.com'
+- 'DOMAIN-SUFFIX,funshion.net'
+- 'DOMAIN-SUFFIX,ibidian.com'
+- 'DOMAIN-SUFFIX,jvcsmart.cn'
+- 'DOMAIN-SUFFIX,jvcsmart.com.cn'

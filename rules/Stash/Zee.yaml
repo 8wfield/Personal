@@ -1,0 +1,31 @@
+# 规则名称: Zee
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Zee.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Zee.list
+# 规则统计: 23
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN,zeenews-fonts.s3.amazonaws.com'
+- 'DOMAIN-SUFFIX,bgr.in'
+- 'DOMAIN-SUFFIX,bollywoodlife.com'
+- 'DOMAIN-SUFFIX,careerfundas.com'
+- 'DOMAIN-SUFFIX,cricketcountry.com'
+- 'DOMAIN-SUFFIX,dnai.in'
+- 'DOMAIN-SUFFIX,dnaindia.com'
+- 'DOMAIN-SUFFIX,earngeek.com'
+- 'DOMAIN-SUFFIX,ekhindi.com'
+- 'DOMAIN-SUFFIX,ind.sh'
+- 'DOMAIN-SUFFIX,india.com'
+- 'DOMAIN-SUFFIX,indiancolleges.com'
+- 'DOMAIN-SUFFIX,itripto.com'
+- 'DOMAIN-SUFFIX,oncars.in'
+- 'DOMAIN-SUFFIX,prepsure.com'
+- 'DOMAIN-SUFFIX,thehealthsite.com'
+- 'DOMAIN-SUFFIX,wionews.com'
+- 'DOMAIN-SUFFIX,yo1health.com'
+- 'DOMAIN-SUFFIX,zee.com'
+- 'DOMAIN-SUFFIX,zeebiz.com'
+- 'DOMAIN-SUFFIX,zeeentertainment.com'
+- 'DOMAIN-SUFFIX,zeenews-fonts.s3.amazonaws.com'
+- 'DOMAIN-SUFFIX,zeenews.com'

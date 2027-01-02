@@ -1,0 +1,9 @@
+# 规则名称: Dood
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Dood.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Dood.list
+# 规则统计: 3
+# 更新时间：2027-01-02 18:04:21
+
+DOMAIN-SUFFIX,dood.so
+DOMAIN-SUFFIX,dood.video
+DOMAIN-SUFFIX,doodcdn.com

@@ -1,0 +1,21 @@
+# 规则名称: OpenJSFoundation
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 13
+# 更新时间：2027-01-02 18:04:21
+
+domain_set:
+  - amp.akamaized.net
+  - cdn.ampproject.org
+
+domain_suffix_set:
+  - amp.dev
+  - ampproject.com
+  - ampproject.net
+  - ampproject.org
+  - electronjs.org
+  - jquery.com
+  - jquerymobile.com
+  - jqueryui.com
+  - mochajs.org
+  - nodejs.org
+  - openjsf.org

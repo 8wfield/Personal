@@ -1,0 +1,9 @@
+# 规则名称: FanFou
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/FanFou.list
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,comox.cn,FanFou
+HOST-SUFFIX,comum.cn,FanFou
+HOST-SUFFIX,ifanfou.cn,FanFou
+HOST-SUFFIX,mlj130.cn,FanFou

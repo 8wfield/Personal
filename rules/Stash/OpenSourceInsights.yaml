@@ -1,0 +1,10 @@
+# 规则名称: OpenSourceInsights
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,deps.dev'
+- 'DOMAIN-SUFFIX,deps.info'
+- 'DOMAIN-SUFFIX,opensourceinsight.dev'
+- 'DOMAIN-SUFFIX,opensourceinsights.dev'

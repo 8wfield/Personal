@@ -1,0 +1,14 @@
+# 规则名称: Signal
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 8
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,signal.art'
+- 'DOMAIN-SUFFIX,signal.group'
+- 'DOMAIN-SUFFIX,signal.link'
+- 'DOMAIN-SUFFIX,signal.me'
+- 'DOMAIN-SUFFIX,signal.org'
+- 'DOMAIN-SUFFIX,signal.tube'
+- 'DOMAIN-SUFFIX,signalusers.org'
+- 'DOMAIN-SUFFIX,whispersystems.org'

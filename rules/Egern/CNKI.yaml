@@ -1,0 +1,25 @@
+# 规则名称: CNKI
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/CNKI.list
+# 规则统计: 18
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - bbf.org.cn
+  - bjsbnet.com
+  - chndoi.cn
+  - chndoi.com
+  - chndoi.com.cn
+  - chndoi.net
+  - chndoi.org
+  - cnki.com.cn
+  - cnki.net
+  - cnkidoi.cn
+  - cnkidoi.com
+  - cnkidoi.net
+  - cnkidoi.org
+  - wuxizazhi.cn
+  - wuxizazhi.com
+  - wuxizazhi.com.cn
+  - wuxizazhi.net
+  - wuxizazhi.net.cn

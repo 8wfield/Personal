@@ -1,0 +1,13 @@
+# 规则名称: CnBlogs
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 8
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,blogjava.net,CnBlogs
+HOST-SUFFIX,cnblogs.com,CnBlogs
+HOST-SUFFIX,cnblogs.vip,CnBlogs
+HOST-SUFFIX,cnitblog.com,CnBlogs
+HOST-SUFFIX,cnweblog.com,CnBlogs
+HOST-SUFFIX,cppblog.com,CnBlogs
+HOST-SUFFIX,phpweblog.net,CnBlogs
+HOST-SUFFIX,teachblog.net,CnBlogs

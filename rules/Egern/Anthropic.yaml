@@ -1,0 +1,67 @@
+# 规则名称: Anthropic
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/anthropic.list
+# 上游: https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/refs/heads/master/Anthropic.yaml
+# 规则统计: 47
+# 更新时间：2027-01-02 18:04:21
+
+no_resolve: true
+
+domain_set:
+  - anthropic-com.ghost.io
+  - anthropic.auth0.com
+  - anthropic.com.cdn.cloudflare.net
+  - cdn.growthbook.io
+  - cdn.usefathom.com
+  - http-intake.logs.us5.datadoghq.com
+  - o1158394.ingest.us.sentry.io
+  - servd-anthropic-website.b-cdn.net
+  - storage.googleapis.com
+
+domain_suffix_set:
+  - ant.dev
+  - anthropic.com
+  - anthropic.com.cn
+  - anthropic.team
+  - antspace.dev
+  - chatbotclaude.com
+  - clau.de
+  - claude.ai
+  - claude.app
+  - claude.com
+  - claude.dev
+  - claude.new
+  - claude.site
+  - claudeacademy.com
+  - claudemcpclient.com
+  - claudemcpcontent.com
+  - claudepages.dev
+  - claudestudio.com
+  - claudeusercontent.com
+  - intercom.io
+  - intercomcdn.com
+  - interface.feedback
+  - lcicat.org
+  - lcicollections.org
+  - mcpservertest.online
+  - modelcontextprotocol.com
+  - modelcontextprotocol.io
+  - modelcontextprotocol.net
+  - modelcontextprotocol.org
+  - muthos.com
+  - sillylittleguy.org
+  - statsigapi.net
+
+domain_keyword_set:
+  - datadog
+  - sentry
+  - sift
+
+ip_cidr_set:
+  - 160.79.104.0/21
+
+ip_cidr6_set:
+  - 2607:6bc0::/32
+
+asn_set:
+  - '399358'

@@ -1,0 +1,14 @@
+# 规则名称: WBGames
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 6
+# 更新时间：2027-01-02 18:04:21
+
+domain_set:
+  - datarouter.apps.netherrealm.com
+  - wb-agora-hydra-file-storage-k1.s3.amazonaws.com
+
+domain_suffix_set:
+  - warnerbrosgames.com
+  - wbagora.com
+  - wbgames.com
+  - wbinsights.com

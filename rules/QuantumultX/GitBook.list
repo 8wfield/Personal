@@ -1,0 +1,10 @@
+# 规则名称: GitBook
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Gitbook.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Gitbook.list
+# 规则统计: 3
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,gitbook.com,GitBook
+HOST-SUFFIX,gitbook.io,GitBook
+HOST-SUFFIX,gitbook.zendesk.com,GitBook

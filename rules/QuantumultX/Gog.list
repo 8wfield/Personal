@@ -1,0 +1,20 @@
+# 规则名称: Gog
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Gog.list
+# 规则统计: 14
+# 更新时间：2027-01-02 18:04:21
+
+HOST,gog-cdn-lumen.secure2.footprint.net,Gog
+HOST,gog-cdn.akamaized.net,Gog
+HOST,gog.qtlglb.com,Gog
+HOST-SUFFIX,gog-services.com,Gog
+HOST-SUFFIX,gog-statics.com,Gog
+HOST-SUFFIX,gog.com,Gog
+HOST-SUFFIX,gog.qtlglb.com,Gog
+HOST-SUFFIX,gogalaxy.com,Gog
+HOST-SUFFIX,gogalaxy.gog-statics.com,Gog
+HOST-SUFFIX,insights-collector.gog.com,Gog
+HOST-SUFFIX,menu-static.gog-statics.com,Gog
+HOST-SUFFIX,productcard.gog-statics.com,Gog
+HOST-SUFFIX,static-login.gog-statics.com,Gog
+HOST-SUFFIX,www4-static.gog-statics.com,Gog

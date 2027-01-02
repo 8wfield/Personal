@@ -1,0 +1,29 @@
+# 规则名称: WanMeiShiJie
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/WanMeiShiJie.list
+# 规则统计: 22
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - 111.com
+  - 88.com
+  - 88y.cn
+  - allhistory.com
+  - chengjiaxiangqin.cn
+  - counter-strike.cn
+  - counter-strike.com.cn
+  - csgo.com.cn
+  - email.cn
+  - laohu.com
+  - perfectlingo.com
+  - pwcinema.com
+  - pwesports.cn
+  - pwrd.com
+  - pwrdoverseagame.com
+  - pwrdoverseas.com
+  - wanmei.com
+  - wanmei.net
+  - wmsj.cn
+  - wmupd.com
+  - wmupd.com.cn
+  - wmwm.com

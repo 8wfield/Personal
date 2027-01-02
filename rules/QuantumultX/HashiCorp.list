@@ -1,0 +1,15 @@
+# 规则名称: HashiCorp
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/HashiCorp.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/HashiCorp.list
+# 规则统计: 8
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,consul.io,HashiCorp
+HOST-SUFFIX,hashicorp.com,HashiCorp
+HOST-SUFFIX,nomadproject.io,HashiCorp
+HOST-SUFFIX,packer.io,HashiCorp
+HOST-SUFFIX,terraform.io,HashiCorp
+HOST-SUFFIX,vagrantcloud.com,HashiCorp
+HOST-SUFFIX,vagrantup.com,HashiCorp
+HOST-SUFFIX,vaultproject.io,HashiCorp

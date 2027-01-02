@@ -1,0 +1,50 @@
+# 规则名称: Epic
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Epic.yaml
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Epic.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Epicgames.list
+# 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Games/Epic.list
+# 规则统计: 36
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - 3lateral.com
+  - artstation.com
+  - artstationmedia.com
+  - battlebreakers.com
+  - capturingreality.com
+  - cubicmotion.com
+  - eac-cdn.com
+  - easy.ac
+  - easyanticheat.net
+  - egdownload.fastly-edge.com
+  - epicgames.com
+  - epicgames.dev
+  - epicgamescdn.com
+  - fab.com
+  - fortnite-vod.akamaized.net
+  - fortnite.com
+  - helpshift.com
+  - hyprsense.com
+  - ol.epicgames.com
+  - paragon.com
+  - playparagon.com
+  - quixel.com
+  - quixel.se
+  - radgametools.com
+  - realityscan.com
+  - roborecall.com
+  - shadowcomplex.com
+  - sketchfab.com
+  - spyjinx.com
+  - twinmotion.com
+  - unrealengine.com
+  - unrealtournament.com
+
+domain_keyword_set:
+  - epicgames
+
+domain_regex_set:
+  - '^cdn\d-epicgames-\d+\.file\.myqcloud\.com$'
+  - '^epicgames-download\d-\d+\.file\.myqcloud\.com$'
+  - '^epicgames-download\d\.akamaized\.net$'

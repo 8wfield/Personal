@@ -1,0 +1,17 @@
+# 规则名称: HanYi
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/HanYi.list
+# 规则统计: 10
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN,hellofontpreview.oss-cn-beijing.aliyuncs.com'
+- 'DOMAIN,hellowebfonts.oss-cn-beijing.aliyuncs.com'
+- 'DOMAIN-SUFFIX,fontstar.com.cn'
+- 'DOMAIN-SUFFIX,fontstudio.cn'
+- 'DOMAIN-SUFFIX,hanyi.com'
+- 'DOMAIN-SUFFIX,hanyi.com.cn'
+- 'DOMAIN-SUFFIX,hellofont.cn'
+- 'DOMAIN-SUFFIX,hellowebfont.com'
+- 'DOMAIN-SUFFIX,ifont.cn'
+- 'DOMAIN-SUFFIX,joytype.com'

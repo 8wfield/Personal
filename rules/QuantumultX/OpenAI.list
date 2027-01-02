@@ -1,0 +1,64 @@
+# 规则名称: OpenAI
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/openai.list
+# 上游: https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/refs/heads/master/OpenAI.yaml
+# 规则统计: 57
+# 更新时间：2027-01-02 18:04:21
+
+HOST,api.statsig.com,OpenAI
+HOST,browser-intake-datadoghq.com,OpenAI
+HOST,cdn.workos.com,OpenAI
+HOST,challenges.cloudflare.com,OpenAI
+HOST,client-api.arkoselabs.com,OpenAI
+HOST,forwarder.workos.com,OpenAI
+HOST,frontend-apps-multi-region.workos.com,OpenAI
+HOST,images.workoscdn.com,OpenAI
+HOST,js.stripe.com,OpenAI
+HOST,o207216.ingest.sentry.io,OpenAI
+HOST,o207216.ingest.us.sentry.io,OpenAI
+HOST,o33249.ingest.sentry.io,OpenAI
+HOST,o33249.ingest.us.sentry.io,OpenAI
+HOST,openai-api.arkoselabs.com,OpenAI
+HOST,openai.qualtrics.com,OpenAI
+HOST,openaiapi-site.azureedge.net,OpenAI
+HOST,openaiassets.blob.core.windows.net,OpenAI
+HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,OpenAI
+HOST,openaicom.imgix.net,OpenAI
+HOST,openaicomproductionae4b.blob.core.windows.net,OpenAI
+HOST,production-openaicom-storage.azureedge.net,OpenAI
+HOST,rum.browser-intake-datadoghq.com,OpenAI
+HOST,setup.workos.com,OpenAI
+HOST,workos.imgix.net,OpenAI
+HOST-KEYWORD,chatgpt,OpenAI
+HOST-KEYWORD,chatgpt-async-webps-prod,OpenAI
+HOST-KEYWORD,codex,OpenAI
+HOST-KEYWORD,openai,OpenAI
+DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$,OpenAI
+HOST-SUFFIX,ai.com,OpenAI
+HOST-SUFFIX,chat.com,OpenAI
+HOST-SUFFIX,chatgpt.com,OpenAI
+HOST-SUFFIX,chatgpt.livekit.cloud,OpenAI
+HOST-SUFFIX,chatgpt.site,OpenAI
+HOST-SUFFIX,crixet.com,OpenAI
+HOST-SUFFIX,host.livekit.cloud,OpenAI
+HOST-SUFFIX,intercom.io,OpenAI
+HOST-SUFFIX,intercomcdn.com,OpenAI
+HOST-SUFFIX,oaistatic.com,OpenAI
+HOST-SUFFIX,oaistatsig.com,OpenAI
+HOST-SUFFIX,oaiusercontent.com,OpenAI
+HOST-SUFFIX,openai.com,OpenAI
+HOST-SUFFIX,openai.com.cdn.cloudflare.net,OpenAI
+HOST-SUFFIX,openai.org,OpenAI
+HOST-SUFFIX,openaiapi-site.azureedge.net,OpenAI
+HOST-SUFFIX,openaicom.imgix.net,OpenAI
+HOST-SUFFIX,openaifoundation.org,OpenAI
+HOST-SUFFIX,openaimerge.com,OpenAI
+HOST-SUFFIX,searchgpt.com,OpenAI
+HOST-SUFFIX,sora.com,OpenAI
+HOST-SUFFIX,statsigapi.net,OpenAI
+HOST-SUFFIX,turn.livekit.cloud,OpenAI
+IP-ASN,401518,OpenAI
+IP-CIDR,199.47.142.0/23,OpenAI
+IP-CIDR,24.199.123.28/32,OpenAI
+IP-CIDR,64.23.132.171/32,OpenAI
+IP6-CIDR,2604:f20::/32,OpenAI

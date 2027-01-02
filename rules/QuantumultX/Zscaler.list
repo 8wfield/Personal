@@ -1,0 +1,22 @@
+# 规则名称: Zscaler
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 17
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,securecloudtransformation.com,Zscaler
+HOST-SUFFIX,securitypreview.com,Zscaler
+HOST-SUFFIX,threatlabz.com,Zscaler
+HOST-SUFFIX,zdxbeta.net,Zscaler
+HOST-SUFFIX,zdxcloud.net,Zscaler
+HOST-SUFFIX,zpagov.net,Zscaler
+HOST-SUFFIX,zpath.com,Zscaler
+HOST-SUFFIX,zscaler.com,Zscaler
+HOST-SUFFIX,zscaler.jp,Zscaler
+HOST-SUFFIX,zscaler.net,Zscaler
+HOST-SUFFIX,zscalerbeta.net,Zscaler
+HOST-SUFFIX,zscalergov.net,Zscaler
+HOST-SUFFIX,zscalerone.net,Zscaler
+HOST-SUFFIX,zscalershift.com,Zscaler
+HOST-SUFFIX,zscalerthree.net,Zscaler
+HOST-SUFFIX,zscalertwo.net,Zscaler
+HOST-SUFFIX,zscloud.net,Zscaler

@@ -1,0 +1,32 @@
+# 规则名称: DMM
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Dmm.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/DMM.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/DMM.list
+# 规则统计: 24
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - akabeesoft2.com
+  - akabeesoft3.com
+  - akatsukiworks.com
+  - alicesoft.com
+  - api-p.videomarket.jp
+  - cosmiccute.com
+  - ddo.jp
+  - dmm-extension.com
+  - dmm.co.jp
+  - dmm.com
+  - dmm.hk
+  - dmmapis.com
+  - dmmrex.com
+  - fanza.jp
+  - fout.jp
+  - gmossp-sp.jp
+  - hibiki-site.com
+  - i-mobile.co.jp
+  - impact-ad.jp
+  - ladsp.com
+  - microad.jp
+  - minori.ph
+  - tenco.cc
+  - wheel-soft.com

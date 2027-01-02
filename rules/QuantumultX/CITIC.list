@@ -1,0 +1,38 @@
+# 规则名称: CITIC
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/CITIC.list
+# 规则统计: 32
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,aibank.com,CITIC
+HOST-SUFFIX,cfc108.com,CITIC
+HOST-SUFFIX,chinaamc.com,CITIC
+HOST-SUFFIX,citic,CITIC
+HOST-SUFFIX,citic-prudential.com.cn,CITIC
+HOST-SUFFIX,citic.com,CITIC
+HOST-SUFFIX,citicaibank.cn,CITIC
+HOST-SUFFIX,citicbank.cn,CITIC
+HOST-SUFFIX,citicbank.com,CITIC
+HOST-SUFFIX,citicbank.com.cn,CITIC
+HOST-SUFFIX,citicbank.net,CITIC
+HOST-SUFFIX,citicbank.net.cn,CITIC
+HOST-SUFFIX,citicbank.org,CITIC
+HOST-SUFFIX,citicbank.org.cn,CITIC
+HOST-SUFFIX,citiccapital.com,CITIC
+HOST-SUFFIX,citicgroup.com.cn,CITIC
+HOST-SUFFIX,citiciam.com,CITIC
+HOST-SUFFIX,citicifh.com,CITIC
+HOST-SUFFIX,citicprufunds.com.cn,CITIC
+HOST-SUFFIX,citics.com,CITIC
+HOST-SUFFIX,citics.com.hk,CITIC
+HOST-SUFFIX,citicsf.com,CITIC
+HOST-SUFFIX,clsa.com,CITIC
+HOST-SUFFIX,cncbinternational.com,CITIC
+HOST-SUFFIX,csc108.com,CITIC
+HOST-SUFFIX,csci.hk,CITIC
+HOST-SUFFIX,ecitic.com,CITIC
+HOST-SUFFIX,ecitic.net,CITIC
+HOST-SUFFIX,group.citic,CITIC
+HOST-SUFFIX,nic.citic,CITIC
+HOST-SUFFIX,xn--fiq64b,CITIC
+HOST-SUFFIX,集团.中信,CITIC

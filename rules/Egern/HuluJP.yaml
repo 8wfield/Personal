@@ -1,0 +1,12 @@
+# 规则名称: HuluJP
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/HuluJapan.list
+# 规则统计: 6
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - happyon.jp
+  - hjholdings.jp
+  - hulu.jp
+  - prod.hjholdings.tv
+  - streaks.jp
+  - yb.uncn.jp

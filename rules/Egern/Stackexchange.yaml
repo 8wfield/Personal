@@ -1,0 +1,33 @@
+# 规则名称: Stackexchange
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Stackexchange.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Stackexchange.list
+# 规则统计: 25
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - askubuntu.com
+  - blogoverflow.com
+  - codeforaliving.io
+  - mathoverflow.net
+  - serverfault.com
+  - sstatic.net
+  - stackapps.com
+  - stackauth.com
+  - stackexchange.com
+  - stackmod.blog
+  - stackoverflow.blog
+  - stackoverflow.co
+  - stackoverflow.com
+  - stackoverflow.email
+  - stackoverflow.help
+  - stackoverflow.net
+  - stackoverflowbusiness.com
+  - stackoverflowcareers.com
+  - stackoverflowjobs.com
+  - stackoverflowsolutions.com
+  - stackoverflowteams.com
+  - stacksnippets.net
+  - superuser.com
+  - tex-talk.net
+  - thesffblog.com

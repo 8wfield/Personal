@@ -1,0 +1,12 @@
+# 规则名称: Disqus
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Disqus.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Disqus.list
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,disq.us'
+- 'DOMAIN-SUFFIX,disqus.com'
+- 'DOMAIN-SUFFIX,disquscdn.com'
+- 'DOMAIN-SUFFIX,disqusservice.com'

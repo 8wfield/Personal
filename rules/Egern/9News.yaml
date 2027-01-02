@@ -1,0 +1,22 @@
+# 规则名称: 9News
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/9News.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/9News.list
+# 规则统计: 14
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - 9cdn.net
+  - 9nation.com.au
+  - 9news.com.au
+  - 9now.com.au
+  - freeviewplus.net.au
+  - mi9.com.au
+  - mi9cdn.com
+  - nine.com.au
+  - nineentertainment.com.au
+  - nineentertainmentco.com.au
+  - ninemediaroom.com.au
+  - ninemsn.com.au
+  - static9.net.au
+  - yourtv.com.au

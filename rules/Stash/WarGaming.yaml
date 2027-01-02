@@ -1,0 +1,18 @@
+# 规则名称: WarGaming
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 12
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,masteroforion.com'
+- 'DOMAIN-SUFFIX,wargaming.com'
+- 'DOMAIN-SUFFIX,wargaming.net'
+- 'DOMAIN-SUFFIX,wgcdn.co'
+- 'DOMAIN-SUFFIX,wgcrowd.io'
+- 'DOMAIN-SUFFIX,worldoftanks.com'
+- 'DOMAIN-SUFFIX,worldoftanks.eu'
+- 'DOMAIN-SUFFIX,worldofwarplanes.com'
+- 'DOMAIN-SUFFIX,worldofwarships.asia'
+- 'DOMAIN-SUFFIX,worldofwarships.com'
+- 'DOMAIN-SUFFIX,wotblitz.com'
+- 'DOMAIN-SUFFIX,wowsblitz.com'

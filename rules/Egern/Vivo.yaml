@@ -1,0 +1,24 @@
+# 规则名称: Vivo
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Vivo.list
+# 规则统计: 17
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - bbk.com
+  - bbktel.com.cn
+  - blueos.com.cn
+  - budingscan.com
+  - funtouchos.com
+  - gdbbk.com
+  - iqoo.com
+  - vivo.cn
+  - vivo.com
+  - vivo.com.cn
+  - vivo.xyz
+  - vivoglobal.com
+  - vivosjpt.com
+  - vivotc.com
+  - vmic.xyz
+  - vsearch.club
+  - vvstc.com

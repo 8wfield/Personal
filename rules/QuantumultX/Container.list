@@ -1,0 +1,16 @@
+# 规则名称: Container
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 11
+# 更新时间：2027-01-02 18:04:21
+
+DOMAIN-REGEX,.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$,Container
+HOST-SUFFIX,azurecr.cn,Container
+HOST-SUFFIX,azurecr.io,Container
+HOST-SUFFIX,docker.io,Container
+HOST-SUFFIX,ecr.aws,Container
+HOST-SUFFIX,gcr.io,Container
+HOST-SUFFIX,ghcr.io,Container
+HOST-SUFFIX,mcr.microsoft.com,Container
+HOST-SUFFIX,quay.io,Container
+HOST-SUFFIX,registry.gitlab.com,Container
+HOST-SUFFIX,registry.k8s.io,Container

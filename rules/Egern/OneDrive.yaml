@@ -1,0 +1,33 @@
+# 规则名称: OneDrive
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/OneDrive.list
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/OneDrive.yaml
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/OneDrive.list
+# 规则统计: 22
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - 1drv.com
+  - 1drv.ms
+  - livefilestore.com
+  - microsoftpersonalcontent.com
+  - oneclient.sfx.ms
+  - onedrive.co
+  - onedrive.co.uk
+  - onedrive.com
+  - onedrive.eu
+  - onedrive.live.com
+  - onedrive.net
+  - onedrive.org
+  - photos.live.com
+  - sharepoint.com
+  - sharepointonline.com
+  - skydrive.wns.windows.com
+  - spoprod-a.akamaihd.net
+  - storage.live.com
+  - storage.msn.com
+
+domain_keyword_set:
+  - 1drv
+  - onedrive
+  - skydrive

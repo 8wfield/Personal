@@ -1,0 +1,10 @@
+# 规则名称: MOMOShop
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/momoshop.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/momoshop.list
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,momo.dm,MOMOShop
+HOST-SUFFIX,momo5188.com,MOMOShop
+HOST-SUFFIX,momomall.com.tw,MOMOShop
+HOST-SUFFIX,momoshop.com.tw,MOMOShop

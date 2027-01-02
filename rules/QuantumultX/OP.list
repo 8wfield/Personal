@@ -1,0 +1,9 @@
+# 规则名称: OP
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/OP.list
+# 规则统计: 3
+# 更新时间：2027-01-02 18:04:21
+
+HOST,opgg-static.akamaized.net,OP
+HOST-SUFFIX,op.gg,OP
+HOST-SUFFIX,opgg-static.akamaized.net,OP

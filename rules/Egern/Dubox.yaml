@@ -1,0 +1,10 @@
+# 规则名称: Dubox
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Dubox.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Dubox.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Dubox.list
+# 规则统计: 2
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - dubox.com
+  - duboxcdn.com

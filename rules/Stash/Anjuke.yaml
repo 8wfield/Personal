@@ -1,0 +1,14 @@
+# 规则名称: Anjuke
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Anjuke.list
+# 规则统计: 8
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,aifang.com'
+- 'DOMAIN-SUFFIX,aifcdn.com'
+- 'DOMAIN-SUFFIX,ajkinclude.com'
+- 'DOMAIN-SUFFIX,anjuke.cn'
+- 'DOMAIN-SUFFIX,anjuke.com'
+- 'DOMAIN-SUFFIX,anjukestatic.com'
+- 'DOMAIN-SUFFIX,jikejia.cn'
+- 'DOMAIN-SUFFIX,安居客.com'

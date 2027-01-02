@@ -1,0 +1,15 @@
+# 规则名称: Notion
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Notion.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Notion.list
+# 规则统计: 7
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - notion-static.com
+  - notion-status.com
+  - notion.com
+  - notion.new
+  - notion.site
+  - notion.so
+  - notionusercontent.com

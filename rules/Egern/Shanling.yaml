@@ -1,0 +1,11 @@
+# 规则名称: Shanling
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Shanling.list
+# 规则统计: 5
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - onixhiend.com
+  - shanling.com
+  - 山灵.com
+  - 山灵数码.com
+  - 山灵音响.com

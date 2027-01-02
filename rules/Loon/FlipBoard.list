@@ -1,0 +1,8 @@
+# 规则名称: FlipBoard
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/FlipBoard.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/FlipBoard.list
+# 规则统计: 2
+# 更新时间：2027-01-02 18:04:21
+
+DOMAIN-SUFFIX,flipboard.com
+DOMAIN-SUFFIX,flipchina.cn

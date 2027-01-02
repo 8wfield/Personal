@@ -1,0 +1,12 @@
+# 规则名称: LvMiLianChuang
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/LvMiLianChuang.list
+# 规则统计: 6
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,aqara.cn'
+- 'DOMAIN-SUFFIX,aqara.com'
+- 'DOMAIN-SUFFIX,aqara.com.cn'
+- 'DOMAIN-SUFFIX,lumiunited.cn'
+- 'DOMAIN-SUFFIX,lumiunited.com'
+- 'DOMAIN-SUFFIX,lumiunited.com.cn'

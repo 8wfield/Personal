@@ -1,0 +1,33 @@
+# 规则名称: Gettyimages
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Gettyimages.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Gettyimages.list
+# 规则统计: 25
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,gettyimages.ae'
+- 'DOMAIN-SUFFIX,gettyimages.at'
+- 'DOMAIN-SUFFIX,gettyimages.be'
+- 'DOMAIN-SUFFIX,gettyimages.ca'
+- 'DOMAIN-SUFFIX,gettyimages.ch'
+- 'DOMAIN-SUFFIX,gettyimages.co.jp'
+- 'DOMAIN-SUFFIX,gettyimages.co.nz'
+- 'DOMAIN-SUFFIX,gettyimages.co.uk'
+- 'DOMAIN-SUFFIX,gettyimages.com'
+- 'DOMAIN-SUFFIX,gettyimages.com.au'
+- 'DOMAIN-SUFFIX,gettyimages.com.br'
+- 'DOMAIN-SUFFIX,gettyimages.com.mx'
+- 'DOMAIN-SUFFIX,gettyimages.de'
+- 'DOMAIN-SUFFIX,gettyimages.dk'
+- 'DOMAIN-SUFFIX,gettyimages.es'
+- 'DOMAIN-SUFFIX,gettyimages.fi'
+- 'DOMAIN-SUFFIX,gettyimages.fr'
+- 'DOMAIN-SUFFIX,gettyimages.hk'
+- 'DOMAIN-SUFFIX,gettyimages.ie'
+- 'DOMAIN-SUFFIX,gettyimages.in'
+- 'DOMAIN-SUFFIX,gettyimages.it'
+- 'DOMAIN-SUFFIX,gettyimages.nl'
+- 'DOMAIN-SUFFIX,gettyimages.no'
+- 'DOMAIN-SUFFIX,gettyimages.pt'
+- 'DOMAIN-SUFFIX,gettyimages.se'

@@ -1,0 +1,23 @@
+# 规则名称: GaoDe
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/GaoDe.list
+# 规则统计: 16
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - a-map.cn
+  - a-map.co
+  - a-map.link
+  - a-map.vip
+  - acloudrender.com
+  - adashx.ut.amap.com
+  - amap.com
+  - amap.net
+  - amapauto.com
+  - anav.com
+  - autonavi.com
+  - dualstack-logs.amap.com
+  - gaode.com
+  - logs.amap.com
+  - optimus-ads.amap.com
+  - v6-adashx.ut.amap.com

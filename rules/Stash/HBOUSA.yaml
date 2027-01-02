@@ -1,0 +1,20 @@
+# 规则名称: HBOUSA
+# 上游: https://raw.githubusercontent.com/luuanng/surge/main/HBOUSA.list
+# 规则统计: 14
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN,wmff.warnermediacdn.com'
+- 'DOMAIN-SUFFIX,cinemax.com'
+- 'DOMAIN-SUFFIX,execute-api.ap-southeast-1.amazonaws.com'
+- 'DOMAIN-SUFFIX,execute-api.us-east-1.amazonaws.com'
+- 'DOMAIN-SUFFIX,forthethrone.com'
+- 'DOMAIN-SUFFIX,hbo.com'
+- 'DOMAIN-SUFFIX,hbogeo.cust.footprint.net'
+- 'DOMAIN-SUFFIX,hbogo.com'
+- 'DOMAIN-SUFFIX,hbomax.com'
+- 'DOMAIN-SUFFIX,hbomaxcdn.com'
+- 'DOMAIN-SUFFIX,manifest.prod.boltdns.net'
+- 'DOMAIN-SUFFIX,maxgo.com'
+- 'DOMAIN-SUFFIX,youboranqs01.com'
+- 'USER-AGENT,HBOMAX*'

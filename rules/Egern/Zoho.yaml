@@ -1,0 +1,21 @@
+# 规则名称: Zoho
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Zoho.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Zoho.list
+# 规则统计: 13
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - zoho.com
+  - zoho.com.au
+  - zoho.eu
+  - zoho.in
+  - zohocdn.com
+  - zohomeetups.com
+  - zohomerchandise.com
+  - zohopublic.com
+  - zohoschools.com
+  - zohostatic.com
+  - zohostatic.in
+  - zohouniversity.com
+  - zohowebstatic.com

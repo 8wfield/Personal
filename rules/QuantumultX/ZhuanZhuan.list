@@ -1,0 +1,9 @@
+# 规则名称: ZhuanZhuan
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ZhuanZhuan.list
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,zhuan-zhuan.cn,ZhuanZhuan
+HOST-SUFFIX,zhuancorp.com,ZhuanZhuan
+HOST-SUFFIX,zhuanspirit.com,ZhuanZhuan
+HOST-SUFFIX,zhuanzhuan.com,ZhuanZhuan

@@ -1,0 +1,13 @@
+# 规则名称: FamilyMart
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 7
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,famifun.com.tw'
+- 'DOMAIN-SUFFIX,family.co.jp'
+- 'DOMAIN-SUFFIX,family.com.tw'
+- 'DOMAIN-SUFFIX,familymart.com.cn'
+- 'DOMAIN-SUFFIX,familymart.com.my'
+- 'DOMAIN-SUFFIX,familymart.com.ph'
+- 'DOMAIN-SUFFIX,famima.vn'

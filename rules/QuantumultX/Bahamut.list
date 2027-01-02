@@ -1,0 +1,15 @@
+# 规则名称: Bahamut
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Bahamut.yaml
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Bahamut.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Bahamut.list
+# 规则统计: 7
+# 更新时间：2027-01-02 18:04:21
+
+HOST,bahamut.akamaized.net,Bahamut
+HOST,gamer-cds.cdn.hinet.net,Bahamut
+HOST,gamer2-cds.cdn.hinet.net,Bahamut
+HOST-SUFFIX,bahamut.akamaized.net,Bahamut
+HOST-SUFFIX,bahamut.com.tw,Bahamut
+HOST-SUFFIX,gamer.com.tw,Bahamut
+USER-AGENT,Anime*,Bahamut

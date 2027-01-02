@@ -1,0 +1,15 @@
+# 规则名称: ITV
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/ITV.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/ITV.list
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+domain_set:
+  - itvpnpmobile-a.akamaihd.net
+
+domain_suffix_set:
+  - itv.com
+  - itvstatic.com
+
+user_agent_set:
+  - 'ITV_Player*'

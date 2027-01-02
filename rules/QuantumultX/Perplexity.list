@@ -1,0 +1,10 @@
+# 规则名称: Perplexity
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 5
+# 更新时间：2027-01-02 18:04:21
+
+HOST,ppl-ai-file-upload.s3.amazonaws.com,Perplexity
+HOST,pplx-res.cloudinary.com,Perplexity
+HOST-SUFFIX,perplexity.ai,Perplexity
+HOST-SUFFIX,perplexity.com,Perplexity
+HOST-SUFFIX,pplx.ai,Perplexity

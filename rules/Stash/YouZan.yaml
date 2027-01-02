@@ -1,0 +1,14 @@
+# 规则名称: YouZan
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/YouZan.list
+# 规则统计: 7
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,daogou.ai'
+- 'DOMAIN-SUFFIX,koudaitong.com'
+- 'DOMAIN-SUFFIX,quntuantuan.cn'
+- 'DOMAIN-SUFFIX,xinlingshou.com'
+- 'DOMAIN-SUFFIX,youzan.com'
+- 'DOMAIN-SUFFIX,youzanyun.com'
+- 'DOMAIN-SUFFIX,yzcdn.cn'

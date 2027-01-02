@@ -1,0 +1,14 @@
+# 规则名称: DianCeWangKe
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/DianCeWangKe.list
+# 规则统计: 8
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,pgyer.cc'
+- 'DOMAIN-SUFFIX,pgyer.com'
+- 'DOMAIN-SUFFIX,pgyer.im'
+- 'DOMAIN-SUFFIX,qcers.com'
+- 'DOMAIN-SUFFIX,qcers.net'
+- 'DOMAIN-SUFFIX,testin.im'
+- 'DOMAIN-SUFFIX,tracup.com'
+- 'DOMAIN-SUFFIX,xcxwo.com'

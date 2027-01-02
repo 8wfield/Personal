@@ -1,0 +1,11 @@
+# 规则名称: Hpplay
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/hpplay.list
+# 规则统计: 6
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,hpplay.cn,Hpplay
+HOST-SUFFIX,hpplay.com.cn,Hpplay
+HOST-SUFFIX,mirrorcast.cn,Hpplay
+HOST-SUFFIX,mirrorcast.com.cn,Hpplay
+HOST-SUFFIX,mirrorcast.tv,Hpplay
+HOST-SUFFIX,乐播.com,Hpplay

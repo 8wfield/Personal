@@ -1,0 +1,15 @@
+# 规则名称: TongCheng
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/TongCheng.list
+# 规则统计: 8
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - 17u.cn
+  - 17u.net
+  - 17usoft.com
+  - 17usoft.net
+  - 40017.cn
+  - elong.com
+  - elongstatic.com
+  - ly.com

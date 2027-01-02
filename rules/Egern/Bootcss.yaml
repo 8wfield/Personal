@@ -1,0 +1,11 @@
+# 规则名称: Bootcss
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Bootcss.list
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - bootcdn.cn
+  - bootcdn.net
+  - bootcss.com
+  - phpcomposer.com

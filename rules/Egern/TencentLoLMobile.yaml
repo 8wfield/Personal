@@ -1,0 +1,9 @@
+# 规则名称: TencentLoLMobile
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TencentLolm.list
+# 规则统计: 3
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - riotcdn.net
+  - riotgames.com
+  - wr.pvp.net

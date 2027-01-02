@@ -1,0 +1,14 @@
+# 规则名称: Embl
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Embl.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Embl.list
+# 规则统计: 7
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,ebi.ac.uk,Embl
+HOST-SUFFIX,embl-hamburg.de,Embl
+HOST-SUFFIX,embl.de,Embl
+HOST-SUFFIX,embl.fr,Embl
+HOST-SUFFIX,embl.it,Embl
+HOST-SUFFIX,embl.org,Embl
+HOST-SUFFIX,emblstatic.net,Embl

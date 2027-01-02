@@ -1,0 +1,9 @@
+# 规则名称: ReadTheDocs
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,readthedocs-hosted.com,ReadTheDocs
+HOST-SUFFIX,readthedocs.com,ReadTheDocs
+HOST-SUFFIX,readthedocs.io,ReadTheDocs
+HOST-SUFFIX,readthedocs.org,ReadTheDocs

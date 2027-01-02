@@ -1,0 +1,28 @@
+# 规则名称: SFExpress
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/SF-Express.list
+# 规则统计: 22
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,feng1.com,SFExpress
+HOST-SUFFIX,fslinker.com,SFExpress
+HOST-SUFFIX,hbjia.net,SFExpress
+HOST-SUFFIX,ibobscs.com,SFExpress
+HOST-SUFFIX,rongechain.com,SFExpress
+HOST-SUFFIX,sf-airlines.com,SFExpress
+HOST-SUFFIX,sf-cityrush.com,SFExpress
+HOST-SUFFIX,sf-express.com,SFExpress
+HOST-SUFFIX,sf-financial.com,SFExpress
+HOST-SUFFIX,sf-international.com,SFExpress
+HOST-SUFFIX,sf-intra-city.com,SFExpress
+HOST-SUFFIX,sf-jf.com,SFExpress
+HOST-SUFFIX,sf-saas.cn,SFExpress
+HOST-SUFFIX,sf-saas.com,SFExpress
+HOST-SUFFIX,sf-saas.com.cn,SFExpress
+HOST-SUFFIX,sf-tech.com.cn,SFExpress
+HOST-SUFFIX,sf.cn,SFExpress
+HOST-SUFFIX,sfair.com,SFExpress
+HOST-SUFFIX,sfbuy.com,SFExpress
+HOST-SUFFIX,sfcar.hk,SFExpress
+HOST-SUFFIX,sffix.cn,SFExpress
+HOST-SUFFIX,sfgy.org,SFExpress

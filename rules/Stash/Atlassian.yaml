@@ -1,0 +1,19 @@
+# 规则名称: Atlassian
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Atlassian.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Atlassian.list
+# 规则统计: 11
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,atl-paas.net'
+- 'DOMAIN-SUFFIX,atlassian-dev.net'
+- 'DOMAIN-SUFFIX,atlassian.com'
+- 'DOMAIN-SUFFIX,atlassian.net'
+- 'DOMAIN-SUFFIX,bitbucket.io'
+- 'DOMAIN-SUFFIX,bitbucket.org'
+- 'DOMAIN-SUFFIX,jira.com'
+- 'DOMAIN-SUFFIX,ss-inf.net'
+- 'DOMAIN-SUFFIX,statuspage.io'
+- 'DOMAIN-SUFFIX,trello.com'
+- 'DOMAIN-SUFFIX,trellocdn.com'

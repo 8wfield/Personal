@@ -1,0 +1,19 @@
+# 规则名称: AndroidDownload
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 11
+# 更新时间：2027-01-02 18:04:21
+
+domain_set:
+  - apkmirror.disqus.com
+
+domain_suffix_set:
+  - apkcombo.com
+  - apkmirror.com
+  - apkpure.com
+  - apkpure.net
+  - apkpures.xyz
+  - cdnpure.com
+  - pureapk.com
+  - uptodown.com
+  - utdstc.com
+  - winudf.com

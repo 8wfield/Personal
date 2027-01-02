@@ -1,0 +1,17 @@
+# 规则名称: AnTianKeJi
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/AnTianKeJi.list
+# 规则统计: 11
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,antiy.cn'
+- 'DOMAIN-SUFFIX,antiy.com'
+- 'DOMAIN-SUFFIX,antiy.net.cn'
+- 'DOMAIN-SUFFIX,antiycloud.com'
+- 'DOMAIN-SUFFIX,avlinsight.com'
+- 'DOMAIN-SUFFIX,avlsec.com'
+- 'DOMAIN-SUFFIX,avlyun.cn'
+- 'DOMAIN-SUFFIX,avlyun.com'
+- 'DOMAIN-SUFFIX,avlyun.net'
+- 'DOMAIN-SUFFIX,avlyun.org'
+- 'DOMAIN-SUFFIX,cloud-backup.com.cn'

@@ -1,0 +1,19 @@
+# 规则名称: RTHK
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/RTHK.list
+# 规则统计: 13
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN,rthklive2-lh.akamaihd.net'
+- 'DOMAIN,rthkradio1-live.akamaized.net'
+- 'DOMAIN,rthkradio2-live.akamaized.net'
+- 'DOMAIN,rthkradio3-live.akamaized.net'
+- 'DOMAIN,rthkradio4-live.akamaized.net'
+- 'DOMAIN,rthkradio5-live.akamaized.net'
+- 'DOMAIN,rthkradiocmgrgb-live.akamaized.net'
+- 'DOMAIN,rthkradiocnrhk-live.akamaized.net'
+- 'DOMAIN,rthkradiopth-live.akamaized.net'
+- 'DOMAIN,rthktv31-live.akamaized.net'
+- 'DOMAIN,rthktv32-live.akamaized.net'
+- 'DOMAIN-SUFFIX,rthk.hk'
+- 'DOMAIN-SUFFIX,rthk.org.hk'

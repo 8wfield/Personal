@@ -1,0 +1,27 @@
+# 规则名称: Garena
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Garena.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Garena.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Garena.list
+# 规则统计: 19
+# 更新时间：2027-01-02 18:04:21
+
+HOST,avatargarenanow-a.akamaihd.net,Garena
+HOST,cdngarenanow-a.akamaihd.net,Garena
+HOST,dlgarenanow-a.akamaihd.net,Garena
+HOST,dlmobilegarena-a.akamaihd.net,Garena
+HOST-SUFFIX,avatargarenanow-a.akamaihd.net,Garena
+HOST-SUFFIX,cdngarenanow-a.akamaihd.net,Garena
+HOST-SUFFIX,dlmobilegarena-a.akamaihd.net,Garena
+HOST-SUFFIX,garena.co.id,Garena
+HOST-SUFFIX,garena.co.th,Garena
+HOST-SUFFIX,garena.com,Garena
+HOST-SUFFIX,garena.live,Garena
+HOST-SUFFIX,garena.my,Garena
+HOST-SUFFIX,garena.ph,Garena
+HOST-SUFFIX,garena.sg,Garena
+HOST-SUFFIX,garena.tv,Garena
+HOST-SUFFIX,garena.tw,Garena
+HOST-SUFFIX,garena.vn,Garena
+HOST-SUFFIX,garenanow.com,Garena
+HOST-SUFFIX,seagroup.com,Garena

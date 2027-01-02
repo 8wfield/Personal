@@ -1,0 +1,21 @@
+# 规则名称: CHT
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/CHT.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/CHT.list
+# 规则统计: 15
+# 更新时间：2027-01-02 18:04:21
+
+HOST,litvfreemobile-hichannel.cdn.hinet.net,CHT
+HOST-SUFFIX,apl-hamivideo.cdn.hinet.net,CHT
+HOST-SUFFIX,cht.com.tw,CHT
+HOST-SUFFIX,chtf.org.tw,CHT
+HOST-SUFFIX,emome.net,CHT
+HOST-SUFFIX,gtlsca.nat.gov.tw,CHT
+HOST-SUFFIX,hamivideo.hinet.net,CHT
+HOST-SUFFIX,hinet.net,CHT
+HOST-SUFFIX,litv.tv,CHT
+HOST-SUFFIX,mobilelive-hamivideo.cdn.hinet.net,CHT
+HOST-SUFFIX,ofiii.com,CHT
+HOST-SUFFIX,scc.ott.hinet.net,CHT
+HOST-SUFFIX,static-hamivideo.cdn.hinet.net,CHT
+HOST-SUFFIX,weblive-hamivideo.cdn.hinet.net,CHT
+HOST-SUFFIX,xuite.net,CHT

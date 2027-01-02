@@ -1,0 +1,9 @@
+# 规则名称: iTalkBB
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/iTalkBB.list
+# 规则统计: 3
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,api.tv.colnv.com'
+- 'DOMAIN-SUFFIX,italkbb.com'
+- 'DOMAIN-SUFFIX,italkbbtv.com'

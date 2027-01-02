@@ -1,0 +1,10 @@
+# 规则名称: VipShop
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Vip.list
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - appsimg.com
+  - appvipshop.com
+  - vip.com
+  - vipstatic.com

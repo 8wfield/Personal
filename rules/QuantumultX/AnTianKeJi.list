@@ -1,0 +1,16 @@
+# 规则名称: AnTianKeJi
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/AnTianKeJi.list
+# 规则统计: 11
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,antiy.cn,AnTianKeJi
+HOST-SUFFIX,antiy.com,AnTianKeJi
+HOST-SUFFIX,antiy.net.cn,AnTianKeJi
+HOST-SUFFIX,antiycloud.com,AnTianKeJi
+HOST-SUFFIX,avlinsight.com,AnTianKeJi
+HOST-SUFFIX,avlsec.com,AnTianKeJi
+HOST-SUFFIX,avlyun.cn,AnTianKeJi
+HOST-SUFFIX,avlyun.com,AnTianKeJi
+HOST-SUFFIX,avlyun.net,AnTianKeJi
+HOST-SUFFIX,avlyun.org,AnTianKeJi
+HOST-SUFFIX,cloud-backup.com.cn,AnTianKeJi

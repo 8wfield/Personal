@@ -1,0 +1,13 @@
+# 规则名称: UBI
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/UBI.list
+# 规则统计: 7
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,ubi.com'
+- 'DOMAIN-SUFFIX,ubisoft-orbit-savegames.s3.amazonaws.com'
+- 'DOMAIN-SUFFIX,ubisoft-uplay-savegames.s3.amazonaws.com'
+- 'DOMAIN-SUFFIX,ubisoft.com'
+- 'DOMAIN-SUFFIX,ubisoftconnect.com'
+- 'DOMAIN-SUFFIX,uplay.com'
+- 'DOMAIN-SUFFIX,uplaypc-s-ubisoft.cdn.ubi.com'

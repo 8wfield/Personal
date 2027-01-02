@@ -1,0 +1,14 @@
+# 规则名称: Gucci
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Gucci.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Gucci.list
+# 规则统计: 7
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,chimeforchange.org,Gucci
+HOST-SUFFIX,gucci,Gucci
+HOST-SUFFIX,gucci.cn,Gucci
+HOST-SUFFIX,gucci.com,Gucci
+HOST-SUFFIX,guccimuseo.com,Gucci
+HOST-SUFFIX,guccitimeless.com,Gucci
+HOST-SUFFIX,regiongold.com,Gucci

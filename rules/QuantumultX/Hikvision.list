@@ -1,0 +1,13 @@
+# 规则名称: Hikvision
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 8
+# 更新时间：2027-01-02 18:04:21
+
+HOST-SUFFIX,eziot.com,Hikvision
+HOST-SUFFIX,ezviz.com,Hikvision
+HOST-SUFFIX,hik-cloud.com,Hikvision
+HOST-SUFFIX,hik-express.com,Hikvision
+HOST-SUFFIX,hikiot.com,Hikvision
+HOST-SUFFIX,hikmall.com,Hikvision
+HOST-SUFFIX,hikvision.com,Hikvision
+HOST-SUFFIX,ys7.com,Hikvision

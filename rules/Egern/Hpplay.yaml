@@ -1,0 +1,12 @@
+# 规则名称: Hpplay
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/hpplay.list
+# 规则统计: 6
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - hpplay.cn
+  - hpplay.com.cn
+  - mirrorcast.cn
+  - mirrorcast.com.cn
+  - mirrorcast.tv
+  - 乐播.com

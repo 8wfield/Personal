@@ -1,0 +1,9 @@
+# 规则名称: ApplePodcasts
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+HOST,amp-api.podcasts.apple.com,ApplePodcasts
+HOST,podcasts.apple.com,ApplePodcasts
+HOST-SUFFIX,applepodcasts.com,ApplePodcasts
+HOST-SUFFIX,podcasts.apple.com,ApplePodcasts

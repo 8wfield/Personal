@@ -1,0 +1,10 @@
+# 规则名称: JOOX
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/JOOX.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/JOOX.list
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+DOMAIN-KEYWORD,jooxweb-api
+DOMAIN-SUFFIX,joox.com
+USER-AGENT,JOOX*
+USER-AGENT,WeMusic*

@@ -1,0 +1,18 @@
+# 规则名称: Wikipedia
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Wikipedia.list
+# 规则统计: 12
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,mediawiki.org'
+- 'DOMAIN-SUFFIX,wikibooks.org'
+- 'DOMAIN-SUFFIX,wikidata.org'
+- 'DOMAIN-SUFFIX,wikileaks.org'
+- 'DOMAIN-SUFFIX,wikimedia.org'
+- 'DOMAIN-SUFFIX,wikinews.org'
+- 'DOMAIN-SUFFIX,wikipedia.org'
+- 'DOMAIN-SUFFIX,wikiquote.org'
+- 'DOMAIN-SUFFIX,wikisource.org'
+- 'DOMAIN-SUFFIX,wikiversity.org'
+- 'DOMAIN-SUFFIX,wikivoyage.org'
+- 'DOMAIN-SUFFIX,wiktionary.org'

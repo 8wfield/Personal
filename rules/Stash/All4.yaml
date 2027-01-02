@@ -1,0 +1,10 @@
+# 规则名称: All4
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/All4.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/All4.list
+# 规则统计: 3
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,c4assets.com'
+- 'DOMAIN-SUFFIX,channel4.com'
+- 'USER-AGENT,All4*'

@@ -1,0 +1,23 @@
+# 规则名称: Migu
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Migu.list
+# 规则统计: 15
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - 12530.com
+  - cmvideo.cn
+  - lovev.cn
+  - lovev.com
+  - migu.cn
+  - migucc.cn
+  - migucdn.cn
+  - migucloud.com
+  - migufm.com
+  - migugk.com
+  - migutv.com
+  - miguvideo.com
+  - miguvideo.com.cn
+
+user_agent_set:
+  - '%E5%92%AA%E5%92%95%E8%A7%86%E9%A2%91'
+  - 'MiguVideo*'

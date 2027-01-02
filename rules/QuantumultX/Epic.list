@@ -1,0 +1,45 @@
+# 规则名称: Epic
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Epic.yaml
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Epic.list
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Epicgames.list
+# 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Games/Epic.list
+# 规则统计: 36
+# 更新时间：2027-01-02 18:04:21
+
+HOST-KEYWORD,epicgames,Epic
+DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$,Epic
+DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$,Epic
+DOMAIN-REGEX,^epicgames-download\d\.akamaized\.net$,Epic
+HOST-SUFFIX,3lateral.com,Epic
+HOST-SUFFIX,artstation.com,Epic
+HOST-SUFFIX,artstationmedia.com,Epic
+HOST-SUFFIX,battlebreakers.com,Epic
+HOST-SUFFIX,capturingreality.com,Epic
+HOST-SUFFIX,cubicmotion.com,Epic
+HOST-SUFFIX,eac-cdn.com,Epic
+HOST-SUFFIX,easy.ac,Epic
+HOST-SUFFIX,easyanticheat.net,Epic
+HOST-SUFFIX,egdownload.fastly-edge.com,Epic
+HOST-SUFFIX,epicgames.com,Epic
+HOST-SUFFIX,epicgames.dev,Epic
+HOST-SUFFIX,epicgamescdn.com,Epic
+HOST-SUFFIX,fab.com,Epic
+HOST-SUFFIX,fortnite-vod.akamaized.net,Epic
+HOST-SUFFIX,fortnite.com,Epic
+HOST-SUFFIX,helpshift.com,Epic
+HOST-SUFFIX,hyprsense.com,Epic
+HOST-SUFFIX,ol.epicgames.com,Epic
+HOST-SUFFIX,paragon.com,Epic
+HOST-SUFFIX,playparagon.com,Epic
+HOST-SUFFIX,quixel.com,Epic
+HOST-SUFFIX,quixel.se,Epic
+HOST-SUFFIX,radgametools.com,Epic
+HOST-SUFFIX,realityscan.com,Epic
+HOST-SUFFIX,roborecall.com,Epic
+HOST-SUFFIX,shadowcomplex.com,Epic
+HOST-SUFFIX,sketchfab.com,Epic
+HOST-SUFFIX,spyjinx.com,Epic
+HOST-SUFFIX,twinmotion.com,Epic
+HOST-SUFFIX,unrealengine.com,Epic
+HOST-SUFFIX,unrealtournament.com,Epic

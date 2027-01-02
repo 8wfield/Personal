@@ -1,0 +1,8 @@
+# 规则名称: DuiTang
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 2
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,dtstatic.com'
+- 'DOMAIN-SUFFIX,duitang.com'

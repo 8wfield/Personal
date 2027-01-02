@@ -1,0 +1,26 @@
+# 规则名称: Unity
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Unity.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Unity.list
+# 规则统计: 18
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - analytics.cloud.unity3d.com
+  - cdp.cloud.unity3d.com
+  - config.uca.cloud.unity3d.com
+  - iads.unity3d.com
+  - multiplay.cn
+  - perf-events.cloud.unity3d.com
+  - perf.cloud.unity3d.com
+  - prd-lender.cdp.internal.unity3d.com
+  - unity.cn
+  - unity.com
+  - unity3d.com
+  - unity3dusercontent.com
+  - unityads.unity3d.com
+  - unitychina.cn
+  - unityedu.cn
+  - unityedu.com
+  - unityedu.com.cn
+  - vivox.com

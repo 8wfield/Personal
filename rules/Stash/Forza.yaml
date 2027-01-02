@@ -1,0 +1,11 @@
+# 规则名称: Forza
+# 上游: https://github.com/v2fly/domain-list-community
+# 规则统计: 5
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN,prodforza.blob.core.windows.net'
+- 'DOMAIN-SUFFIX,forza.net'
+- 'DOMAIN-SUFFIX,forzamotorsport.net'
+- 'DOMAIN-SUFFIX,forzaracingchampionship.com'
+- 'DOMAIN-SUFFIX,forzarc.com'

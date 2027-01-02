@@ -1,0 +1,14 @@
+# 规则名称: Pinduoduo
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/PDD.list
+# 规则统计: 7
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,pddcdn.com'
+- 'DOMAIN-SUFFIX,pddim.com'
+- 'DOMAIN-SUFFIX,pddpic.com'
+- 'DOMAIN-SUFFIX,pddugc.com'
+- 'DOMAIN-SUFFIX,pinduoduo.com'
+- 'DOMAIN-SUFFIX,pinduoduo.net'
+- 'DOMAIN-SUFFIX,yangkeduo.com'

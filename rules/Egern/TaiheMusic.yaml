@@ -1,0 +1,21 @@
+# 规则名称: TaiheMusic
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/TaiheMusic.list
+# 规则统计: 12
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - 91q.com
+  - dmhmusic.com
+  - qianqian.com
+  - showstart.com
+  - submusic.cn
+  - taihe.com
+  - taihemusic.cn
+  - th-music.com
+  - ttplayer.com
+  - youyou.com
+  - youyou001.com
+
+user_agent_set:
+  - 'baiduyinyue'

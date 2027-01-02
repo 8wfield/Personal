@@ -1,0 +1,10 @@
+# 规则名称: WenJuanXing
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/WenJuanXing.list
+# 规则统计: 4
+# 更新时间：2027-01-02 18:04:21
+
+payload:
+- 'DOMAIN-SUFFIX,sojump.com'
+- 'DOMAIN-SUFFIX,wjx.cn'
+- 'DOMAIN-SUFFIX,wjx.com'
+- 'DOMAIN-SUFFIX,wjx.top'

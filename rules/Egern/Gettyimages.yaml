@@ -1,0 +1,33 @@
+# 规则名称: Gettyimages
+# 上游: https://github.com/v2fly/domain-list-community
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Gettyimages.yaml
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Gettyimages.list
+# 规则统计: 25
+# 更新时间：2027-01-02 18:04:21
+
+domain_suffix_set:
+  - gettyimages.ae
+  - gettyimages.at
+  - gettyimages.be
+  - gettyimages.ca
+  - gettyimages.ch
+  - gettyimages.co.jp
+  - gettyimages.co.nz
+  - gettyimages.co.uk
+  - gettyimages.com
+  - gettyimages.com.au
+  - gettyimages.com.br
+  - gettyimages.com.mx
+  - gettyimages.de
+  - gettyimages.dk
+  - gettyimages.es
+  - gettyimages.fi
+  - gettyimages.fr
+  - gettyimages.hk
+  - gettyimages.ie
+  - gettyimages.in
+  - gettyimages.it
+  - gettyimages.nl
+  - gettyimages.no
+  - gettyimages.pt
+  - gettyimages.se
