@@ -1,0 +1,197 @@
+# ============================================================
+# 图标集同步（Qure SVG / Qure 彩色 / Forward）
+# 作用：把 Valiumlove/lanxu-icons 的三个图标集同步到本仓库：
+#         Qure SVG（6076 个）  -> Icons/QureSVG/       + sets/qure-svg.json
+#         Qure 彩色（348 个）  -> Icons/QureColor/     + sets/qure-color.json
+#         Forward（565 个）    -> Icons/GinibondForward/ + sets/ginibond-forward.json
+#       清单格式与上游一致，URL 指向本仓库，Loon 等可直接导入。
+# 增量：用上游 git tree 的 blob SHA 对比本地清单，
+#       只下载新增/变更的图标，删除上游已移除的，不全量重下。
+# 触发：每天自动跑一次，也可在 Actions 页面手动触发。
+# ============================================================
+name: 图标集同步
+
+on:
+  schedule:
+    # 每天 00:47 UTC（北京时间 08:47）跑，避开整点拥堵
+    - cron: '47 0 * * *'
+  workflow_dispatch:
+
+# 同一分支同时只跑一个，避免两次提交互相覆盖
+concurrency:
+  group: icons-sync-${{ github.ref }}
+  cancel-in-progress: false
+
+# 需要写权限把图标提交回仓库
+permissions:
+  contents: write
+
+env:
+  TZ: Asia/Shanghai
+  ICON_WORKERS: '16'  # 并发下载图标的线程数
+
+jobs:
+  build:
+    name: 同步图标集
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1  # 只拉最新一层，够用且快
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Sync icons
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PYEOF'
+          import concurrent.futures as futures
+          import json
+          import os
+          import sys
+          import urllib.request
+
+          # 要同步的图标集：(上游清单文件名, 本仓库图标目录)
+          SETS = [
+              ("qure-svg.json", "Icons/QureSVG"),
+              ("qure-color.json", "Icons/QureColor"),
+              ("ginibond-forward.json", "Icons/GinibondForward"),
+          ]
+          UPSTREAM_REPO = "Valiumlove/lanxu-icons"
+          UPSTREAM_BASE = f"https://raw.githubusercontent.com/{UPSTREAM_REPO}/main/sets"
+          UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                              "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"}
+
+          def fetch(url, retries=3, timeout=45):
+              # 带重试的下载；失败返回 None
+              last = None
+              for _ in range(retries):
+                  try:
+                      headers = dict(UA)
+                      token = os.environ.get("GITHUB_TOKEN")
+                      if token and "api.github.com" in url:
+                          headers["Authorization"] = f"Bearer {token}"
+                      req = urllib.request.Request(url, headers=headers)
+                      with urllib.request.urlopen(req, timeout=timeout) as resp:
+                          return resp.read()
+                  except Exception as exc:
+                      last = exc
+              print(f"::warning::下载失败 {url} -> {last}", file=sys.stderr)
+              return None
+
+          def sync_set(set_file, local_dir, tree):
+              local_set_path = os.path.join("sets", set_file)
+              manifest_path = os.path.join(local_dir, ".manifest.json")  # 记录已同步的 blob SHA
+              # 1. 拉上游清单，拿到全部图标名与下载地址
+              raw = fetch(f"{UPSTREAM_BASE}/{set_file}")
+              if not raw:
+                  print(f"::error::[{set_file}] 上游清单拉取失败", file=sys.stderr)
+                  return False
+              upstream = json.loads(raw)
+              # 本地文件名取 URL 的 basename（有的清单 name 不带扩展名，如 Forward）
+              icons = {i["url"].rsplit("/", 1)[-1]: i["url"] for i in upstream.get("icons", [])}
+              print(f"[{set_file}] 上游图标: {len(icons)} 个")
+
+              # 2. 从上游 git tree 拿每个图标的 blob SHA，用于增量对比
+              #    上游目录由清单 URL 推导：.../icons/<目录>/<文件>
+              upstream_dir = icons[next(iter(icons))].split("/main/")[1].rsplit("/", 1)[0] + "/" if icons else ""
+              shas = {x["path"][len(upstream_dir):]: x["sha"] for x in tree
+                      if x["path"].startswith(upstream_dir) and x["type"] == "blob"}
+
+              # 3. 对比本地清单，算出要下载和要删除的
+              os.makedirs(local_dir, exist_ok=True)
+              os.makedirs("sets", exist_ok=True)
+              try:
+                  old = json.load(open(manifest_path, encoding="utf-8"))
+              except (OSError, ValueError):
+                  old = {}
+              todo = [n for n in icons
+                      if old.get(n) != shas.get(n) or not os.path.exists(os.path.join(local_dir, n))]
+              removed = [n for n in old if n not in icons]
+              print(f"[{set_file}] 待下载: {len(todo)}，待删除: {len(removed)}")
+
+              # 4. 并发下载新增/变更的图标
+              def download(name):
+                  data = fetch(icons[name])
+                  if data is None:
+                      return name, False
+                  with open(os.path.join(local_dir, name), "wb") as fh:
+                      fh.write(data)
+                  return name, True
+
+              failed = []
+              if todo:
+                  workers = int(os.environ.get("ICON_WORKERS", "16"))
+                  with futures.ThreadPoolExecutor(max_workers=workers) as pool:
+                      for name, ok in pool.map(download, todo):
+                          if not ok:
+                              failed.append(name)
+              for name in removed:
+                  try:
+                      os.remove(os.path.join(local_dir, name))
+                  except OSError:
+                      pass
+
+              # 5. 更新本地 SHA 清单（下载失败的不记，下次重试）
+              manifest = {n: shas[n] for n in icons if n in shas and n not in failed}
+              with open(manifest_path, "w", encoding="utf-8") as fh:
+                  json.dump(manifest, fh, ensure_ascii=False, sort_keys=True, indent=1)
+
+              # 6. 生成指向本仓库的图标集清单（格式与上游一致：name + icons[{name,url}]）
+              repo = os.environ.get("GITHUB_REPOSITORY", "8wfield/Personal")
+              branch = os.environ.get("GITHUB_REF_NAME", "main")
+              base = f"https://raw.githubusercontent.com/{repo}/{branch}/{local_dir}"
+              local_set = {
+                  "name": upstream.get("name", "Qure SVG"),
+                  "icons": [{"name": n, "url": f"{base}/{n}"} for n in sorted(icons)],
+              }
+              with open(local_set_path, "w", encoding="utf-8") as fh:
+                  json.dump(local_set, fh, ensure_ascii=False, indent=1)
+              print(f"[{set_file}] 完成: 同步 {len(icons) - len(failed)}/{len(icons)}，失败 {len(failed)}")
+              if failed:
+                  print(f"::warning::下载失败 {len(failed)}: {', '.join(failed[:20])}")
+
+              return True
+
+          def main():
+              # 上游 git tree 只拉一次，三个图标集共用
+              tree_raw = fetch(f"https://api.github.com/repos/{UPSTREAM_REPO}/git/trees/main?recursive=1")
+              tree = json.loads(tree_raw).get("tree", []) if tree_raw else []
+              ok = all([sync_set(set_file, local_dir, tree) for set_file, local_dir in SETS])
+              if not ok:
+                  sys.exit(1)
+
+          if __name__ == "__main__":
+              main()
+          PYEOF
+
+      # 有变化才提交推送；推送冲突时 rebase 后重试，最多 3 次
+      - name: Commit changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "没有变化，跳过提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: 同步图标集 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            if git push; then
+              echo "推送成功"
+              exit 0
+            fi
+            git pull --rebase --autostash || true
+            sleep 5
+          done
+          echo "推送失败" >&2
+          exit 1
