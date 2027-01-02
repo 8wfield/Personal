@@ -95,7 +95,7 @@ jobs:
               ("URL-REGEX", "url_regex_set"), ("IP-ASN", "asn_set"), ("DEST-PORT", "dest_port_set"),
               ("PROTOCOL", "protocol_set")]
           # Egern 里这些类型的值要加单引号（正则/UA 含特殊字符）
-          QUOTED = {"DOMAIN-REGEX", "USER-AGENT", "URL-REGEX", "IP-ASN"}
+          QUOTED = {"DOMAIN-REGEX", "USER-AGENT", "URL-REGEX", "IP-ASN", "DOMAIN-WILDCARD"}  # 通配值以 * 开头，不加引号 YAML 会当成别名报错
           # IP 类规则在 Surge/Loon 里要带 no-resolve，Egern 里开 no_resolve
           IP_TYPES = ("IP-CIDR", "IP-CIDR6", "IP-ASN")
           # 行尾的 no-resolve 等标记，解析时先剥掉，输出时按平台再加
@@ -228,6 +228,11 @@ jobs:
               if line.startswith(".") and "," not in line:
                   return f"DOMAIN-SUFFIX,{line[1:].lower()}"
               if "," not in line:
+                  # 裸 IP / CIDR 行（如 Telegram cidr.txt）
+                  if re.fullmatch(r"\d+\.\d+\.\d+\.\d+(/\d+)?", line):
+                      return f"IP-CIDR,{line if '/' in line else line + '/32'}"
+                  if ":" in line and re.fullmatch(r"[0-9a-fA-F:]+(/\d+)?", line):
+                      return f"IP-CIDR6,{line if '/' in line else line + '/128'}"
                   if re.fullmatch(r"[a-zA-Z0-9.*-]+(\.[a-zA-Z0-9-]+)+", line):
                       return f"{'DOMAIN-WILDCARD' if '*' in line else 'DOMAIN'},{line.lower()}"
                   return None
@@ -288,6 +293,33 @@ jobs:
               return out
 
           # 一组规则：遍历全部上游源抓取合并，set 去重后排序
+          def sanitize(rule):
+              # 域名值含空格/逗号/斜杠/冒号的永远匹配不上（如上游混入的 "domestic media.cc"），丢弃；
+              # CIDR 主机位非零的掩码到网络地址（如 118.144.88.215/28 -> 118.144.88.208/28）
+              head, value = rule.split(",", 1)
+              if head in ("DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-WILDCARD", "DOMAIN-KEYWORD"):
+                  return None if re.search(r"[\s,/:]", value) else rule
+              if head in ("IP-CIDR", "IP-CIDR6"):
+                  try:
+                      import ipaddress
+                      return f"{head},{ipaddress.ip_network(value, strict=False)}"
+                  except ValueError:
+                      return rule
+              return rule
+
+          def prune_covered(rules):
+              # DOMAIN 被同组 DOMAIN-SUFFIX 覆盖、DOMAIN-SUFFIX 被更宽后缀覆盖的删掉，不改变匹配结果
+              suffixes = {r.split(",", 1)[1] for r in rules if r.startswith("DOMAIN-SUFFIX,")}
+              if not suffixes:
+                  return rules
+              def covered(d, self_ok):
+                  parts = d.split(".")
+                  return any(".".join(parts[i:]) in suffixes
+                             for i in range(0 if self_ok else 1, len(parts) - 1))
+              return [r for r in rules
+                      if not (r.startswith("DOMAIN,") and covered(r[7:], True))
+                      and not (r.startswith("DOMAIN-SUFFIX,") and covered(r[14:], False))]
+
           def collect(item):
               name, cfg = item
               rules, used, newest = set(), [], None
@@ -309,7 +341,7 @@ jobs:
                       rule = normalize(raw)
                       if rule:
                           rules.add(rule)
-              return name, sorted(rules), used, newest
+              return name, prune_covered(sorted({s for r in rules if (s := sanitize(r))})), used, newest
 
           # 每个输出文件的文件头：名称、上游来源、条数、更新时间
           def header(name, count, stamp, srcs, rules=()):
@@ -374,15 +406,28 @@ jobs:
                       if not values:
                           continue
                       lines.append(f"{key}:")
-                      lines += ["  - '%s'" % v.replace("'", "''") if head in QUOTED else f"  - {v}"
-                                for v in values]
+                      # 引号规则对齐 MultiClientProxyCore yamlQuote：含 *、以 YAML 指示符开头、
+                      # 含 ": " / " #"、纯数字/布尔字面量、IPv6、URL-REGEX 一律加引号，
+                      # 否则 % 开头的 USER-AGENT、* 开头的通配等会让整个文件解析失败
+                      def q(v, head=head):
+                          need = (head in QUOTED or head == "IP-CIDR6" or "*" in v or v == ""
+                                  or re.match(r"^[-?:,\[\]{}#&*!|>'\"%@`]", v)
+                                  or v != v.strip() or ": " in v or v.endswith(":")
+                                  or " #" in v
+                                  or re.fullmatch(r"(?i)y|yes|n|no|true|false|on|off|null|~", v)
+                                  or re.fullmatch(r"[-+]?\d+(\.\d+)?", v))
+                          return "'%s'" % v.replace("'", "''") if need else v
+                      lines += [f"  - {q(v)}" for v in values]
                       lines.append("")
                   counts["Egern"] = write(f"{DIRS['Egern']}/{name}.yaml", name,
                                           "\n".join(lines).rstrip() + "\n", total, stamp, srcs, rules)
               # Surge / Loon：TYPE,value，IP 类带 no-resolve TYPE,value[,no-resolve]
               for platform in ("Surge", "Loon"):
                   out = [r + (",no-resolve" if r.split(",", 1)[0] in IP_TYPES else "")
-                         for r in rules if not r.startswith("PROCESS-NAME,")]
+                         for r in rules
+                         if r.split(",", 1)[0] in ("DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
+                             "DOMAIN-WILDCARD", "USER-AGENT", "URL-REGEX", "IP-CIDR", "IP-CIDR6",
+                             "IP-ASN", "GEOIP", "DEST-PORT", "PROTOCOL", "PROCESS-NAME")]
                   if out:
                       counts[platform] = write(f"{DIRS[platform]}/{name}.list", name,
                                                "\n".join(out) + "\n", len(out), stamp, srcs, rules)
@@ -390,13 +435,16 @@ jobs:
               out = []
               for rule in rules:
                   head, value = rule.split(",", 1)
-                  if head != "PROCESS-NAME":
+                  if head in QX_EMIT or head in ("USER-AGENT", "IP-ASN", "IP-CIDR"):
                       out.append(f"{QX_EMIT.get(head, head)},{value},{name}")
               if out:
                   counts["QuantumultX"] = write(f"{DIRS['QuantumultX']}/{name}.list", name,
                                                 "\n".join(out) + "\n", len(out), stamp, srcs, rules)
               # Stash：classical payload YAML classical payload YAML
-              out = [f"- '{r}'" for r in rules if not r.startswith("PROCESS-NAME,")]
+              out = [f"- '{r + ',no-resolve' if r.split(',', 1)[0] in IP_TYPES else r}'"
+                     for r in rules
+                     if r.split(",", 1)[0] in ("DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD",
+                         "DOMAIN-WILDCARD", "IP-CIDR", "IP-CIDR6", "IP-ASN", "USER-AGENT")]
               if out:
                   counts["Stash"] = write(f"{DIRS['Stash']}/{name}.yaml", name,
                                           "payload:\n" + "\n".join(out) + "\n", len(out), stamp, srcs, rules)
