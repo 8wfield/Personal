@@ -1,12 +1,12 @@
 # 规则名称: ChinaGame
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 330
+# 规则统计: 329
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 327
+# DOMAIN-SUFFIX: 326
 # DOMAIN-REGEX: 1
 
 domain_set:
@@ -178,7 +178,6 @@ domain_suffix_set:
   - leyuansu.com
   - lezi.com
   - lingxigames.com
-  - log-upload.mihoyo.com
   - longtugame.com
   - lovengame.com
   - ludosuperstar.cn

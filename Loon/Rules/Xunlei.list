@@ -6,7 +6,7 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Xunlei.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Special/XunLei.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 35
+# 规则统计: 37
 # DOMAIN-SUFFIX: 35
 # PROCESS-NAME: 2
 
@@ -45,3 +45,5 @@ DOMAIN-SUFFIX,xunlei.com
 DOMAIN-SUFFIX,xunlei.net
 DOMAIN-SUFFIX,xycdn.com
 DOMAIN-SUFFIX,xycloud.com
+PROCESS-NAME,Thunder
+PROCESS-NAME,Thunder.exe

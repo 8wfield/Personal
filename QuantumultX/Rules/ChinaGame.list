@@ -1,17 +1,16 @@
 # 规则名称: ChinaGame
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 330
+# 规则统计: 328
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 327
+# DOMAIN-SUFFIX: 326
 # DOMAIN-REGEX: 1
 
 HOST,end-api.shallow.ink,ChinaGame
 HOST,end.shallow.ink,ChinaGame
-DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$,ChinaGame
 HOST-SUFFIX,123u.com,ChinaGame
 HOST-SUFFIX,17173.com,ChinaGame
 HOST-SUFFIX,17173cdn.com,ChinaGame
@@ -176,7 +175,6 @@ HOST-SUFFIX,levelinfinite.com,ChinaGame
 HOST-SUFFIX,leyuansu.com,ChinaGame
 HOST-SUFFIX,lezi.com,ChinaGame
 HOST-SUFFIX,lingxigames.com,ChinaGame
-HOST-SUFFIX,log-upload.mihoyo.com,ChinaGame
 HOST-SUFFIX,longtugame.com,ChinaGame
 HOST-SUFFIX,lovengame.com,ChinaGame
 HOST-SUFFIX,ludosuperstar.cn,ChinaGame

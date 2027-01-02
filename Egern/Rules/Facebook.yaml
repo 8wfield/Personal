@@ -9,17 +9,13 @@
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Facebook.list
 # 上游: https://raw.githubusercontent.com/tkzc11/QX-Rules/main/Meta.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 592
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 552
+# 规则统计: 587
+# DOMAIN-SUFFIX: 548
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 36
 # IP-ASN: 1
 
 no_resolve: true
-
-domain_set:
-  - fbcdn-a.akamaihd.net
 
 domain_suffix_set:
   - aboutfacebook.com
@@ -32,7 +28,6 @@ domain_suffix_set:
   - acheterdesfollowersinstagram.com
   - acheterfollowersinstagram.com
   - advancediddetection.com
-  - analytics.facebook.com
   - askfacebook.net
   - askfacebook.org
   - atdmt2.com
@@ -57,7 +52,6 @@ domain_suffix_set:
   - componentkit.org
   - crowdtangle.com
   - dacebook.com
-  - developers.facebook.com
   - dlfacebook.com
   - dotfacebook.com
   - dotfacebook.net
@@ -379,7 +373,6 @@ domain_suffix_set:
   - flow.org
   - flowtype.org
   - fmcebook.com
-  - fna.fbcdn.net
   - fnacebook.com
   - fosebook.com
   - fpacebook.com
@@ -525,7 +518,6 @@ domain_suffix_set:
   - opengraphprotocol.com
   - opengraphprotocol.org
   - parse.com
-  - pixel.facebook.com
   - powersunitedvr.com
   - pyrobot.org
   - reachtheworldonfacebook.com

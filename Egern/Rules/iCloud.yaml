@@ -6,8 +6,8 @@
 # 上游: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/icloud.txt
 # 上游: https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/icloud.txt
 # LICENSE: MIT; GPL-3.0
-# 规则统计: 56
-# DOMAIN-SUFFIX: 56
+# 规则统计: 53
+# DOMAIN-SUFFIX: 53
 
 domain_suffix_set:
   - apple-icloud.cn
@@ -59,9 +59,6 @@ domain_suffix_set:
   - icloudsecure.net
   - icloudsetup.com
   - ios-icloud.com
-  - mask-api.icloud.com
-  - mask-h2.icloud.com
-  - mask.icloud.com
   - me.com
   - myicloud.net
   - mylcloud.net

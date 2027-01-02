@@ -1,18 +1,12 @@
 # 规则名称: QingTingFM
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 9
-# DOMAIN-SUFFIX: 9
+# 规则统计: 3
+# DOMAIN-SUFFIX: 3
 
-HOST-SUFFIX,ad-cdn.qingting.fm,QingTingFM
-HOST-SUFFIX,ad-cdn.qtfm.cn,QingTingFM
-HOST-SUFFIX,ad.qingting.fm,QingTingFM
-HOST-SUFFIX,ad.qtfm.cn,QingTingFM
-HOST-SUFFIX,adlaunch.qingting.fm,QingTingFM
-HOST-SUFFIX,adlaunch.qtfm.cn,QingTingFM
 HOST-SUFFIX,qingting.fm,QingTingFM
 HOST-SUFFIX,qingtingfm.com,QingTingFM
 HOST-SUFFIX,qtfm.cn,QingTingFM

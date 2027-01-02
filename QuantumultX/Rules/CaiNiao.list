@@ -5,8 +5,8 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/CaiNiao.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 14
-# DOMAIN-SUFFIX: 14
+# 规则统计: 13
+# DOMAIN-SUFFIX: 13
 
 HOST-SUFFIX,56che.com,CaiNiao
 HOST-SUFFIX,56xiniao.com,CaiNiao
@@ -20,5 +20,4 @@ HOST-SUFFIX,danniao.com,CaiNiao
 HOST-SUFFIX,dianwoda.cn,CaiNiao
 HOST-SUFFIX,dianwoda.com,CaiNiao
 HOST-SUFFIX,guoguo-app.com,CaiNiao
-HOST-SUFFIX,v6-adashx.ut.cainiao.com,CaiNiao
 HOST-SUFFIX,xiaog.xyz,CaiNiao

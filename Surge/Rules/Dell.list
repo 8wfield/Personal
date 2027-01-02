@@ -6,9 +6,9 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Dell.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Dell.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 314
+# 规则统计: 313
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 313
+# DOMAIN-SUFFIX: 312
 
 DOMAIN,dell.my.site.com
 DOMAIN-SUFFIX,air-watch.com
@@ -263,7 +263,6 @@ DOMAIN-SUFFIX,kubeapps.com
 DOMAIN-SUFFIX,latamvmwareforum.com
 DOMAIN-SUFFIX,nyansa.com
 DOMAIN-SUFFIX,pivotalinitiative.com
-DOMAIN-SUFFIX,platform.dell.com
 DOMAIN-SUFFIX,shopalienware.com
 DOMAIN-SUFFIX,snapvolumes.com
 DOMAIN-SUFFIX,solutionstation.com

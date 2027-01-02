@@ -6,68 +6,12 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Mailru.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Mailru.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 301
-# DOMAIN: 48
-# DOMAIN-SUFFIX: 253
-
-domain_set:
-  - 1l-hit.mail.ru
-  - 1l-hit.vkplay.ru
-  - ad4.mail.ru
-  - adblogger.vk.com
-  - adblogger.vk.ru
-  - ads-integration.rustore.ru
-  - ads.dahlmessenger.com
-  - ads.icq.com
-  - ads.rustore.ru
-  - ads.vk.com
-  - ads.vk.ru
-  - adsapp.dahlmessenger.com
-  - adsapp.stage.telega.info
-  - adsapp.telega.info
-  - adv.rustore.ru
-  - adv.vk.ru
-  - advk.vk.ru
-  - alt-r.my.com
-  - an.mail.ru
-  - analytics.vk.ru
-  - b2.mail.ru
-  - bs.mail.ru
-  - click.rustore.ru
-  - pixel.rustore.ru
-  - r0.mail.ru
-  - r0.mradx.net
-  - r1.mail.ru
-  - reklama.mail.ru
-  - rs.mail.ru
-  - sentry-ng.g.smailru.net
-  - sentry.dev-my.com
-  - sentry.dev-my.games
-  - sentry.rustore.ru
-  - sentry.viqeo.tv
-  - srch-telemeter10.g.smailru.net
-  - st-ok-pts.cdn-vk.ru
-  - st-ok.cdn-vk.ru
-  - stacks.vk-portal.net
-  - stats.dahlmessenger.com
-  - stats.dev.telega.info
-  - stats.rustore.ru
-  - stats.telega.info
-  - stats.vk-portal.net
-  - t.mail.ru
-  - target.vk.com
-  - top-staging.mail.ru
-  - whiteline.mail.ru
-  - xray.mail.ru
+# 规则统计: 235
+# DOMAIN-SUFFIX: 235
 
 domain_suffix_set:
-  - ad.mail.ru
-  - ads.viqeo.tv
   - adsadvisor.io
-  - adv.vk.com
   - algoritmika.org
-  - alt-ad.mail.ru
-  - analytics.vk.com
   - aodahl.com
   - apiok.ru
   - appsmail.ru
@@ -155,7 +99,6 @@ domain_suffix_set:
   - koddobra.ru
   - lerna.ru
   - list.ru
-  - log.dzen.ru
   - lovina.app
   - mail.ru
   - mailicq.org
@@ -163,7 +106,6 @@ domain_suffix_set:
   - mcs.st
   - mediumquality.ru
   - memealerts.com
-  - metrics.viqeo.tv
   - mirabilis.com
   - mirandaicq.com
   - mlbootcamp.ru
@@ -173,9 +115,6 @@ domain_suffix_set:
   - mpgw-my.com
   - mradx.net
   - mrgcdn.ru
-  - ms.dzen.ru
-  - ms.vk.com
-  - ms.vk.ru
   - mvk.com
   - my.com
   - my.games
@@ -202,10 +141,7 @@ domain_suffix_set:
   - oneme.ru
   - pixonic.com
   - prod-my.games
-  - r.mail.ru
   - rabbitcounter.com
-  - radar.imgsmail.ru
-  - relap.mail.ru
   - ruhub.tv
   - russiandesigncup.ru
   - rustore.ru
@@ -225,16 +161,11 @@ domain_suffix_set:
   - tamtam.chat
   - tarantool.io
   - tarantoolplus.ru
-  - target.my.com
-  - target.vk.ru
   - tech-mail.ru
   - telega.info
   - telega.me
   - tetrika-school.ru
-  - top-fwz1.mail.ru
   - trace-flow.ru
-  - tracker-api.my.com
-  - tracker.my.com
   - tusco.ru
   - uchi.ru
   - uchilk.ru

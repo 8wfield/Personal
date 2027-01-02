@@ -7,8 +7,8 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Bilibili.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/BiliBili.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 125
-# DOMAIN: 51
+# 规则统计: 123
+# DOMAIN: 49
 # DOMAIN-SUFFIX: 67
 # IP-CIDR: 7
 # PROCESS-NAME: 2
@@ -65,8 +65,6 @@ domain_set:
   - 3geauymtsgrzdrcbzfahue.ourdvsss.com
   - 3geauymtsgrzdrcbzfahuk.ourdvsss.com
   - 4go41hcjtgazdoctqge4o.ourdvsss.com
-  - apiintl.biliapi.net
-  - upos-hz-mirrorakam.akamaized.net
 
 domain_suffix_set:
   - acg.tv

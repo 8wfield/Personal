@@ -6,9 +6,9 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Youku.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Youku%26Tudou.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 62
+# 规则统计: 41
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 58
+# DOMAIN-SUFFIX: 37
 # USER-AGENT: 2
 # IP-CIDR: 1
 
@@ -23,45 +23,24 @@ domain_suffix_set:
   - 33lwhaoinc.cn
   - 52mtkvideo.cn
   - 9xsecndns.cn
-  - ad.api.3g.youku.com
-  - ad.api.mobile.youku.com
-  - ad.mobile.youku.com
-  - adashx.ut.youku.com
-  - atm.youku.com
   - b82yxres.cn
-  - e.stat.ykimg.com
   - e8h2ty.tdum.alibaba.com
-  - ems.youku.com
   - gamenow.club
-  - guanggaoad.youku.com
-  - h-adashx.ut.youku.com
   - kumiao.com
   - kumiao.tv
   - kuxiaomiao.cn
   - kuxiaomiao.com
   - kuxiaomiao.com.cn
   - kuxiaomiao.net
-  - lstat.youku.com
-  - mobilemsg.youku.com
-  - msg.youku.com
   - ns6mitkxo.cn
-  - p-log.ykimg.com
-  - passport-log.youku.com
-  - pl.youku.com
-  - s-adashx.ut.youku.com
   - sk2cdsnw.cn
   - sogoodtech1.cn
   - soku.com
-  - stat.youku.com
-  - statis.api.3g.youku.com
   - tudou.com
   - ukoo.com.cn
-  - v6-adashx.ut.youku.com
   - wenyupages.com
   - wingsmobiletek.cn
   - wwc.alicdn.com
-  - yk-ssp.ad.youku.com
-  - ykad-data.youku.com
   - ykimg.com
   - yodou.com
   - yoku.net.cn

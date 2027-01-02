@@ -4,8 +4,8 @@
 # 更新时间：2026-12-28 15:41:48
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Apple/AppleFirmware.list
 # LICENSE: 未声明许可证
-# 规则统计: 177
-# DOMAIN-SUFFIX: 177
+# 规则统计: 174
+# DOMAIN-SUFFIX: 174
 # PROCESS-NAME: 1
 
 HOST-SUFFIX,12diasdepresentesdeitunes.com,AppleFirmware
@@ -175,13 +175,10 @@ HOST-SUFFIX,itunesstore.co,AppleFirmware
 HOST-SUFFIX,itunesu.com,AppleFirmware
 HOST-SUFFIX,itunesu.net,AppleFirmware
 HOST-SUFFIX,iutunes.com,AppleFirmware
-HOST-SUFFIX,mask-h2.icloud.com,AppleFirmware
-HOST-SUFFIX,mask.icloud.com,AppleFirmware
 HOST-SUFFIX,me.com,AppleFirmware
 HOST-SUFFIX,myappleid.com,AppleFirmware
 HOST-SUFFIX,myicloud.net,AppleFirmware
 HOST-SUFFIX,mylcloud.net,AppleFirmware
 HOST-SUFFIX,tvappstore.net,AppleFirmware
-HOST-SUFFIX,www-cdn.icloud.com.akadns.net,AppleFirmware
 HOST-SUFFIX,wwwicloud.com,AppleFirmware
 HOST-SUFFIX,wwwitunes.com,AppleFirmware

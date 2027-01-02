@@ -5,20 +5,12 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Disney.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 249
-# DOMAIN: 6
-# DOMAIN-SUFFIX: 242
+# 规则统计: 234
+# DOMAIN-SUFFIX: 234
 # DOMAIN-REGEX: 1
 # PROCESS-NAME: 2
 
 payload:
-- 'DOMAIN,disney.my.sentry.io'
-- 'DOMAIN,disneyplus.com.ssl.sc.omtrdc.net'
-- 'DOMAIN,espn.api.edge.bamgrid.com'
-- 'DOMAIN,espn.hb.omtrdc.net'
-- 'DOMAIN,espndotcom.tt.omtrdc.net'
-- 'DOMAIN,hulu.playback.edge.bamgrid.com'
-- 'DOMAIN-REGEX,^hses[1-7]?\.akamaized\.net$'
 - 'DOMAIN-SUFFIX,112263.com'
 - 'DOMAIN-SUFFIX,20thcenturystudios.com'
 - 'DOMAIN-SUFFIX,20thcenturystudios.com.au'
@@ -28,7 +20,6 @@ payload:
 - 'DOMAIN-SUFFIX,abc.com'
 - 'DOMAIN-SUFFIX,abcnews.com'
 - 'DOMAIN-SUFFIX,abcnews.edgesuite.net'
-- 'DOMAIN-SUFFIX,abcnews.go.com'
 - 'DOMAIN-SUFFIX,adobedtm.com'
 - 'DOMAIN-SUFFIX,adventuresbydisney.com'
 - 'DOMAIN-SUFFIX,babble.com'
@@ -40,8 +31,6 @@ payload:
 - 'DOMAIN-SUFFIX,braze.com'
 - 'DOMAIN-SUFFIX,callhulu.com'
 - 'DOMAIN-SUFFIX,cdn.optimizely.com'
-- 'DOMAIN-SUFFIX,cdn.registerdisney.go.com'
-- 'DOMAIN-SUFFIX,cdn.unid.go.com'
 - 'DOMAIN-SUFFIX,conviva.com'
 - 'DOMAIN-SUFFIX,d9.flashtalking.com'
 - 'DOMAIN-SUFFIX,detpress.com'
@@ -150,7 +139,6 @@ payload:
 - 'DOMAIN-SUFFIX,dtci.co'
 - 'DOMAIN-SUFFIX,dtci.technology'
 - 'DOMAIN-SUFFIX,edgedatg.com'
-- 'DOMAIN-SUFFIX,espn.api.edge.bamgrid.com'
 - 'DOMAIN-SUFFIX,espn.co.uk'
 - 'DOMAIN-SUFFIX,espn.com'
 - 'DOMAIN-SUFFIX,espn.hb.omtrdc.net'
@@ -241,10 +229,6 @@ payload:
 - 'DOMAIN-SUFFIX,spaindisney.com'
 - 'DOMAIN-SUFFIX,star-brasil.com'
 - 'DOMAIN-SUFFIX,star-latam.com'
-- 'DOMAIN-SUFFIX,star.api.edge.bamgrid.com'
-- 'DOMAIN-SUFFIX,star.connections.edge.bamgrid.com'
-- 'DOMAIN-SUFFIX,star.content.edge.bamgrid.com'
-- 'DOMAIN-SUFFIX,star.playback.edge.bamgrid.com'
 - 'DOMAIN-SUFFIX,starott.com'
 - 'DOMAIN-SUFFIX,starplus.com'
 - 'DOMAIN-SUFFIX,starwars.com'

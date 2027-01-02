@@ -7,11 +7,9 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Hulu.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # 规则统计: 58
-# DOMAIN: 1
 # DOMAIN-SUFFIX: 57
 # PROCESS-NAME: 1
 
-DOMAIN,hulu.playback.edge.bamgrid.com
 DOMAIN-SUFFIX,112263.com
 DOMAIN-SUFFIX,assetshuluimcom-a.akamaihd.net
 DOMAIN-SUFFIX,callhulu.com
@@ -69,3 +67,4 @@ DOMAIN-SUFFIX,streaks.jp
 DOMAIN-SUFFIX,thehulubraintrust.com
 DOMAIN-SUFFIX,wwwhuluplus.com
 DOMAIN-SUFFIX,yb.uncn.jp
+PROCESS-NAME,com.hulu.plus

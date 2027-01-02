@@ -7,13 +7,12 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Bahamut.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Bahamut.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 7
-# DOMAIN: 3
+# 规则统计: 6
+# DOMAIN: 2
 # DOMAIN-SUFFIX: 3
 # USER-AGENT: 1
 
 domain_set:
-  - bahamut.akamaized.net
   - gamer-cds.cdn.hinet.net
   - gamer2-cds.cdn.hinet.net
 

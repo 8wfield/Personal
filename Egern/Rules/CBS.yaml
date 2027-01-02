@@ -5,16 +5,13 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/CBS.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 40
-# DOMAIN: 4
+# 规则统计: 37
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 35
 # USER-AGENT: 1
 # PROCESS-NAME: 2
 
 domain_set:
-  - cbsi.live.ott.irdeto.com
-  - cbsplaylistserver.aws.syncbak.com
-  - cbsservice.aws.syncbak.com
   - link.theplatform.com
 
 domain_suffix_set:

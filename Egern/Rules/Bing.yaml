@@ -1,15 +1,14 @@
 # 规则名称: Bing
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 41
-# DOMAIN: 2
-# DOMAIN-SUFFIX: 39
+# 规则统计: 35
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 34
 
 domain_set:
-  - bj1.api.bing.com
   - location.microsoft.com
 
 domain_suffix_set:
@@ -28,9 +27,6 @@ domain_suffix_set:
   - bingvisualsearch.com
   - bingworld.com
   - bluehatnights.com
-  - cn.bing.com
-  - cn.bing.net
-  - cn.mm.bing.net
   - copilot-stg.com
   - copilot.cloud.microsoft
   - copilot.com
@@ -48,7 +44,5 @@ domain_suffix_set:
   - msunlimitedcloudsummit.com
   - office365love.com
   - office365tw.com
-  - r.bing.com
   - renovacionoffice.com
   - sprinklesapp.com
-  - th.bing.com

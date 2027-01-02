@@ -5,8 +5,8 @@
 # 上游: https://ruleset.skk.moe/List/domainset/reject.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/reject.conf
 # LICENSE: AGPL-3.0
-# 规则统计: 157178
-# DOMAIN: 1152
+# 规则统计: 157171
+# DOMAIN: 1148
 # DOMAIN-SUFFIX: 155806
 # DOMAIN-KEYWORD: 151
 # DOMAIN-WILDCARD: 15
@@ -449,7 +449,6 @@ HOST,doh.iqiyi.com,AdvertisingLite
 HOST,doh.ptqy.gitv.tv,AdvertisingLite
 HOST,doh.zjurl.cn,AdvertisingLite
 HOST,donate.wikimedia.org,AdvertisingLite
-HOST,dotserver.douyucdn.cn,AdvertisingLite
 HOST,download.wan.sohu.com,AdvertisingLite
 HOST,dp.im.weibo.cn,AdvertisingLite
 HOST,dp3.qq.com,AdvertisingLite
@@ -572,8 +571,6 @@ HOST,httpdns.alicdn.com,AdvertisingLite
 HOST,httpdns.baidu.com,AdvertisingLite
 HOST,httpdns.baidubce.com,AdvertisingLite
 HOST,httpdns.bcelive.com,AdvertisingLite
-HOST,httpdns.bilivideo.com,AdvertisingLite
-HOST,httpdns.browser.miui.com,AdvertisingLite
 HOST,httpdns.c.cdnhwc2.com,AdvertisingLite
 HOST,httpdns.calorietech.com,AdvertisingLite
 HOST,httpdns.cctv.com,AdvertisingLite
@@ -937,7 +934,6 @@ HOST,sdkconfig.video.qq.com,AdvertisingLite
 HOST,sdkinit.taobao.com,AdvertisingLite
 HOST,sentry.d.mi.com,AdvertisingLite
 HOST,sentry.netease.com,AdvertisingLite
-HOST,serveraddr.service.kugou.com,AdvertisingLite
 HOST,sf0.market.xiaomi.com,AdvertisingLite
 HOST,shoes.app-xae.xiaomi.com,AdvertisingLite
 HOST,short-video.kakamobi.cn,AdvertisingLite
@@ -157185,10 +157181,7 @@ IP-CIDR,47.101.175.206/32,AdvertisingLite
 IP-CIDR,59.111.239.61/32,AdvertisingLite
 IP-CIDR,59.111.239.62/32,AdvertisingLite
 IP-CIDR,59.82.99.47/32,AdvertisingLite
-IP6-CIDR,2402:4e00:1200:ed00::9089:6dac:96b6/128,AdvertisingLite
-IP6-CIDR,2402:4e00:1900:1700::9554:1ad9:c3a/128,AdvertisingLite
+IP6-CIDR,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,AdvertisingLite
+IP6-CIDR,2402:4e00:1900:1700:0:9554:1ad9:c3a/128,AdvertisingLite
 IP6-CIDR,2402:db40:5100:1011::5/128,AdvertisingLite
 IP6-CIDR,240e:928:1400:10::25/128,AdvertisingLite
-URL-REGEX,/\d+/resolve,AdvertisingLite
-URL-REGEX,/\d+/sign_d,AdvertisingLite
-URL-REGEX,/igd\.xml,AdvertisingLite

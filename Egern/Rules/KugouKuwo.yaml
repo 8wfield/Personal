@@ -5,17 +5,14 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Kugou%26Kuwo.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 122
-# DOMAIN-SUFFIX: 31
+# 规则统计: 119
+# DOMAIN-SUFFIX: 28
 # IP-CIDR: 91
 
 no_resolve: true
 
 domain_suffix_set:
   - 2496.cn
-  - ads.service.kugou.com
-  - adserviceretry.kglink.cn
-  - adserviceretry.kugou.com
   - fanxingliveshow.com
   - gouwo.com
   - kgimg.com

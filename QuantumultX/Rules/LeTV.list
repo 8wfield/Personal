@@ -6,14 +6,9 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/LeTV.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/LeTV.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 21
-# DOMAIN-SUFFIX: 21
+# 规则统计: 16
+# DOMAIN-SUFFIX: 16
 
-HOST-SUFFIX,api.mob.app.letv.com,LeTV
-HOST-SUFFIX,apple.www.letv.com,LeTV
-HOST-SUFFIX,ark.letv.com,LeTV
-HOST-SUFFIX,dc.letv.com,LeTV
-HOST-SUFFIX,g3.letv.com,LeTV
 HOST-SUFFIX,le.com,LeTV
 HOST-SUFFIX,leautolink.com,LeTV
 HOST-SUFFIX,lecloud.com,LeTV

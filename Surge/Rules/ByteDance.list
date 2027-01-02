@@ -6,50 +6,22 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/ByteDance.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ByteDance.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 1132
-# DOMAIN: 36
-# DOMAIN-SUFFIX: 1093
+# 规则统计: 1074
+# DOMAIN: 8
+# DOMAIN-SUFFIX: 1062
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 1
 # IP-CIDR: 1
 # PROCESS-NAME: 1
 
-DOMAIN,ads3-normal-hl.zijieapi.com
-DOMAIN,ads3-normal.zijieapi.com
-DOMAIN,ads5-normal-hl.zijieapi.com
-DOMAIN,ads5-normal.zijieapi.com
 DOMAIN,bytedance.map.fastly.net
 DOMAIN,lf16-effectcdn.byteeffecttos-g.com
 DOMAIN,lf16-pkgcdn.pitaya-clientai.com
-DOMAIN,log3-applog-hl.fqnovel.com
-DOMAIN,log3-applog.fqnovel.com
-DOMAIN,log5-applog-hl.fqnovel.com
-DOMAIN,log5-applog.fqnovel.com
-DOMAIN,p1-juejin.byteimg.com
-DOMAIN,p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
 DOMAIN,p16-tiktokcdn-com.akamaized.net
-DOMAIN,p2-juejin.byteimg.com
-DOMAIN,p3-ad-sign.byteimg.com
-DOMAIN,p3-juejin.byteimg.com
-DOMAIN,p3-novel.byteimg.com
-DOMAIN,p4-juejin.byteimg.com
-DOMAIN,p5-juejin.byteimg.com
-DOMAIN,p6-ad-sign.byteimg.com
-DOMAIN,p6-juejin.byteimg.com
-DOMAIN,p6-novel.byteimg.com
-DOMAIN,p7-juejin.byteimg.com
-DOMAIN,p8-juejin.byteimg.com
-DOMAIN,p9-ad-sign.byteimg.com
-DOMAIN,p9-juejin.byteimg.com
 DOMAIN,roovza-launches.appsflyersdk.com
 DOMAIN,roovza.inapps.appsflyersdk.com
 DOMAIN,roovza.launches.appsflyersdk.com
 DOMAIN,roovza.skadsdk.appsflyersdk.com
-DOMAIN,rtlog3-applog-hl.fqnovel.com
-DOMAIN,rtlog3-applog.fqnovel.com
-DOMAIN,rtlog5-applog-hl.fqnovel.com
-DOMAIN,rtlog5-applog.fqnovel.com
-DOMAIN,trae-api-sg.mchost.guru
 DOMAIN-KEYWORD,-tiktokcdn-com
 DOMAIN-SUFFIX,2333333333333.com
 DOMAIN-SUFFIX,365yg.com
@@ -64,10 +36,6 @@ DOMAIN-SUFFIX,activity03.com
 DOMAIN-SUFFIX,activity04.com
 DOMAIN-SUFFIX,activity05.com
 DOMAIN-SUFFIX,activitybyte.com
-DOMAIN-SUFFIX,ad.toutiao.com
-DOMAIN-SUFFIX,ads-api.tiktok.com
-DOMAIN-SUFFIX,ads-sg.tiktok.com
-DOMAIN-SUFFIX,ads.tiktok.com
 DOMAIN-SUFFIX,ai-guardrail.com
 DOMAIN-SUFFIX,ai-guardrail.com.cn
 DOMAIN-SUFFIX,ai-kaleidoscope.com
@@ -82,8 +50,6 @@ DOMAIN-SUFFIX,ali-restore.net
 DOMAIN-SUFFIX,amemv.cn
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,amemv.net
-DOMAIN-SUFFIX,analytics-sg.tiktok.com
-DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,anycross.com
 DOMAIN-SUFFIX,api-building.fun
 DOMAIN-SUFFIX,applogcdn.com
@@ -95,7 +61,6 @@ DOMAIN-SUFFIX,awemeughun.com
 DOMAIN-SUFFIX,awemeuglang.com
 DOMAIN-SUFFIX,awemeugsoul.com
 DOMAIN-SUFFIX,awemeugwave.com
-DOMAIN-SUFFIX,b-gold-cdn.xitu.io
 DOMAIN-SUFFIX,baike.com
 DOMAIN-SUFFIX,baikevod.com
 DOMAIN-SUFFIX,baseopendev.com
@@ -121,7 +86,6 @@ DOMAIN-SUFFIX,bdns-restore.net
 DOMAIN-SUFFIX,bdns-test.com
 DOMAIN-SUFFIX,bdns-test.net
 DOMAIN-SUFFIX,bdppe.net
-DOMAIN-SUFFIX,bds.snssdk.com
 DOMAIN-SUFFIX,bdsagslb.com
 DOMAIN-SUFFIX,bdsagslbtest.com
 DOMAIN-SUFFIX,bdurl.net
@@ -349,7 +313,6 @@ DOMAIN-SUFFIX,dcarlive.com
 DOMAIN-SUFFIX,dcarstatic.com
 DOMAIN-SUFFIX,dcarvod.com
 DOMAIN-SUFFIX,dcdapp.com
-DOMAIN-SUFFIX,dig.bdurl.net
 DOMAIN-SUFFIX,dola.com
 DOMAIN-SUFFIX,dongchedi.com
 DOMAIN-SUFFIX,dongchediapp.com
@@ -402,7 +365,6 @@ DOMAIN-SUFFIX,edgeceler.com
 DOMAIN-SUFFIX,editorjianying.com
 DOMAIN-SUFFIX,editorjianyingk.com
 DOMAIN-SUFFIX,emr-volces.com
-DOMAIN-SUFFIX,extlog.snssdk.com
 DOMAIN-SUFFIX,faceu.com
 DOMAIN-SUFFIX,faceu.com.cn
 DOMAIN-SUFFIX,faceu.mobi
@@ -463,7 +425,6 @@ DOMAIN-SUFFIX,fqnovelpic.com
 DOMAIN-SUFFIX,fqnovelstatic.com
 DOMAIN-SUFFIX,fqnovelvod.com
 DOMAIN-SUFFIX,fqopenplatform.com
-DOMAIN-SUFFIX,frontier-lark-lb-v3.lf.bytelb.net
 DOMAIN-SUFFIX,fullluckcalendar.com
 DOMAIN-SUFFIX,gcloudcache.com
 DOMAIN-SUFFIX,getfeishu.cn
@@ -520,7 +481,6 @@ DOMAIN-SUFFIX,huoshanzhibo.com
 DOMAIN-SUFFIX,huoshanzhibo.net
 DOMAIN-SUFFIX,hypercachenet.com
 DOMAIN-SUFFIX,hypercachenode.com
-DOMAIN-SUFFIX,i.snssdk.com
 DOMAIN-SUFFIX,ibdxiguaimg.com
 DOMAIN-SUFFIX,ibdxigualive.com
 DOMAIN-SUFFIX,ibdxiguastatic.com
@@ -611,7 +571,6 @@ DOMAIN-SUFFIX,larkfn.com
 DOMAIN-SUFFIX,larkmeetings.cn
 DOMAIN-SUFFIX,larkmeetings.com
 DOMAIN-SUFFIX,larkoffice.com
-DOMAIN-SUFFIX,larkoffice.com.bytedns1.com
 DOMAIN-SUFFIX,larkofficeapp-boe.com
 DOMAIN-SUFFIX,larkofficeapp-pre.com
 DOMAIN-SUFFIX,larkofficeapp.com
@@ -632,14 +591,12 @@ DOMAIN-SUFFIX,larksuiteimg-pre.com
 DOMAIN-SUFFIX,larksuiteimg.com
 DOMAIN-SUFFIX,larkvc.com
 DOMAIN-SUFFIX,letsign.com
-DOMAIN-SUFFIX,lf-rc1.yhgfb-cn-static.com
 DOMAIN-SUFFIX,lifexue.com
 DOMAIN-SUFFIX,lingovalley-cdn.cn
 DOMAIN-SUFFIX,livecdnstatic.com
 DOMAIN-SUFFIX,livesaascdn.com
 DOMAIN-SUFFIX,livesaasvolccdn.com
 DOMAIN-SUFFIX,local-ip.online
-DOMAIN-SUFFIX,log.zijieapi.com
 DOMAIN-SUFFIX,luckforcalendar.com
 DOMAIN-SUFFIX,luckincalendar.com
 DOMAIN-SUFFIX,luckycalendar.cn
@@ -653,10 +610,8 @@ DOMAIN-SUFFIX,mcbaas.work
 DOMAIN-SUFFIX,mcdemo.show
 DOMAIN-SUFFIX,mchost.guru
 DOMAIN-SUFFIX,mcprev.cn
-DOMAIN-SUFFIX,mcs.snssdk.com
 DOMAIN-SUFFIX,mediaainet.com
 DOMAIN-SUFFIX,meegobeta.com
-DOMAIN-SUFFIX,mirror-gold-cdn.xitu.io
 DOMAIN-SUFFIX,mobilelegends.com
 DOMAIN-SUFFIX,modernjs.cn
 DOMAIN-SUFFIX,moonton.com
@@ -701,26 +656,13 @@ DOMAIN-SUFFIX,openviking.net
 DOMAIN-SUFFIX,originalimg.com
 DOMAIN-SUFFIX,originalstatic.com
 DOMAIN-SUFFIX,originalvod.com
-DOMAIN-SUFFIX,p1-juejin.byteimg.com
-DOMAIN-SUFFIX,p2-juejin.byteimg.com
-DOMAIN-SUFFIX,p3-juejin.byteimg.com
-DOMAIN-SUFFIX,p4-juejin.byteimg.com
-DOMAIN-SUFFIX,p5-juejin.byteimg.com
-DOMAIN-SUFFIX,p6-juejin.byteimg.com
-DOMAIN-SUFFIX,p7-juejin.byteimg.com
-DOMAIN-SUFFIX,p8-juejin.byteimg.com
-DOMAIN-SUFFIX,p9-juejin.byteimg.com
 DOMAIN-SUFFIX,pacmantwo.com
 DOMAIN-SUFFIX,pangle.cn
 DOMAIN-SUFFIX,pangolin-dsp-toutiao-b.com
 DOMAIN-SUFFIX,pangolin-dsp-toutiao.com
-DOMAIN-SUFFIX,pangolin-hl.snssdk.com
-DOMAIN-SUFFIX,pangolin-lf.snssdk.com
-DOMAIN-SUFFIX,pangolin-lq.snssdk.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
 DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com
-DOMAIN-SUFFIX,pangolin.snssdk.com
 DOMAIN-SUFFIX,panplayable-toutiao-b.com
 DOMAIN-SUFFIX,panplayable-toutiao.com
 DOMAIN-SUFFIX,pglstatp-sdk-toutiao.com
@@ -769,7 +711,6 @@ DOMAIN-SUFFIX,searchtoutiaolive.com
 DOMAIN-SUFFIX,securityfeishu.cn
 DOMAIN-SUFFIX,securityfs.cn
 DOMAIN-SUFFIX,semi.design
-DOMAIN-SUFFIX,sf3-ttcdn-tos.pstatp.com
 DOMAIN-SUFFIX,sgpstatp.com
 DOMAIN-SUFFIX,shidianguji.com
 DOMAIN-SUFFIX,shoppingads.cn
@@ -1145,4 +1086,5 @@ DOMAIN-SUFFIX,zlinkurl.com
 DOMAIN-SUFFIX,zml81.cn
 DOMAIN-SUFFIX,zvip.cn
 IP-CIDR,114.246.10.65/32,no-resolve
+PROCESS-NAME,com.zhiliaoapp.musically
 USER-AGENT,TikTok*

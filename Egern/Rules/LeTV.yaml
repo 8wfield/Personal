@@ -6,15 +6,10 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/LeTV.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/LeTV.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 21
-# DOMAIN-SUFFIX: 21
+# 规则统计: 16
+# DOMAIN-SUFFIX: 16
 
 domain_suffix_set:
-  - api.mob.app.letv.com
-  - apple.www.letv.com
-  - ark.letv.com
-  - dc.letv.com
-  - g3.letv.com
   - le.com
   - leautolink.com
   - lecloud.com

@@ -1,59 +1,23 @@
 # 规则名称: ECommerce
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 1333
-# DOMAIN: 39
-# DOMAIN-SUFFIX: 1294
+# 规则统计: 1296
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 1292
 
-HOST,ad.ozone.ru,ECommerce
-HOST,ads-gate.wildberries.ru,ECommerce
-HOST,ads-media.wildberries.ru,ECommerce
-HOST,ads.wildberries.ru,ECommerce
-HOST,adv.ozon.ru,ECommerce
-HOST,advert-api-sandbox.wb.ru,ECommerce
-HOST,advert-api-sandbox.wildberries.ru,ECommerce
-HOST,advert-api.wb.ru,ECommerce
-HOST,advert-api.wildberries.ru,ECommerce
-HOST,advert-media-api.wb.ru,ECommerce
-HOST,advert-media-api.wildberries.ru,ECommerce
-HOST,agency-adv.ozon.ru,ECommerce
-HOST,analytics-adv.ozon.ru,ECommerce
-HOST,analytics-stage.wildberries.ru,ECommerce
-HOST,analytics.wildberries.ru,ECommerce
 HOST,api-p.videomarket.jp,ECommerce
-HOST,beginners-adv.ozon.ru,ECommerce
 HOST,ebay-25-assets.s3-us-west-1.amazonaws.com,ECommerce
 HOST,ecapi-pchome.cdn.hinet.net,ECommerce
 HOST,funko.my.site.com,ECommerce
-HOST,google-analytics-suite.ozon.ru,ECommerce
-HOST,loyalnost-adv.ozon.ru,ECommerce
-HOST,marketing-info.wildberries.ru,ECommerce
-HOST,marketplace-sentry.wb.ru,ECommerce
-HOST,new-adv.ozon.ru,ECommerce
-HOST,pchomeonline.com.tw,ECommerce
-HOST,prodvizhenie-adv.ozon.ru,ECommerce
-HOST,questions-adv.ozon.ru,ECommerce
-HOST,sentry.ozon.ru,ECommerce
-HOST,sentry.wb.ru,ECommerce
-HOST,stats.avito.ru,ECommerce
-HOST,web-analytics.wildberries.ru,ECommerce
-HOST,xapi.ozon.by,ECommerce
-HOST,xapi.ozon.com,ECommerce
-HOST,xapi.ozon.com.by,ECommerce
-HOST,xapi.ozon.com.kz,ECommerce
-HOST,xapi.ozon.kz,ECommerce
-HOST,xapi.ozon.ru,ECommerce
-HOST,xapi.ozonru.me,ECommerce
 HOST-SUFFIX,21centuryaccess.com,ECommerce
 HOST-SUFFIX,24.place,ECommerce
 HOST-SUFFIX,4ebaytraders.com,ECommerce
 HOST-SUFFIX,abb.travel,ECommerce
 HOST-SUFFIX,accomable.com,ECommerce
 HOST-SUFFIX,achievementanalytics.com,ECommerce
-HOST-SUFFIX,ad.games.dmm.com,ECommerce
 HOST-SUFFIX,adcommerce.cn,ECommerce
 HOST-SUFFIX,adcommerce.tv,ECommerce
 HOST-SUFFIX,adidas-archive.org,ECommerce
@@ -1116,7 +1080,6 @@ HOST-SUFFIX,rwb.ru,ECommerce
 HOST-SUFFIX,rwbautomation.ru,ECommerce
 HOST-SUFFIX,rwbautomation.tech,ECommerce
 HOST-SUFFIX,rwbgeo.ru,ECommerce
-HOST-SUFFIX,s-bid.rmp.rakuten.com,ECommerce
 HOST-SUFFIX,sale-nikeshoes.com,ECommerce
 HOST-SUFFIX,sfunpay.com,ECommerce
 HOST-SUFFIX,shop.app,ECommerce

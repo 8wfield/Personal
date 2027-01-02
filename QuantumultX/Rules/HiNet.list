@@ -5,20 +5,16 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/CCC-Global/HiNet.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 597
-# DOMAIN-SUFFIX: 10
+# 规则统计: 593
+# DOMAIN-SUFFIX: 6
 # IP-CIDR: 323
 # IP-CIDR6: 264
 
 HOST-SUFFIX,cht.com.tw,HiNet
 HOST-SUFFIX,chtf.org.tw,HiNet
-HOST-SUFFIX,eca.hinet.net,HiNet
 HOST-SUFFIX,emome.net,HiNet
 HOST-SUFFIX,gtlsca.nat.gov.tw,HiNet
 HOST-SUFFIX,hinet.net,HiNet
-HOST-SUFFIX,pki.hinet.net,HiNet
-HOST-SUFFIX,publicca.hinet.net,HiNet
-HOST-SUFFIX,tls.hinet.net,HiNet
 HOST-SUFFIX,xuite.net,HiNet
 IP-CIDR,1.160.0.0/12,HiNet
 IP-CIDR,1.160.0.0/16,HiNet

@@ -5,15 +5,14 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/LineTV.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/LineTV.list
 # LICENSE: CC BY-SA 4.0; 未声明许可证
-# 规则统计: 9
-# DOMAIN: 2
-# DOMAIN-SUFFIX: 6
+# 规则统计: 7
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 5
 # USER-AGENT: 1
 # PROCESS-NAME: 1
 
 domain_set:
   - d17lx9ucc6k9fc.cloudfront.net
-  - d3c7rimkq79yfu.cloudfront.net
 
 domain_suffix_set:
   - chocotv.com.tw
@@ -21,7 +20,6 @@ domain_suffix_set:
   - line-cdn.net
   - line-scdn.net
   - linetv.tw
-  - profile.line-scdn.net
 
 user_agent_set:
   - 'LINE%20TV*'

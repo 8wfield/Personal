@@ -5,12 +5,10 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/AcFun.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 102
-# DOMAIN: 1
+# 规则统计: 101
 # DOMAIN-SUFFIX: 100
 # USER-AGENT: 1
 
-DOMAIN,apilog-web.acfun.cn
 DOMAIN-SUFFIX,04r0e3w2ac.com
 DOMAIN-SUFFIX,0s73o26p67.com
 DOMAIN-SUFFIX,18t0f515a3.com

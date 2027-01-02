@@ -4,8 +4,8 @@
 # 更新时间：2026-12-28 15:41:48
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Apple/AppleFirmware.list
 # LICENSE: 未声明许可证
-# 规则统计: 177
-# DOMAIN-SUFFIX: 177
+# 规则统计: 174
+# DOMAIN-SUFFIX: 174
 # PROCESS-NAME: 1
 
 domain_suffix_set:
@@ -176,13 +176,10 @@ domain_suffix_set:
   - itunesu.com
   - itunesu.net
   - iutunes.com
-  - mask-h2.icloud.com
-  - mask.icloud.com
   - me.com
   - myappleid.com
   - myicloud.net
   - mylcloud.net
   - tvappstore.net
-  - www-cdn.icloud.com.akadns.net
   - wwwicloud.com
   - wwwitunes.com

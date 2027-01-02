@@ -5,16 +5,13 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://ruleset.skk.moe/List/domainset/icloud_private_relay.conf
 # LICENSE: MIT; AGPL-3.0
-# 规则统计: 9
-# DOMAIN: 6
+# 规则统计: 6
+# DOMAIN: 3
 # DOMAIN-SUFFIX: 3
 
 HOST,canary.mask.apple-dns.net,iCloudPrivateRelay
-HOST,mask-api.icloud.com,iCloudPrivateRelay
 HOST,mask-canary.icloud.com,iCloudPrivateRelay
-HOST,mask-h2.icloud.com,iCloudPrivateRelay
 HOST,mask.apple-dns.net,iCloudPrivateRelay
-HOST,mask.icloud.com,iCloudPrivateRelay
 HOST-SUFFIX,mask-api.icloud.com,iCloudPrivateRelay
 HOST-SUFFIX,mask-h2.icloud.com,iCloudPrivateRelay
 HOST-SUFFIX,mask.icloud.com,iCloudPrivateRelay

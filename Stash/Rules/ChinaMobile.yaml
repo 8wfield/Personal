@@ -5,8 +5,8 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ChinaMobile.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 56
-# DOMAIN-SUFFIX: 55
+# 规则统计: 54
+# DOMAIN-SUFFIX: 53
 # IP-CIDR: 1
 
 payload:
@@ -61,8 +61,6 @@ payload:
 - 'DOMAIN-SUFFIX,mnc007.mcc460.pub.3gppnetwork.org'
 - 'DOMAIN-SUFFIX,monternet.com'
 - 'DOMAIN-SUFFIX,online-cmcc.cn'
-- 'DOMAIN-SUFFIX,speedtest.hk.chinamobile.com'
-- 'DOMAIN-SUFFIX,speedtestbb.hk.chinamobile.com'
 - 'DOMAIN-SUFFIX,warmchina121.com'
 - 'DOMAIN-SUFFIX,zdsdp.com'
-- 'IP-CIDR,117.161.2.5/32'
+- 'IP-CIDR,117.161.2.5/32,no-resolve'

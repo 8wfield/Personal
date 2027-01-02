@@ -2,12 +2,11 @@
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
 # 更新时间：2026-12-28 15:41:48
-# 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/360.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/360.list
-# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 288
-# DOMAIN-SUFFIX: 288
+# LICENSE: CC BY-SA 4.0; 未声明许可证
+# 规则统计: 279
+# DOMAIN-SUFFIX: 279
 
 HOST-SUFFIX,0360.cn,360
 HOST-SUFFIX,1360.cn,360
@@ -121,7 +120,6 @@ HOST-SUFFIX,beifangsl.cn,360
 HOST-SUFFIX,bogg4.cn,360
 HOST-SUFFIX,brmnq.com,360
 HOST-SUFFIX,by0pq.cn,360
-HOST-SUFFIX,c.sayhi.360.cn,360
 HOST-SUFFIX,c30tu.cn,360
 HOST-SUFFIX,c4vxy.cn,360
 HOST-SUFFIX,c8bjj.cn,360
@@ -159,8 +157,6 @@ HOST-SUFFIX,ez4q2.cn,360
 HOST-SUFFIX,f1bbu.cn,360
 HOST-SUFFIX,f3n0k.cn,360
 HOST-SUFFIX,fc7eh.cn,360
-HOST-SUFFIX,fenxi.360.cn,360
-HOST-SUFFIX,fenxi.com,360
 HOST-SUFFIX,fie1i.cn,360
 HOST-SUFFIX,fihlx.cn,360
 HOST-SUFFIX,fm18l.cn,360
@@ -187,13 +183,10 @@ HOST-SUFFIX,jrurl.cn,360
 HOST-SUFFIX,kouxin.cn,360
 HOST-SUFFIX,kouxin.com,360
 HOST-SUFFIX,kouxin.net,360
-HOST-SUFFIX,lianmeng.360.cn,360
 HOST-SUFFIX,ludashi.com,360
 HOST-SUFFIX,luyou360.cn,360
-HOST-SUFFIX,mediav.com,360
 HOST-SUFFIX,mgamer.cn,360
 HOST-SUFFIX,monidata.com,360
-HOST-SUFFIX,mvad.com,360
 HOST-SUFFIX,n.cn,360
 HOST-SUFFIX,namiso.com,360
 HOST-SUFFIX,ncfimg.com,360
@@ -249,9 +242,6 @@ HOST-SUFFIX,qikucdn.com,360
 HOST-SUFFIX,qiyuns3.cn,360
 HOST-SUFFIX,qiyuns3.com,360
 HOST-SUFFIX,qss-lb.com,360
-HOST-SUFFIX,s.360.cn,360
-HOST-SUFFIX,s.so.360.cn,360
-HOST-SUFFIX,s.union.360.cn,360
 HOST-SUFFIX,safe-lb.com,360
 HOST-SUFFIX,securityinsight.com,360
 HOST-SUFFIX,securityinsight.com.cn,360

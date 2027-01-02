@@ -6,13 +6,11 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Nvidia.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Nvidia.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 68
-# DOMAIN: 3
+# 规则统计: 66
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 65
 
-HOST,cn.download.nvidia.com,Nvidia
 HOST,nvidia.custhelp.com,Nvidia
-HOST,nvidia.tt.omtrdc.net,Nvidia
 HOST-SUFFIX,geforce.cn,Nvidia
 HOST-SUFFIX,geforce.co.kr,Nvidia
 HOST-SUFFIX,geforce.co.uk,Nvidia

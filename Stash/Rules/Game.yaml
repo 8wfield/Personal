@@ -5,17 +5,15 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Games/GamesAll.list
 # LICENSE: MIT
-# 规则统计: 1251
-# DOMAIN: 102
-# DOMAIN-SUFFIX: 1144
+# 规则统计: 1233
+# DOMAIN: 96
+# DOMAIN-SUFFIX: 1136
 # DOMAIN-KEYWORD: 1
 # DOMAIN-REGEX: 4
 
 payload:
 - 'DOMAIN,a.ppy.sh'
 - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'
-- 'DOMAIN,alibaba.cdn.steampipe.steamcontent.com'
-- 'DOMAIN,api.steampowered.com'
 - 'DOMAIN,assets.ppy.sh'
 - 'DOMAIN,avatargarenanow-a.akamaihd.net'
 - 'DOMAIN,blizzard.nefficient.co.kr'
@@ -64,12 +62,9 @@ payload:
 - 'DOMAIN,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com'
 - 'DOMAIN,roblox-poc.global.ssl.fastly.net'
 - 'DOMAIN,robloxcorp.s.llnwi.net'
-- 'DOMAIN,rtm.tnt-ea.com'
 - 'DOMAIN,sentry.ppy.sh'
 - 'DOMAIN,spectator.ppy.sh'
-- 'DOMAIN,ssl-lvlt.cdn.ea.com'
 - 'DOMAIN,steambroadcast.akamaized.net'
-- 'DOMAIN,steamcdn-a.akamaihd.net'
 - 'DOMAIN,steamcloudsweden.blob.core.windows.net'
 - 'DOMAIN,steamcommunity-a.akamaihd.net'
 - 'DOMAIN,steamcommunity-a.akamaihd.net.edgesuite.net'
@@ -82,7 +77,6 @@ payload:
 - 'DOMAIN,steamusercontent-a.akamaihd.net'
 - 'DOMAIN,steamuserimages-a.akamaihd.net'
 - 'DOMAIN,steamvideo-a.akamaihd.net'
-- 'DOMAIN,supercell.helpshift.com'
 - 'DOMAIN,supercell.zendesk.com'
 - 'DOMAIN,ubisoft-orbit-savegames.s3.amazonaws.com'
 - 'DOMAIN,ubisoft-uplay-savegames.s3.amazonaws.com'
@@ -115,10 +109,6 @@ payload:
 - 'DOMAIN,wb-agora-hydra-file-storage-k1.s3.amazonaws.com'
 - 'DOMAIN,xz.pphimalayanrt.com'
 - 'DOMAIN-KEYWORD,epicgames'
-- 'DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$'
-- 'DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$'
-- 'DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$'
-- 'DOMAIN-REGEX,^epicgames-download\d\.akamaized\.net$'
 - 'DOMAIN-SUFFIX,100classicbooks.com'
 - 'DOMAIN-SUFFIX,123u.com'
 - 'DOMAIN-SUFFIX,17173.com'
@@ -197,7 +187,6 @@ payload:
 - 'DOMAIN-SUFFIX,anthemthegame.com'
 - 'DOMAIN-SUFFIX,anticheatexpert.com'
 - 'DOMAIN-SUFFIX,apexlegends.com'
-- 'DOMAIN-SUFFIX,api-priconne-redive.cygames.jp'
 - 'DOMAIN-SUFFIX,appeeres.com'
 - 'DOMAIN-SUFFIX,arcaea.cn'
 - 'DOMAIN-SUFFIX,arcane.com'
@@ -254,7 +243,6 @@ payload:
 - 'DOMAIN-SUFFIX,blox.com'
 - 'DOMAIN-SUFFIX,bluearchive-cn.com'
 - 'DOMAIN-SUFFIX,bluearchive.jp'
-- 'DOMAIN-SUFFIX,bluearchive.nexon.com'
 - 'DOMAIN-SUFFIX,blz-contentstack.com'
 - 'DOMAIN-SUFFIX,blzstatic.com'
 - 'DOMAIN-SUFFIX,bohemia.net'
@@ -307,7 +295,6 @@ payload:
 - 'DOMAIN-SUFFIX,crsed.net'
 - 'DOMAIN-SUFFIX,crysis.jp'
 - 'DOMAIN-SUFFIX,csgo.com.cn'
-- 'DOMAIN-SUFFIX,csgo.wmsj.cn'
 - 'DOMAIN-SUFFIX,cubicmotion.com'
 - 'DOMAIN-SUFFIX,cubicodyssey.game'
 - 'DOMAIN-SUFFIX,curseforge.com'
@@ -343,7 +330,6 @@ payload:
 - 'DOMAIN-SUFFIX,doom.com'
 - 'DOMAIN-SUFFIX,dota2.com'
 - 'DOMAIN-SUFFIX,dota2.com.cn'
-- 'DOMAIN-SUFFIX,dota2.wmsj.cn'
 - 'DOMAIN-SUFFIX,dragonage.com'
 - 'DOMAIN-SUFFIX,dragonagekeep.com'
 - 'DOMAIN-SUFFIX,dragonagemovie.com'
@@ -528,7 +514,6 @@ payload:
 - 'DOMAIN-SUFFIX,img4399.com'
 - 'DOMAIN-SUFFIX,industrialtoys.com'
 - 'DOMAIN-SUFFIX,infinityward.com'
-- 'DOMAIN-SUFFIX,insights-collector.gog.com'
 - 'DOMAIN-SUFFIX,instituteofwar.org'
 - 'DOMAIN-SUFFIX,itch.io'
 - 'DOMAIN-SUFFIX,itch.zone'
@@ -594,8 +579,6 @@ payload:
 - 'DOMAIN-SUFFIX,limbuscompanyapi.com'
 - 'DOMAIN-SUFFIX,limbuscompanycdn.org'
 - 'DOMAIN-SUFFIX,lingxigames.com'
-- 'DOMAIN-SUFFIX,log-upload-os.hoyoverse.com'
-- 'DOMAIN-SUFFIX,log-upload.mihoyo.com'
 - 'DOMAIN-SUFFIX,lol-europe.com'
 - 'DOMAIN-SUFFIX,lolclub.org'
 - 'DOMAIN-SUFFIX,lolespor.com'
@@ -766,7 +749,6 @@ payload:
 - 'DOMAIN-SUFFIX,octavedge.com'
 - 'DOMAIN-SUFFIX,offworldindustries.com'
 - 'DOMAIN-SUFFIX,offworldindustries.net'
-- 'DOMAIN-SUFFIX,omotenashi.cygames.jp'
 - 'DOMAIN-SUFFIX,op.gg'
 - 'DOMAIN-SUFFIX,optifine.net'
 - 'DOMAIN-SUFFIX,origin.com'

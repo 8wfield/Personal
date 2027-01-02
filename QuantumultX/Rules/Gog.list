@@ -5,21 +5,14 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Gog.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 14
-# DOMAIN: 3
-# DOMAIN-SUFFIX: 11
+# 规则统计: 7
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 5
 
 HOST,gog-cdn-lumen.secure2.footprint.net,Gog
 HOST,gog-cdn.akamaized.net,Gog
-HOST,gog.qtlglb.com,Gog
 HOST-SUFFIX,gog-services.com,Gog
 HOST-SUFFIX,gog-statics.com,Gog
 HOST-SUFFIX,gog.com,Gog
 HOST-SUFFIX,gog.qtlglb.com,Gog
 HOST-SUFFIX,gogalaxy.com,Gog
-HOST-SUFFIX,gogalaxy.gog-statics.com,Gog
-HOST-SUFFIX,insights-collector.gog.com,Gog
-HOST-SUFFIX,menu-static.gog-statics.com,Gog
-HOST-SUFFIX,productcard.gog-statics.com,Gog
-HOST-SUFFIX,static-login.gog-statics.com,Gog
-HOST-SUFFIX,www4-static.gog-statics.com,Gog

@@ -5,16 +5,14 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/tugepaopao/Image-Storage/master/rule/QuantumultX/pikpak.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 23
+# 规则统计: 14
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 21
+# DOMAIN-SUFFIX: 12
 # DOMAIN-KEYWORD: 1
 
 payload:
 - 'DOMAIN,o4504926511693824.ingest.sentry.io'
 - 'DOMAIN-KEYWORD,mypikpak'
-- 'DOMAIN-SUFFIX,api-drive.mypikpak.com'
-- 'DOMAIN-SUFFIX,config.mypikpak.com'
 - 'DOMAIN-SUFFIX,dlandroid.rcv.sandai.net'
 - 'DOMAIN-SUFFIX,hub5idx.v6.shub.sandai.net'
 - 'DOMAIN-SUFFIX,hub5pn.wap.sandai.net'
@@ -27,10 +25,3 @@ payload:
 - 'DOMAIN-SUFFIX,pikpak.io'
 - 'DOMAIN-SUFFIX,pikpak.me'
 - 'DOMAIN-SUFFIX,pikpakdrive.com'
-- 'DOMAIN-SUFFIX,static.mypikpak.com'
-- 'DOMAIN-SUFFIX,user.mypikpak.com'
-- 'DOMAIN-SUFFIX,vod0049-aliyun18-vip-lixian.mypikpak.com'
-- 'DOMAIN-SUFFIX,vod0050-aliyun18-vip-lixian.mypikpak.com'
-- 'DOMAIN-SUFFIX,vod0051-aliyun18-vip-lixian.mypikpak.com'
-- 'DOMAIN-SUFFIX,vod0393-aliyun18-vip-lixian.mypikpak.com'
-- 'DOMAIN-SUFFIX,vod0395-aliyun18-vip-lixian.mypikpak.com'

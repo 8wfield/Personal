@@ -6,12 +6,10 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/HP.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/HP.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 159
-# DOMAIN: 1
+# 规则统计: 158
 # DOMAIN-SUFFIX: 158
 
 payload:
-- 'DOMAIN,hpstore.corpmerchandise.com'
 - 'DOMAIN-SUFFIX,123-hp.com'
 - 'DOMAIN-SUFFIX,123hplaserjet.com'
 - 'DOMAIN-SUFFIX,8008206616.com'

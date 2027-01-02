@@ -8,38 +8,22 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Steam.list
 # 上游: https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Steam.yaml
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 98
-# DOMAIN: 19
-# DOMAIN-SUFFIX: 64
+# 规则统计: 81
+# DOMAIN: 6
+# DOMAIN-SUFFIX: 60
 # DOMAIN-KEYWORD: 3
 # IP-CIDR: 12
 
 payload:
 - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'
-- 'DOMAIN,alibaba.cdn.steampipe.steamcontent.com'
-- 'DOMAIN,f3b7q2p3.ssl.hwcdn.net'
 - 'DOMAIN,lv.queniujq.cn'
-- 'DOMAIN,steambroadcast.akamaized.net'
-- 'DOMAIN,steamcdn-a.akamaihd.net'
 - 'DOMAIN,steamcloudsweden.blob.core.windows.net'
-- 'DOMAIN,steamcommunity-a.akamaihd.net'
 - 'DOMAIN,steamcommunity-a.akamaihd.net.edgesuite.net'
-- 'DOMAIN,steammobile.akamaized.net'
-- 'DOMAIN,steampipe-kr.akamaized.net'
-- 'DOMAIN,steampipe-partner.akamaized.net'
-- 'DOMAIN,steampipe.akamaized.net'
-- 'DOMAIN,steamstore-a.akamaihd.net'
 - 'DOMAIN,steamugcquincy.blob.core.windows.net'
-- 'DOMAIN,steamusercontent-a.akamaihd.net'
-- 'DOMAIN,steamuserimages-a.akamaihd.net'
-- 'DOMAIN,steamvideo-a.akamaihd.net'
 - 'DOMAIN,xz.pphimalayanrt.com'
 - 'DOMAIN-KEYWORD,steambroadcast'
 - 'DOMAIN-KEYWORD,steamstore'
 - 'DOMAIN-KEYWORD,steamuserimages'
-- 'DOMAIN-SUFFIX,cdn-ali.content.steamchina.com'
-- 'DOMAIN-SUFFIX,cdn-qc.content.steamchina.com'
-- 'DOMAIN-SUFFIX,cdn-ws.content.steamchina.com'
 - 'DOMAIN-SUFFIX,client-update.queniuqe.com'
 - 'DOMAIN-SUFFIX,csgo.com.cn'
 - 'DOMAIN-SUFFIX,csgo.wmsj.cn'
@@ -84,7 +68,6 @@ payload:
 - 'DOMAIN-SUFFIX,steampipe-kr.akamaized.net'
 - 'DOMAIN-SUFFIX,steampipe-partner.akamaized.net'
 - 'DOMAIN-SUFFIX,steampipe.akamaized.net'
-- 'DOMAIN-SUFFIX,steampipe.steamcontent.tnkjmec.com'
 - 'DOMAIN-SUFFIX,steampowered.com'
 - 'DOMAIN-SUFFIX,steampowered.com.8686c.com'
 - 'DOMAIN-SUFFIX,steamserver.net'
@@ -101,15 +84,15 @@ payload:
 - 'DOMAIN-SUFFIX,valve.net'
 - 'DOMAIN-SUFFIX,valvesoftware.com'
 - 'DOMAIN-SUFFIX,wmsjsteam.com'
-- 'IP-CIDR,103.10.124.0/23'
-- 'IP-CIDR,103.28.54.0/24'
-- 'IP-CIDR,146.66.152.0/24'
-- 'IP-CIDR,146.66.155.0/24'
-- 'IP-CIDR,155.133.224.0/19'
-- 'IP-CIDR,162.254.192.0/21'
-- 'IP-CIDR,185.25.180.0/22'
-- 'IP-CIDR,192.69.96.0/22'
-- 'IP-CIDR,205.196.6.0/24'
-- 'IP-CIDR,208.64.200.0/22'
-- 'IP-CIDR,208.78.164.0/22'
-- 'IP-CIDR,45.121.184.0/24'
+- 'IP-CIDR,103.10.124.0/23,no-resolve'
+- 'IP-CIDR,103.28.54.0/24,no-resolve'
+- 'IP-CIDR,146.66.152.0/24,no-resolve'
+- 'IP-CIDR,146.66.155.0/24,no-resolve'
+- 'IP-CIDR,155.133.224.0/19,no-resolve'
+- 'IP-CIDR,162.254.192.0/21,no-resolve'
+- 'IP-CIDR,185.25.180.0/22,no-resolve'
+- 'IP-CIDR,192.69.96.0/22,no-resolve'
+- 'IP-CIDR,205.196.6.0/24,no-resolve'
+- 'IP-CIDR,208.64.200.0/22,no-resolve'
+- 'IP-CIDR,208.78.164.0/22,no-resolve'
+- 'IP-CIDR,45.121.184.0/24,no-resolve'

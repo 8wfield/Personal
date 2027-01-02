@@ -5,25 +5,9 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Apple/AppleDev.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 55
-# DOMAIN: 15
+# 规则统计: 40
 # DOMAIN-SUFFIX: 40
 
-HOST,appleworldwidedeveloper.hb-api.omtrdc.net,AppleDev
-HOST,appleworldwidedeveloper.sc.omtrdc.net,AppleDev
-HOST,cdn-cn.apple-mapkit.com,AppleDev
-HOST,cdn-cn1.apple-mapkit.com,AppleDev
-HOST,cdn-cn2.apple-mapkit.com,AppleDev
-HOST,cdn-cn3.apple-mapkit.com,AppleDev
-HOST,cdn-cn4.apple-mapkit.com,AppleDev
-HOST,cdn.apple-mapkit.com,AppleDev
-HOST,cdn1.apple-mapkit.com,AppleDev
-HOST,cdn2.apple-mapkit.com,AppleDev
-HOST,cdn3.apple-mapkit.com,AppleDev
-HOST,cdn4.apple-mapkit.com,AppleDev
-HOST,notary-submissions-prod.s3-accelerate.amazonaws.com,AppleDev
-HOST,notary-submissions-prod.s3.us-west-2.amazonaws.com,AppleDev
-HOST,p-events-delivery.akamaized.net,AppleDev
 HOST-SUFFIX,apple-cloudkit.com,AppleDev
 HOST-SUFFIX,apple-mapkit.com,AppleDev
 HOST-SUFFIX,apple.com.akadns.net,AppleDev

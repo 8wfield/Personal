@@ -6,15 +6,13 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/LastFM.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/LastFM.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 34
-# DOMAIN: 5
+# 规则统计: 32
+# DOMAIN: 3
 # DOMAIN-SUFFIX: 29
 
 HOST,last.us11.list-manage.com,LastFM
 HOST,lastfm-img.freetls.fastly.net,LastFM
 HOST,lastfm-img2.akamaized.net,LastFM
-HOST,lastfm.freetls.fastly.net,LastFM
-HOST,ws.audioscrobbler.com,LastFM
 HOST-SUFFIX,audioscrobbler.com,LastFM
 HOST-SUFFIX,bbfc1.tk,LastFM
 HOST-SUFFIX,bc9oa.tk,LastFM

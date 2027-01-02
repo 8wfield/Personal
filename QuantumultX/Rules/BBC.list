@@ -6,8 +6,8 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/BBC.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/BBC.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 41
-# DOMAIN: 21
+# 规则统计: 37
+# DOMAIN: 17
 # DOMAIN-SUFFIX: 17
 # DOMAIN-KEYWORD: 2
 # USER-AGENT: 1
@@ -20,15 +20,11 @@ HOST,as-hls-uk-live.akamaized.net,BBC
 HOST,ve-dash-uk-live.akamaized.net,BBC
 HOST,ve-uhd-push-uk-live.akamaized.net,BBC
 HOST,vod-dash-uk-live.akamaized.net,BBC
-HOST,vod-dash-uk-live.bbcfmt.hs.llnwd.net,BBC
 HOST,vod-dash-ww-live.akamaized.net,BBC
-HOST,vod-dash-ww-live.bbcfmt.s.llnwi.net,BBC
 HOST,vod-hls-uk-live.akamaized.net,BBC
 HOST,vod-sub-uk-live.akamaized.net,BBC
 HOST,vod-thumb-uk-live.akamaized.net,BBC
-HOST,vod-thumb-uk-live.bbcfmt.hs.llnwd.net,BBC
 HOST,vod-thumb-ww-live.akamaized.net,BBC
-HOST,vod-thumb-ww-live.bbcfmt.s.llnwi.net,BBC
 HOST,vs-cmaf-push-uk-live.akamaized.net,BBC
 HOST,vs-cmaf-pushb-ww-live.akamaized.net,BBC
 HOST,vs-hls-push-uk-live.akamaized.net,BBC

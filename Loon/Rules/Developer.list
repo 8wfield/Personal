@@ -6,9 +6,9 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Developer.yaml
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Developer.list
 # LICENSE: MIT; CC BY-SA 4.0
-# 规则统计: 742
-# DOMAIN: 78
-# DOMAIN-SUFFIX: 662
+# 规则统计: 702
+# DOMAIN: 55
+# DOMAIN-SUFFIX: 647
 # DOMAIN-REGEX: 2
 
 DOMAIN,amp.akamaized.net
@@ -18,25 +18,9 @@ DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
 DOMAIN,az764295.vo.msecnd.net
 DOMAIN,bingsettingssearch.trafficmanager.net
 DOMAIN,builds.dotnet.microsoft.com
-DOMAIN,cdn-cn.apple-mapkit.com
-DOMAIN,cdn-cn1.apple-mapkit.com
-DOMAIN,cdn-cn2.apple-mapkit.com
-DOMAIN,cdn-cn3.apple-mapkit.com
-DOMAIN,cdn-cn4.apple-mapkit.com
-DOMAIN,cdn.ampproject.org
-DOMAIN,cdn.apple-mapkit.com
-DOMAIN,cdn1.apple-mapkit.com
-DOMAIN,cdn2.apple-mapkit.com
-DOMAIN,cdn3.apple-mapkit.com
-DOMAIN,cdn4.apple-mapkit.com
-DOMAIN,copilot-proxy.githubusercontent.com
-DOMAIN,copilot-telemetry-service.githubusercontent.com
-DOMAIN,copilot-telemetry.githubusercontent.com
-DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,crashlyticsreports-pa.googleapis.com
 DOMAIN,d29vzk4ow07wi7.cloudfront.net
-DOMAIN,dc.services.visualstudio.com
 DOMAIN,default.exp-tas.com
 DOMAIN,developer.microsoft.com
 DOMAIN,developers.facebook.com
@@ -45,7 +29,6 @@ DOMAIN,docker-pinata-support.s3.amazonaws.com
 DOMAIN,dotnetcli.trafficmanager.net
 DOMAIN,download.visualstudio.microsoft.com
 DOMAIN,dtlgalleryint.cloudapp.net
-DOMAIN,firebase-settings.crashlytics.com
 DOMAIN,firebase.googleapis.com
 DOMAIN,firebaseappcheck.googleapis.com
 DOMAIN,firebaseappdistribution.googleapis.com
@@ -67,8 +50,6 @@ DOMAIN,github-production-repository-image-32fea6.s3.amazonaws.com
 DOMAIN,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com
 DOMAIN,github-production-user-asset-6210df.s3.amazonaws.com
 DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
-DOMAIN,homebrew.bintray.com
-DOMAIN,nix-community.github.io
 DOMAIN,notary-submissions-prod.s3-accelerate.amazonaws.com
 DOMAIN,notary-submissions-prod.s3.us-west-2.amazonaws.com
 DOMAIN,p-events-delivery.akamaized.net
@@ -78,19 +59,13 @@ DOMAIN,production-copilot-host-westus.webpubsub.azure.com
 DOMAIN,psg-int-centralus.cloudapp.net
 DOMAIN,psg-int-eastus.cloudapp.net
 DOMAIN,rink.hockeyapp.net
-DOMAIN,rt.services.visualstudio.com
-DOMAIN,stats.wordpress.com
-DOMAIN,stats.wp.com
 DOMAIN,sundry-star-net-geo.trafficmanager.net
-DOMAIN,update.crashlytics.com
 DOMAIN,vscode-sync-insiders.trafficmanager.net
 DOMAIN,vscode-sync.trafficmanager.net
 DOMAIN,vscode.blob.core.windows.net
 DOMAIN,vscode.download.prss.microsoft.com
 DOMAIN,vscode.search.windows.net
 DOMAIN,vsmarketplacebadge.apphb.com
-DOMAIN-REGEX,.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$
-DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$
 DOMAIN-SUFFIX,01.org
 DOMAIN-SUFFIX,accountkit.com
 DOMAIN-SUFFIX,acpica.com
@@ -106,7 +81,6 @@ DOMAIN-SUFFIX,ampproject.org
 DOMAIN-SUFFIX,anaconda.cloud
 DOMAIN-SUFFIX,anaconda.com
 DOMAIN-SUFFIX,anaconda.org
-DOMAIN-SUFFIX,analytics.cloud.unity3d.com
 DOMAIN-SUFFIX,android
 DOMAIN-SUFFIX,android.com
 DOMAIN-SUFFIX,androidify.com
@@ -147,12 +121,9 @@ DOMAIN-SUFFIX,bugsnag.com
 DOMAIN-SUFFIX,builtwithnix.org
 DOMAIN-SUFFIX,busybox.net
 DOMAIN-SUFFIX,cachix.org
-DOMAIN-SUFFIX,cafe.github.com
 DOMAIN-SUFFIX,calendarserver.org
 DOMAIN-SUFFIX,canonical.com
 DOMAIN-SUFFIX,carekit.org
-DOMAIN-SUFFIX,cdn.jetbrains.com
-DOMAIN-SUFFIX,cdp.cloud.unity3d.com
 DOMAIN-SUFFIX,centos.org
 DOMAIN-SUFFIX,chocolatey.org
 DOMAIN-SUFFIX,clearlinux.org
@@ -164,12 +135,10 @@ DOMAIN-SUFFIX,codeberg.page
 DOMAIN-SUFFIX,codebuff.com
 DOMAIN-SUFFIX,codeforaliving.io
 DOMAIN-SUFFIX,codethemicrobit.com
-DOMAIN-SUFFIX,collector.github.com
 DOMAIN-SUFFIX,compass.is
 DOMAIN-SUFFIX,componentkit.org
 DOMAIN-SUFFIX,compose-spec.io
 DOMAIN-SUFFIX,conda.io
-DOMAIN-SUFFIX,config.uca.cloud.unity3d.com
 DOMAIN-SUFFIX,consul.io
 DOMAIN-SUFFIX,cpan.org
 DOMAIN-SUFFIX,crashlytics.com
@@ -328,7 +297,6 @@ DOMAIN-SUFFIX,grafana.com
 DOMAIN-SUFFIX,grafana.net
 DOMAIN-SUFFIX,graphengine.io
 DOMAIN-SUFFIX,grazie.ai
-DOMAIN-SUFFIX,grazie.aws.intellij.net
 DOMAIN-SUFFIX,greenend.org.uk
 DOMAIN-SUFFIX,hacklang.org
 DOMAIN-SUFFIX,hashicorp.com
@@ -340,7 +308,6 @@ DOMAIN-SUFFIX,hhvm.com
 DOMAIN-SUFFIX,hivepress.io
 DOMAIN-SUFFIX,hyper.is
 DOMAIN-SUFFIX,hyperscan.io
-DOMAIN-SUFFIX,iads.unity3d.com
 DOMAIN-SUFFIX,imageglass.org
 DOMAIN-SUFFIX,insiderdevtour.com
 DOMAIN-SUFFIX,intellij.com
@@ -502,9 +469,6 @@ DOMAIN-SUFFIX,paint.net
 DOMAIN-SUFFIX,parastorage.com
 DOMAIN-SUFFIX,parse.com
 DOMAIN-SUFFIX,pcre.org
-DOMAIN-SUFFIX,perf-events.cloud.unity3d.com
-DOMAIN-SUFFIX,perf.cloud.unity3d.com
-DOMAIN-SUFFIX,perl.apache.org
 DOMAIN-SUFFIX,perl.org
 DOMAIN-SUFFIX,phantomjs.org
 DOMAIN-SUFFIX,php.net
@@ -518,7 +482,6 @@ DOMAIN-SUFFIX,polymerproject.org
 DOMAIN-SUFFIX,poshtestgallery.com
 DOMAIN-SUFFIX,postgresql.org
 DOMAIN-SUFFIX,postman.com
-DOMAIN-SUFFIX,prd-lender.cdp.internal.unity3d.com
 DOMAIN-SUFFIX,protobuf.dev
 DOMAIN-SUFFIX,pub.dev
 DOMAIN-SUFFIX,putty.org
@@ -552,8 +515,6 @@ DOMAIN-SUFFIX,redhat.org
 DOMAIN-SUFFIX,redis.io
 DOMAIN-SUFFIX,redislabs.com
 DOMAIN-SUFFIX,regex101.com
-DOMAIN-SUFFIX,registry.gitlab.com
-DOMAIN-SUFFIX,registry.k8s.io
 DOMAIN-SUFFIX,remirepo.net
 DOMAIN-SUFFIX,renderingtoolkit.org
 DOMAIN-SUFFIX,replit.com
@@ -662,7 +623,6 @@ DOMAIN-SUFFIX,ubuntu.net
 DOMAIN-SUFFIX,ubuntuforums.org
 DOMAIN-SUFFIX,unity.com
 DOMAIN-SUFFIX,unity3d.com
-DOMAIN-SUFFIX,unityads.unity3d.com
 DOMAIN-SUFFIX,universalscalablefirmware.org
 DOMAIN-SUFFIX,unpkg.com
 DOMAIN-SUFFIX,uwpcommunitytoolkit.com

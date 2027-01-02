@@ -6,43 +6,17 @@
 # 上游: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/Apple-proxy.list
 # 上游: https://ruleset.skk.moe/List/non_ip/apple_services.conf
 # LICENSE: MIT; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
-# 规则统计: 64
-# DOMAIN: 29
-# DOMAIN-SUFFIX: 25
+# 规则统计: 39
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 18
 # USER-AGENT: 5
 # IP-CIDR: 1
 # IP-CIDR6: 4
 # PROCESS-NAME: 8
 
-DOMAIN,apple-relay.apple.com
 DOMAIN,apple-relay.fastly-edge.com
 DOMAIN,apple.comscoreresearch.com
-DOMAIN,cdn.apple-cloudkit.com
-DOMAIN,cvws.icloud-content.com
-DOMAIN,developer.apple.com
-DOMAIN,devimages-cdn.apple.com
-DOMAIN,devstreaming-cdn.apple.com
-DOMAIN,docs-assets.developer.apple.com
-DOMAIN,gspe1-ssl.ls.apple.com
-DOMAIN,hls-svod.itunes.apple.com
-DOMAIN,itunes.apple.com
-DOMAIN,js-cdn.music.apple.com
-DOMAIN,mask-api.fe.apple-dns.net
-DOMAIN,mask-api.icloud.com
-DOMAIN,mask-h2.icloud.com
-DOMAIN,mask-t.apple-dns.net
-DOMAIN,mask.apple-dns.net
-DOMAIN,mask.icloud.com
-DOMAIN,news-assets.apple.com
-DOMAIN,news-client.apple.com
-DOMAIN,news-edge.apple.com
-DOMAIN,news-events.apple.com
-DOMAIN,np-edge.itunes.apple.com
-DOMAIN,play-edge.itunes.apple.com
-DOMAIN,sandbox.itunes.apple.com
-DOMAIN,testflight.apple.com
 DOMAIN,tv.applemusic.com
-DOMAIN,uts-api.itunes.apple.com
 DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-dns.net
@@ -50,29 +24,30 @@ DOMAIN-SUFFIX,apple-mapkit.com
 DOMAIN-SUFFIX,apple.co
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.news
-DOMAIN-SUFFIX,apps.apple.com
 DOMAIN-SUFFIX,appsto.re
 DOMAIN-SUFFIX,appstore.com
-DOMAIN-SUFFIX,audio-ssl.itunes.apple.com
-DOMAIN-SUFFIX,blobstore.apple.com
 DOMAIN-SUFFIX,cdn-apple.com
 DOMAIN-SUFFIX,digicert.com
-DOMAIN-SUFFIX,hls-amt.itunes.apple.com
-DOMAIN-SUFFIX,hls.itunes.apple.com
 DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,itunes.com
 DOMAIN-SUFFIX,me.com
-DOMAIN-SUFFIX,ocsp.apple.com
 DOMAIN-SUFFIX,organicfruitapps.com
 DOMAIN-SUFFIX,push-apple.com.akadns.net
 DOMAIN-SUFFIX,safebrowsing.apple
-DOMAIN-SUFFIX,tv.apple.com
 IP-CIDR,17.0.0.0/8,no-resolve
 IP-CIDR6,2403:300:a42::/48,no-resolve
 IP-CIDR6,2403:300:a51::/48,no-resolve
 IP-CIDR6,2620:149:a44::/48,no-resolve
 IP-CIDR6,2a01:b740:a42::/48,no-resolve
+PROCESS-NAME,CoreLocationAgent
+PROCESS-NAME,WeatherWidget
+PROCESS-NAME,apsd
+PROCESS-NAME,com.apple.Maps
+PROCESS-NAME,com.apple.geod
+PROCESS-NAME,findmydevice-user-agent
+PROCESS-NAME,fmfd
+PROCESS-NAME,mapspushd
 USER-AGENT,AppleNews*
 USER-AGENT,AppleTV*
 USER-AGENT,com.apple.news*

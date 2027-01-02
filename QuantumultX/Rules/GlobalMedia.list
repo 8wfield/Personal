@@ -6,9 +6,9 @@
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Media/ForeignMedia.list
 # 上游: https://ruleset.skk.moe/List/ip/stream.conf
 # LICENSE: CC BY-SA 4.0; MIT; AGPL-3.0
-# 规则统计: 1683
-# DOMAIN: 76
-# DOMAIN-SUFFIX: 1089
+# 规则统计: 1628
+# DOMAIN: 36
+# DOMAIN-SUFFIX: 1075
 # DOMAIN-KEYWORD: 25
 # DOMAIN-WILDCARD: 7
 # USER-AGENT: 19
@@ -17,82 +17,42 @@
 # IP-CIDR6: 200
 # PROCESS-NAME: 3
 
-HOST,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com,GlobalMedia
 HOST,aod-dash-uk-live.akamaized.net,GlobalMedia
 HOST,aod-hls-uk-live.akamaized.net,GlobalMedia
-HOST,api.viu.now.com,GlobalMedia
 HOST,as-dash-uk-live.akamaized.net,GlobalMedia
 HOST,as-hls-uk-live.akamaized.net,GlobalMedia
-HOST,atv-ps.amazon.com,GlobalMedia
-HOST,avodmp4s3ww-a.akamaihd.net,GlobalMedia
 HOST,bahamut.akamaized.net,GlobalMedia
 HOST,bcbolt446c5271-a.akamaihd.net,GlobalMedia
-HOST,bcbolthboa-a.akamaihd.net,GlobalMedia
-HOST,cdn.registerdisney.go.com,GlobalMedia
-HOST,cf-images.ap-southeast-1.prod.boltdns.net,GlobalMedia
-HOST,content.jwplatform.com,GlobalMedia
 HOST,cwtv-amd-akamai.akamaized.net,GlobalMedia
-HOST,d151l6v8er5bdm.cloudfront.net,GlobalMedia
 HOST,d17lx9ucc6k9fc.cloudfront.net,GlobalMedia
-HOST,d1k2us671qcoau.cloudfront.net,GlobalMedia
-HOST,d1sgwhnao7452x.cloudfront.net,GlobalMedia
 HOST,d1v5ir2lpwr8os.cloudfront.net,GlobalMedia
 HOST,d1xfray82862hr.cloudfront.net,GlobalMedia
 HOST,d22qjgkvxw22r6.cloudfront.net,GlobalMedia
 HOST,d25xi40x97liuc.cloudfront.net,GlobalMedia
 HOST,d27xxe7juh1us6.cloudfront.net,GlobalMedia
-HOST,d2anahhhmp1ffz.cloudfront.net,GlobalMedia
 HOST,d3196yreox78o9.cloudfront.net,GlobalMedia
 HOST,d349g9zuie06uo.cloudfront.net,GlobalMedia
-HOST,d3c7rimkq79yfu.cloudfront.net,GlobalMedia
-HOST,dai3fd1oh325y.cloudfront.net,GlobalMedia
-HOST,dfp6rglgjqszk.cloudfront.net,GlobalMedia
 HOST,dmqdd6hw24ucf.cloudfront.net,GlobalMedia
-HOST,edge.api.brightcove.com,GlobalMedia
 HOST,edge.cwtv-vod-ext.top.comcast.net,GlobalMedia
 HOST,gamer-cds.cdn.hinet.net,GlobalMedia
 HOST,gamer2-cds.cdn.hinet.net,GlobalMedia
 HOST,gspe1-ssl.ls.apple.com,GlobalMedia
 HOST,hamifans.emome.net,GlobalMedia
-HOST,hboasia1-i.akamaihd.net,GlobalMedia
-HOST,hboasia2-i.akamaihd.net,GlobalMedia
-HOST,hboasia3-i.akamaihd.net,GlobalMedia
-HOST,hboasia4-i.akamaihd.net,GlobalMedia
-HOST,hboasia5-i.akamaihd.net,GlobalMedia
-HOST,hboasialive.akamaized.net,GlobalMedia
-HOST,hbogoprod-vod.akamaized.net,GlobalMedia
-HOST,hbolb.onwardsmg.com,GlobalMedia
-HOST,hbounify-prod.evergent.com,GlobalMedia
 HOST,itvpnpmobile-a.akamaihd.net,GlobalMedia
-HOST,kktv-theater.kk.stream,GlobalMedia
 HOST,ktpx.amazon.com,GlobalMedia
 HOST,litvfreemobile-hichannel.cdn.hinet.net,GlobalMedia
-HOST,music.youtube.com,GlobalMedia
-HOST,mytvsuperlimited.hb.omtrdc.net,GlobalMedia
-HOST,mytvsuperlimited.sc.omtrdc.net,GlobalMedia
-HOST,netflix.com.edgesuite.net,GlobalMedia
 HOST,np-edge.itunes.apple.com,GlobalMedia
 HOST,p16-tiktokcdn-com.akamaized.net,GlobalMedia
 HOST,play-edge.itunes.apple.com,GlobalMedia
-HOST,players.brightcove.net,GlobalMedia
 HOST,rthklive2-lh.akamaihd.net,GlobalMedia
-HOST,s3-ap-southeast-1.amazonaws.com,GlobalMedia
 HOST,sonyliveevents-nonssai.akamaized.net,GlobalMedia
-HOST,theater-kktv.cdn.hinet.net,GlobalMedia
-HOST,videos-f.jwpsrv.com,GlobalMedia
 HOST,vod-dash-uk-live.akamaized.net,GlobalMedia
-HOST,vod-dash-uk-live.bbcfmt.hs.llnwd.net,GlobalMedia
 HOST,vod-dash-ww-live.akamaized.net,GlobalMedia
-HOST,vod-dash-ww-live.bbcfmt.s.llnwi.net,GlobalMedia
 HOST,vod-hls-uk-live.akamaized.net,GlobalMedia
 HOST,vod-sub-uk-live.akamaized.net,GlobalMedia
 HOST,vod-thumb-uk-live.akamaized.net,GlobalMedia
-HOST,vod-thumb-uk-live.bbcfmt.hs.llnwd.net,GlobalMedia
 HOST,vod-thumb-ww-live.akamaized.net,GlobalMedia
-HOST,vod-thumb-ww-live.bbcfmt.s.llnwi.net,GlobalMedia
 HOST,vs-cmaf-push-uk-live.akamaized.net,GlobalMedia
-HOST,youtubei.googleapis.com,GlobalMedia
-HOST,yt3.ggpht.com,GlobalMedia
 HOST-KEYWORD,-spotify-,GlobalMedia
 HOST-KEYWORD,-spotify-com,GlobalMedia
 HOST-KEYWORD,-tiktokcdn-com,GlobalMedia
@@ -122,7 +82,6 @@ HOST-SUFFIX,112263.com,GlobalMedia
 HOST-SUFFIX,20thcenturystudios.com.au,GlobalMedia
 HOST-SUFFIX,20thcenturystudios.com.br,GlobalMedia
 HOST-SUFFIX,20thcenturystudios.jp,GlobalMedia
-HOST-SUFFIX,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com,GlobalMedia
 HOST-SUFFIX,5itv.tv,GlobalMedia
 HOST-SUFFIX,abc-studios.com,GlobalMedia
 HOST-SUFFIX,abc.com,GlobalMedia
@@ -180,7 +139,6 @@ HOST-SUFFIX,bbc.com,GlobalMedia
 HOST-SUFFIX,bbc.in,GlobalMedia
 HOST-SUFFIX,bbc.net.uk,GlobalMedia
 HOST-SUFFIX,bbcchinese.com,GlobalMedia
-HOST-SUFFIX,bbcfmt.hs.llnwd.net,GlobalMedia
 HOST-SUFFIX,bbcfmt.s.llnwi.net,GlobalMedia
 HOST-SUFFIX,bbci.co,GlobalMedia
 HOST-SUFFIX,bbci.co.uk,GlobalMedia
@@ -231,8 +189,6 @@ HOST-SUFFIX,cbssvideo.com,GlobalMedia
 HOST-SUFFIX,cbstelevisioncity.com,GlobalMedia
 HOST-SUFFIX,cdn-fox-networks-group-green.akamaized.net,GlobalMedia
 HOST-SUFFIX,cdn.optimizely.com,GlobalMedia
-HOST-SUFFIX,cdn.registerdisney.go.com,GlobalMedia
-HOST-SUFFIX,cdn.unid.go.com,GlobalMedia
 HOST-SUFFIX,cf-images.ap-southeast-1.prod.boltdns.net,GlobalMedia
 HOST-SUFFIX,channel4.com,GlobalMedia
 HOST-SUFFIX,channel5.com,GlobalMedia
@@ -250,15 +206,12 @@ HOST-SUFFIX,cobeuz.fr,GlobalMedia
 HOST-SUFFIX,cobuz.fr,GlobalMedia
 HOST-SUFFIX,cobuzz.fr,GlobalMedia
 HOST-SUFFIX,cognito-identity.us-east-1.amazonaws.com,GlobalMedia
-HOST-SUFFIX,content-ause1-ur-discovery1.uplynk.com,GlobalMedia
 HOST-SUFFIX,content.jwplatform.com,GlobalMedia
 HOST-SUFFIX,control.kochava.com,GlobalMedia
 HOST-SUFFIX,conviva.com,GlobalMedia
 HOST-SUFFIX,coronavirusnow.com,GlobalMedia
 HOST-SUFFIX,cstatic.net,GlobalMedia
 HOST-SUFFIX,curbed.com,GlobalMedia
-HOST-SUFFIX,cws-hulu.conviva.com,GlobalMedia
-HOST-SUFFIX,cws.conviva.com,GlobalMedia
 HOST-SUFFIX,cwseed.com,GlobalMedia
 HOST-SUFFIX,cwtv.com,GlobalMedia
 HOST-SUFFIX,d151l6v8er5bdm.cloudfront.net,GlobalMedia
@@ -339,7 +292,6 @@ HOST-SUFFIX,disney.in,GlobalMedia
 HOST-SUFFIX,disney.io,GlobalMedia
 HOST-SUFFIX,disney.it,GlobalMedia
 HOST-SUFFIX,disney.my,GlobalMedia
-HOST-SUFFIX,disney.my.sentry.io,GlobalMedia
 HOST-SUFFIX,disney.nl,GlobalMedia
 HOST-SUFFIX,disney.no,GlobalMedia
 HOST-SUFFIX,disney.ph,GlobalMedia
@@ -802,7 +754,6 @@ HOST-SUFFIX,mobileanalytics.us-east-1.amazonaws.com,GlobalMedia
 HOST-SUFFIX,moov.hk,GlobalMedia
 HOST-SUFFIX,moviesanywhere.com,GlobalMedia
 HOST-SUFFIX,msnbc.com,GlobalMedia
-HOST-SUFFIX,mtg.now.com,GlobalMedia
 HOST-SUFFIX,mtvnservices.com,GlobalMedia
 HOST-SUFFIX,mudvod.tv,GlobalMedia
 HOST-SUFFIX,muscdn.com,GlobalMedia
@@ -923,7 +874,6 @@ HOST-SUFFIX,olevod.com,GlobalMedia
 HOST-SUFFIX,olevod.io,GlobalMedia
 HOST-SUFFIX,olevod.tv,GlobalMedia
 HOST-SUFFIX,olevodtv.com,GlobalMedia
-HOST-SUFFIX,onboarding.indazn.com,GlobalMedia
 HOST-SUFFIX,originalhulu.com,GlobalMedia
 HOST-SUFFIX,orlandohurricane.com,GlobalMedia
 HOST-SUFFIX,oxygen.com,GlobalMedia
@@ -955,10 +905,8 @@ HOST-SUFFIX,primevideo.info,GlobalMedia
 HOST-SUFFIX,primevideo.org,GlobalMedia
 HOST-SUFFIX,primevideo.tv,GlobalMedia
 HOST-SUFFIX,prod.hjholdings.tv,GlobalMedia
-HOST-SUFFIX,profile.line-scdn.net,GlobalMedia
 HOST-SUFFIX,pronstore.com,GlobalMedia
 HOST-SUFFIX,pscdn.co,GlobalMedia
-HOST-SUFFIX,pubby.indazn.com,GlobalMedia
 HOST-SUFFIX,pv-cdn.net,GlobalMedia
 HOST-SUFFIX,q13.com,GlobalMedia
 HOST-SUFFIX,q13fox.com,GlobalMedia
@@ -990,7 +938,6 @@ HOST-SUFFIX,quobuz.com,GlobalMedia
 HOST-SUFFIX,quobuz.fr,GlobalMedia
 HOST-SUFFIX,racked.com,GlobalMedia
 HOST-SUFFIX,radiyoyacuvoa.com,GlobalMedia
-HOST-SUFFIX,rail.discovery.indazn.com,GlobalMedia
 HOST-SUFFIX,realamericanstories.com,GlobalMedia
 HOST-SUFFIX,realamericanstories.info,GlobalMedia
 HOST-SUFFIX,realamericanstories.net,GlobalMedia
@@ -1127,7 +1074,6 @@ HOST-SUFFIX,vimeogoods.com,GlobalMedia
 HOST-SUFFIX,vimeoondemand.com,GlobalMedia
 HOST-SUFFIX,vimeostatus.com,GlobalMedia
 HOST-SUFFIX,viu.com,GlobalMedia
-HOST-SUFFIX,viu.now.com,GlobalMedia
 HOST-SUFFIX,viu.tv,GlobalMedia
 HOST-SUFFIX,voa-11.akacast.akamaistream.net,GlobalMedia
 HOST-SUFFIX,voa.gov,GlobalMedia
@@ -1281,7 +1227,7 @@ IP-CIDR,198.45.56.0/24,GlobalMedia
 IP-CIDR,203.116.0.0/16,GlobalMedia
 IP-CIDR,203.198.0.0/20,GlobalMedia
 IP-CIDR,203.198.80.0/21,GlobalMedia
-IP-CIDR,203.74.95.130/28,GlobalMedia
+IP-CIDR,203.74.95.128/28,GlobalMedia
 IP-CIDR,203.75.84.0/24,GlobalMedia
 IP-CIDR,203.80.97.203/32,GlobalMedia
 IP-CIDR,203.83.220.0/22,GlobalMedia
@@ -1444,7 +1390,7 @@ IP-CIDR,52.48.0.0/14,GlobalMedia
 IP-CIDR,52.5.0.0/16,GlobalMedia
 IP-CIDR,52.54.0.0/16,GlobalMedia
 IP-CIDR,52.7.0.0/16,GlobalMedia
-IP-CIDR,52.71.40.0/16,GlobalMedia
+IP-CIDR,52.71.0.0/16,GlobalMedia
 IP-CIDR,52.72.0.0/16,GlobalMedia
 IP-CIDR,52.88.0.0/15,GlobalMedia
 IP-CIDR,54.0.0.0/16,GlobalMedia
@@ -1680,7 +1626,6 @@ IP6-CIDR,2a00:86c0:99::/48,GlobalMedia
 IP6-CIDR,2a00:86c0::/32,GlobalMedia
 IP6-CIDR,2a00:86c0:ff0a::/48,GlobalMedia
 IP6-CIDR,2a03:5640::/32,GlobalMedia
-URL-REGEX,^https?:\/\/www\.amazon\.com\/(Amazon-Video|gp\/video)\/,GlobalMedia
 USER-AGENT,Argo*,GlobalMedia
 USER-AGENT,BBCiPlayer*,GlobalMedia
 USER-AGENT,DAZN*,GlobalMedia

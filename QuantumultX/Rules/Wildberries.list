@@ -1,28 +1,12 @@
 # 规则名称: Wildberries
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 114
-# DOMAIN: 15
+# 规则统计: 99
 # DOMAIN-SUFFIX: 99
 
-HOST,ads-gate.wildberries.ru,Wildberries
-HOST,ads-media.wildberries.ru,Wildberries
-HOST,ads.wildberries.ru,Wildberries
-HOST,advert-api-sandbox.wb.ru,Wildberries
-HOST,advert-api-sandbox.wildberries.ru,Wildberries
-HOST,advert-api.wb.ru,Wildberries
-HOST,advert-api.wildberries.ru,Wildberries
-HOST,advert-media-api.wb.ru,Wildberries
-HOST,advert-media-api.wildberries.ru,Wildberries
-HOST,analytics-stage.wildberries.ru,Wildberries
-HOST,analytics.wildberries.ru,Wildberries
-HOST,marketing-info.wildberries.ru,Wildberries
-HOST,marketplace-sentry.wb.ru,Wildberries
-HOST,sentry.wb.ru,Wildberries
-HOST,web-analytics.wildberries.ru,Wildberries
 HOST-SUFFIX,digital-wb.ru,Wildberries
 HOST-SUFFIX,digitalwb.ru,Wildberries
 HOST-SUFFIX,etradebook.ru,Wildberries

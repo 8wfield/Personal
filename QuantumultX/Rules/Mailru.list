@@ -6,65 +6,11 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Mailru.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Mailru.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 301
-# DOMAIN: 48
-# DOMAIN-SUFFIX: 253
+# 规则统计: 235
+# DOMAIN-SUFFIX: 235
 
-HOST,1l-hit.mail.ru,Mailru
-HOST,1l-hit.vkplay.ru,Mailru
-HOST,ad4.mail.ru,Mailru
-HOST,adblogger.vk.com,Mailru
-HOST,adblogger.vk.ru,Mailru
-HOST,ads-integration.rustore.ru,Mailru
-HOST,ads.dahlmessenger.com,Mailru
-HOST,ads.icq.com,Mailru
-HOST,ads.rustore.ru,Mailru
-HOST,ads.vk.com,Mailru
-HOST,ads.vk.ru,Mailru
-HOST,adsapp.dahlmessenger.com,Mailru
-HOST,adsapp.stage.telega.info,Mailru
-HOST,adsapp.telega.info,Mailru
-HOST,adv.rustore.ru,Mailru
-HOST,adv.vk.ru,Mailru
-HOST,advk.vk.ru,Mailru
-HOST,alt-r.my.com,Mailru
-HOST,an.mail.ru,Mailru
-HOST,analytics.vk.ru,Mailru
-HOST,b2.mail.ru,Mailru
-HOST,bs.mail.ru,Mailru
-HOST,click.rustore.ru,Mailru
-HOST,pixel.rustore.ru,Mailru
-HOST,r0.mail.ru,Mailru
-HOST,r0.mradx.net,Mailru
-HOST,r1.mail.ru,Mailru
-HOST,reklama.mail.ru,Mailru
-HOST,rs.mail.ru,Mailru
-HOST,sentry-ng.g.smailru.net,Mailru
-HOST,sentry.dev-my.com,Mailru
-HOST,sentry.dev-my.games,Mailru
-HOST,sentry.rustore.ru,Mailru
-HOST,sentry.viqeo.tv,Mailru
-HOST,srch-telemeter10.g.smailru.net,Mailru
-HOST,st-ok-pts.cdn-vk.ru,Mailru
-HOST,st-ok.cdn-vk.ru,Mailru
-HOST,stacks.vk-portal.net,Mailru
-HOST,stats.dahlmessenger.com,Mailru
-HOST,stats.dev.telega.info,Mailru
-HOST,stats.rustore.ru,Mailru
-HOST,stats.telega.info,Mailru
-HOST,stats.vk-portal.net,Mailru
-HOST,t.mail.ru,Mailru
-HOST,target.vk.com,Mailru
-HOST,top-staging.mail.ru,Mailru
-HOST,whiteline.mail.ru,Mailru
-HOST,xray.mail.ru,Mailru
-HOST-SUFFIX,ad.mail.ru,Mailru
-HOST-SUFFIX,ads.viqeo.tv,Mailru
 HOST-SUFFIX,adsadvisor.io,Mailru
-HOST-SUFFIX,adv.vk.com,Mailru
 HOST-SUFFIX,algoritmika.org,Mailru
-HOST-SUFFIX,alt-ad.mail.ru,Mailru
-HOST-SUFFIX,analytics.vk.com,Mailru
 HOST-SUFFIX,aodahl.com,Mailru
 HOST-SUFFIX,apiok.ru,Mailru
 HOST-SUFFIX,appsmail.ru,Mailru
@@ -152,7 +98,6 @@ HOST-SUFFIX,knightspeak.com,Mailru
 HOST-SUFFIX,koddobra.ru,Mailru
 HOST-SUFFIX,lerna.ru,Mailru
 HOST-SUFFIX,list.ru,Mailru
-HOST-SUFFIX,log.dzen.ru,Mailru
 HOST-SUFFIX,lovina.app,Mailru
 HOST-SUFFIX,mail.ru,Mailru
 HOST-SUFFIX,mailicq.org,Mailru
@@ -160,7 +105,6 @@ HOST-SUFFIX,max.ru,Mailru
 HOST-SUFFIX,mcs.st,Mailru
 HOST-SUFFIX,mediumquality.ru,Mailru
 HOST-SUFFIX,memealerts.com,Mailru
-HOST-SUFFIX,metrics.viqeo.tv,Mailru
 HOST-SUFFIX,mirabilis.com,Mailru
 HOST-SUFFIX,mirandaicq.com,Mailru
 HOST-SUFFIX,mlbootcamp.ru,Mailru
@@ -170,9 +114,6 @@ HOST-SUFFIX,movika.com,Mailru
 HOST-SUFFIX,mpgw-my.com,Mailru
 HOST-SUFFIX,mradx.net,Mailru
 HOST-SUFFIX,mrgcdn.ru,Mailru
-HOST-SUFFIX,ms.dzen.ru,Mailru
-HOST-SUFFIX,ms.vk.com,Mailru
-HOST-SUFFIX,ms.vk.ru,Mailru
 HOST-SUFFIX,mvk.com,Mailru
 HOST-SUFFIX,my.com,Mailru
 HOST-SUFFIX,my.games,Mailru
@@ -199,10 +140,7 @@ HOST-SUFFIX,oktech.ru,Mailru
 HOST-SUFFIX,oneme.ru,Mailru
 HOST-SUFFIX,pixonic.com,Mailru
 HOST-SUFFIX,prod-my.games,Mailru
-HOST-SUFFIX,r.mail.ru,Mailru
 HOST-SUFFIX,rabbitcounter.com,Mailru
-HOST-SUFFIX,radar.imgsmail.ru,Mailru
-HOST-SUFFIX,relap.mail.ru,Mailru
 HOST-SUFFIX,ruhub.tv,Mailru
 HOST-SUFFIX,russiandesigncup.ru,Mailru
 HOST-SUFFIX,rustore.ru,Mailru
@@ -222,16 +160,11 @@ HOST-SUFFIX,summerstage.ru,Mailru
 HOST-SUFFIX,tamtam.chat,Mailru
 HOST-SUFFIX,tarantool.io,Mailru
 HOST-SUFFIX,tarantoolplus.ru,Mailru
-HOST-SUFFIX,target.my.com,Mailru
-HOST-SUFFIX,target.vk.ru,Mailru
 HOST-SUFFIX,tech-mail.ru,Mailru
 HOST-SUFFIX,telega.info,Mailru
 HOST-SUFFIX,telega.me,Mailru
 HOST-SUFFIX,tetrika-school.ru,Mailru
-HOST-SUFFIX,top-fwz1.mail.ru,Mailru
 HOST-SUFFIX,trace-flow.ru,Mailru
-HOST-SUFFIX,tracker-api.my.com,Mailru
-HOST-SUFFIX,tracker.my.com,Mailru
 HOST-SUFFIX,tusco.ru,Mailru
 HOST-SUFFIX,uchi.ru,Mailru
 HOST-SUFFIX,uchilk.ru,Mailru

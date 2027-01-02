@@ -9,14 +9,12 @@
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Facebook.list
 # 上游: https://raw.githubusercontent.com/tkzc11/QX-Rules/main/Meta.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 592
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 552
+# 规则统计: 587
+# DOMAIN-SUFFIX: 548
 # DOMAIN-KEYWORD: 2
 # IP-CIDR: 36
 # IP-ASN: 1
 
-HOST,fbcdn-a.akamaihd.net,Facebook
 HOST-KEYWORD,facebook,Facebook
 HOST-KEYWORD,fbcdn,Facebook
 HOST-SUFFIX,aboutfacebook.com,Facebook
@@ -29,7 +27,6 @@ HOST-SUFFIX,acheter-followers-instagram.com,Facebook
 HOST-SUFFIX,acheterdesfollowersinstagram.com,Facebook
 HOST-SUFFIX,acheterfollowersinstagram.com,Facebook
 HOST-SUFFIX,advancediddetection.com,Facebook
-HOST-SUFFIX,analytics.facebook.com,Facebook
 HOST-SUFFIX,askfacebook.net,Facebook
 HOST-SUFFIX,askfacebook.org,Facebook
 HOST-SUFFIX,atdmt2.com,Facebook
@@ -54,7 +51,6 @@ HOST-SUFFIX,como-hackearfacebook.com,Facebook
 HOST-SUFFIX,componentkit.org,Facebook
 HOST-SUFFIX,crowdtangle.com,Facebook
 HOST-SUFFIX,dacebook.com,Facebook
-HOST-SUFFIX,developers.facebook.com,Facebook
 HOST-SUFFIX,dlfacebook.com,Facebook
 HOST-SUFFIX,dotfacebook.com,Facebook
 HOST-SUFFIX,dotfacebook.net,Facebook
@@ -376,7 +372,6 @@ HOST-SUFFIX,flow.dev,Facebook
 HOST-SUFFIX,flow.org,Facebook
 HOST-SUFFIX,flowtype.org,Facebook
 HOST-SUFFIX,fmcebook.com,Facebook
-HOST-SUFFIX,fna.fbcdn.net,Facebook
 HOST-SUFFIX,fnacebook.com,Facebook
 HOST-SUFFIX,fosebook.com,Facebook
 HOST-SUFFIX,fpacebook.com,Facebook
@@ -522,7 +517,6 @@ HOST-SUFFIX,opencreate.org,Facebook
 HOST-SUFFIX,opengraphprotocol.com,Facebook
 HOST-SUFFIX,opengraphprotocol.org,Facebook
 HOST-SUFFIX,parse.com,Facebook
-HOST-SUFFIX,pixel.facebook.com,Facebook
 HOST-SUFFIX,powersunitedvr.com,Facebook
 HOST-SUFFIX,pyrobot.org,Facebook
 HOST-SUFFIX,reachtheworldonfacebook.com,Facebook

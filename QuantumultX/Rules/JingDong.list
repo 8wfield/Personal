@@ -5,8 +5,8 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/JingDong.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 277
-# DOMAIN-SUFFIX: 277
+# 规则统计: 269
+# DOMAIN-SUFFIX: 269
 
 HOST-SUFFIX,1huizhan.com,JingDong
 HOST-SUFFIX,3.cn,JingDong
@@ -20,13 +20,10 @@ HOST-SUFFIX,360top.com,JingDong
 HOST-SUFFIX,51epei.com,JingDong
 HOST-SUFFIX,51yipei.com,JingDong
 HOST-SUFFIX,7fresh.com,JingDong
-HOST-SUFFIX,ads-union.jd.com,JingDong
-HOST-SUFFIX,ads.union.jd.com,JingDong
 HOST-SUFFIX,baitiao.cn,JingDong
 HOST-SUFFIX,baitiao.com,JingDong
 HOST-SUFFIX,blackdragon.com,JingDong
 HOST-SUFFIX,buyjingxi.com,JingDong
-HOST-SUFFIX,c-nfa.jd.com,JingDong
 HOST-SUFFIX,caiyu.com,JingDong
 HOST-SUFFIX,chicalot.cn,JingDong
 HOST-SUFFIX,chinabank.com.cn,JingDong
@@ -105,17 +102,14 @@ HOST-SUFFIX,cloudyuncheng.com,JingDong
 HOST-SUFFIX,cloudyuxi.com,JingDong
 HOST-SUFFIX,cloudzhongshan.com,JingDong
 HOST-SUFFIX,cloudzhuhai.com,JingDong
-HOST-SUFFIX,cps.360buy.com,JingDong
 HOST-SUFFIX,dao123.com,JingDong
 HOST-SUFFIX,dd-advisor.com,JingDong
 HOST-SUFFIX,duiou.com.cn,JingDong
 HOST-SUFFIX,duolabao.com,JingDong
-HOST-SUFFIX,gia.jd.com,JingDong
 HOST-SUFFIX,goselling.com,JingDong
 HOST-SUFFIX,healthjd.com,JingDong
 HOST-SUFFIX,ibaitiao.com,JingDong
 HOST-SUFFIX,imdada.cn,JingDong
-HOST-SUFFIX,img-x.jd.com,JingDong
 HOST-SUFFIX,info-insur.com,JingDong
 HOST-SUFFIX,isvjcloud.com,JingDong
 HOST-SUFFIX,isvjd.com,JingDong
@@ -245,7 +239,6 @@ HOST-SUFFIX,jkcsjd.com,JingDong
 HOST-SUFFIX,joyai.com,JingDong
 HOST-SUFFIX,joybuy.com,JingDong
 HOST-SUFFIX,joybuy.es,JingDong
-HOST-SUFFIX,jzt.jd.com,JingDong
 HOST-SUFFIX,linglonglife.com,JingDong
 HOST-SUFFIX,logiseasy.com,JingDong
 HOST-SUFFIX,mayshijia.com,JingDong
@@ -260,7 +253,6 @@ HOST-SUFFIX,qianxun.com,JingDong
 HOST-SUFFIX,qingzhouip.com,JingDong
 HOST-SUFFIX,sgsic.com,JingDong
 HOST-SUFFIX,shlsyb.com,JingDong
-HOST-SUFFIX,stat.m.jd.com,JingDong
 HOST-SUFFIX,tjjt360.com,JingDong
 HOST-SUFFIX,toplife.com,JingDong
 HOST-SUFFIX,vg.com,JingDong

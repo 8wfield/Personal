@@ -4,8 +4,8 @@
 # 更新时间：2026-12-28 15:41:48
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/UBI.list
 # LICENSE: 未声明许可证
-# 规则统计: 7
-# DOMAIN-SUFFIX: 7
+# 规则统计: 6
+# DOMAIN-SUFFIX: 6
 
 payload:
 - 'DOMAIN-SUFFIX,ubi.com'
@@ -14,4 +14,3 @@ payload:
 - 'DOMAIN-SUFFIX,ubisoft.com'
 - 'DOMAIN-SUFFIX,ubisoftconnect.com'
 - 'DOMAIN-SUFFIX,uplay.com'
-- 'DOMAIN-SUFFIX,uplaypc-s-ubisoft.cdn.ubi.com'

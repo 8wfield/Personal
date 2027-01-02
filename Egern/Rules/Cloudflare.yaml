@@ -7,8 +7,8 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Cloudflare.list
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Cloudflare.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 99
-# DOMAIN-SUFFIX: 77
+# 规则统计: 98
+# DOMAIN-SUFFIX: 76
 # IP-CIDR: 15
 # IP-CIDR6: 7
 
@@ -84,7 +84,6 @@ domain_suffix_set:
   - imagedelivery.net
   - isbgpsafeyet.com
   - one.one.one
-  - one.one.one.one
   - pacloudflare.com
   - pages.dev
   - r2.dev
@@ -111,10 +110,10 @@ ip_cidr_set:
   - 198.41.128.0/17
 
 ip_cidr6_set:
-  - 2400:cb00::/32
-  - 2405:8100::/32
-  - 2405:b500::/32
-  - 2606:4700::/32
-  - 2803:f800::/32
-  - 2a06:98c0::/29
-  - 2c0f:f248::/32
+  - '2400:cb00::/32'
+  - '2405:8100::/32'
+  - '2405:b500::/32'
+  - '2606:4700::/32'
+  - '2803:f800::/32'
+  - '2a06:98c0::/29'
+  - '2c0f:f248::/32'

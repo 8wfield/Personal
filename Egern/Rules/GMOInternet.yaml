@@ -1,16 +1,15 @@
 # 规则名称: GMOInternet
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 157
-# DOMAIN: 2
+# 规则统计: 156
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 155
 
 domain_set:
   - cdn.globalsigncdn.com.cdn.cloudflare.net
-  - crl.globalsign.net
 
 domain_suffix_set:
   - 1-account.com

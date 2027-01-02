@@ -7,13 +7,8 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Discord.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Discord.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 31
-# DOMAIN: 2
+# 规则统计: 29
 # DOMAIN-SUFFIX: 29
-
-domain_set:
-  - discord-attachments-uploads-prd.storage.googleapis.com
-  - hammerandchisel.ssl.zendesk.com
 
 domain_suffix_set:
   - airhorn.solutions

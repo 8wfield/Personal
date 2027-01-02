@@ -5,12 +5,10 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Fox.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 262
-# DOMAIN: 1
+# 规则统计: 261
 # DOMAIN-SUFFIX: 260
 # USER-AGENT: 1
 
-DOMAIN,foxnewsplayer-a.akamaihd.net
 DOMAIN-SUFFIX,afewmomentswith.com
 DOMAIN-SUFFIX,anidom.com
 DOMAIN-SUFFIX,bentobox.tv

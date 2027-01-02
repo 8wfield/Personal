@@ -5,25 +5,15 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/CHT.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/CHT.list
 # LICENSE: 未声明许可证
-# 规则统计: 15
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 14
-
-domain_set:
-  - litvfreemobile-hichannel.cdn.hinet.net
+# 规则统计: 8
+# DOMAIN-SUFFIX: 8
 
 domain_suffix_set:
-  - apl-hamivideo.cdn.hinet.net
   - cht.com.tw
   - chtf.org.tw
   - emome.net
   - gtlsca.nat.gov.tw
-  - hamivideo.hinet.net
   - hinet.net
   - litv.tv
-  - mobilelive-hamivideo.cdn.hinet.net
   - ofiii.com
-  - scc.ott.hinet.net
-  - static-hamivideo.cdn.hinet.net
-  - weblive-hamivideo.cdn.hinet.net
   - xuite.net

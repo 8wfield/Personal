@@ -1,14 +1,12 @@
 # 规则名称: Hetzner
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 15
-# DOMAIN: 1
+# 规则统计: 14
 # DOMAIN-SUFFIX: 14
 
-HOST,sentry.hetzner.company,Hetzner
 HOST-SUFFIX,first-ns.de,Hetzner
 HOST-SUFFIX,hetzner-cloud.de,Hetzner
 HOST-SUFFIX,hetzner.cloud,Hetzner

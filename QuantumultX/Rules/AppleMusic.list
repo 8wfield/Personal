@@ -1,21 +1,14 @@
 # 规则名称: AppleMusic
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 19
-# DOMAIN: 8
+# 规则统计: 12
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 11
 
 HOST,amp-api-edge.media.apple.com,AppleMusic
-HOST,amp-api-edge.music.apple.com,AppleMusic
-HOST,amp-api.music.apple.com,AppleMusic
-HOST,js-cdn.music.apple.com,AppleMusic
-HOST,music.apple.com,AppleMusic
-HOST,musicstatus.music.apple.com,AppleMusic
-HOST,play.music.apple.com,AppleMusic
-HOST,speedysub.music.apple.com,AppleMusic
 HOST-SUFFIX,applemusic.berlin,AppleMusic
 HOST-SUFFIX,applemusic.co,AppleMusic
 HOST-SUFFIX,applemusic.com,AppleMusic

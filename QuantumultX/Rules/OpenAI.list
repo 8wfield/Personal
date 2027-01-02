@@ -6,8 +6,8 @@
 # 上游: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/openai.list
 # 上游: https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/refs/heads/master/OpenAI.yaml
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 57
-# DOMAIN: 24
+# 规则统计: 54
+# DOMAIN: 22
 # DOMAIN-SUFFIX: 23
 # DOMAIN-KEYWORD: 4
 # DOMAIN-REGEX: 1
@@ -31,10 +31,8 @@ HOST,o33249.ingest.sentry.io,OpenAI
 HOST,o33249.ingest.us.sentry.io,OpenAI
 HOST,openai-api.arkoselabs.com,OpenAI
 HOST,openai.qualtrics.com,OpenAI
-HOST,openaiapi-site.azureedge.net,OpenAI
 HOST,openaiassets.blob.core.windows.net,OpenAI
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,OpenAI
-HOST,openaicom.imgix.net,OpenAI
 HOST,openaicomproductionae4b.blob.core.windows.net,OpenAI
 HOST,production-openaicom-storage.azureedge.net,OpenAI
 HOST,rum.browser-intake-datadoghq.com,OpenAI
@@ -44,7 +42,6 @@ HOST-KEYWORD,chatgpt,OpenAI
 HOST-KEYWORD,chatgpt-async-webps-prod,OpenAI
 HOST-KEYWORD,codex,OpenAI
 HOST-KEYWORD,openai,OpenAI
-DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$,OpenAI
 HOST-SUFFIX,ai.com,OpenAI
 HOST-SUFFIX,chat.com,OpenAI
 HOST-SUFFIX,chatgpt.com,OpenAI

@@ -1,15 +1,13 @@
 # 规则名称: Aliyun
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 92
-# DOMAIN-SUFFIX: 92
+# 规则统计: 84
+# DOMAIN-SUFFIX: 84
 
 payload:
-- 'DOMAIN-SUFFIX,acjs.aliyun.com'
-- 'DOMAIN-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com'
 - 'DOMAIN-SUFFIX,adash.man.aliyuncs.com'
 - 'DOMAIN-SUFFIX,alibabadns.com'
 - 'DOMAIN-SUFFIX,alicdn.com'
@@ -20,7 +18,6 @@ payload:
 - 'DOMAIN-SUFFIX,aligfwaf.com'
 - 'DOMAIN-SUFFIX,alikunlun.com'
 - 'DOMAIN-SUFFIX,alikunlun.net'
-- 'DOMAIN-SUFFIX,alimama.alicdn.com'
 - 'DOMAIN-SUFFIX,aliyun-inc.com'
 - 'DOMAIN-SUFFIX,aliyun-iot-share.com'
 - 'DOMAIN-SUFFIX,aliyun.com'
@@ -30,9 +27,6 @@ payload:
 - 'DOMAIN-SUFFIX,aliyunidaas.com'
 - 'DOMAIN-SUFFIX,aliyunpds.com'
 - 'DOMAIN-SUFFIX,ap-southeast-1.aliyuncs.com'
-- 'DOMAIN-SUFFIX,atanx.alicdn.com'
-- 'DOMAIN-SUFFIX,atanx2.alicdn.com'
-- 'DOMAIN-SUFFIX,baichuan-sdk.alicdn.com'
 - 'DOMAIN-SUFFIX,cdngslb.com'
 - 'DOMAIN-SUFFIX,cn-beijing.aliyuncs.com'
 - 'DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com'
@@ -69,7 +63,6 @@ payload:
 - 'DOMAIN-SUFFIX,log-global.aliyuncs.com'
 - 'DOMAIN-SUFFIX,mxhichina.com'
 - 'DOMAIN-SUFFIX,myalicdn.com'
-- 'DOMAIN-SUFFIX,nbsdk-baichuan.alicdn.com'
 - 'DOMAIN-SUFFIX,oss-ap-northeast-1.aliyuncs.com'
 - 'DOMAIN-SUFFIX,oss-ap-northeast-2.aliyuncs.com'
 - 'DOMAIN-SUFFIX,oss-ap-south-1.aliyuncs.com'
@@ -99,4 +92,3 @@ payload:
 - 'DOMAIN-SUFFIX,oss-us-east-1.aliyuncs.com'
 - 'DOMAIN-SUFFIX,oss-us-west-1.aliyuncs.com'
 - 'DOMAIN-SUFFIX,registry.aliyuncs.com'
-- 'DOMAIN-SUFFIX,tce.alicdn.com'

@@ -4,7 +4,7 @@
 # 更新时间：2026-12-28 15:41:48
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/CWSeed.list
 # LICENSE: 未声明许可证
-# 规则统计: 5
+# 规则统计: 7
 # DOMAIN: 2
 # DOMAIN-SUFFIX: 3
 # PROCESS-NAME: 2
@@ -14,3 +14,5 @@ DOMAIN,edge.cwtv-vod-ext.top.comcast.net
 DOMAIN-SUFFIX,cwseed.com
 DOMAIN-SUFFIX,cwtv.com
 DOMAIN-SUFFIX,thecwvideo.com
+PROCESS-NAME,com.cw.fullepisodes.android
+PROCESS-NAME,com.cw.seed.android

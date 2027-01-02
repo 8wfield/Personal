@@ -6,11 +6,9 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Qualcomm.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Qualcomm.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 50
-# DOMAIN: 1
+# 规则统计: 49
 # DOMAIN-SUFFIX: 49
 
-HOST,qualcomm.sc.omtrdc.net,Qualcomm
 HOST-SUFFIX,airgonetworks.com,Qualcomm
 HOST-SUFFIX,berkanawireless.com,Qualcomm
 HOST-SUFFIX,brewmp.com,Qualcomm

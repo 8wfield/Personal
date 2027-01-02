@@ -5,13 +5,10 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/XiMaLaYa.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 19
-# DOMAIN-SUFFIX: 19
+# 规则统计: 16
+# DOMAIN-SUFFIX: 16
 
 HOST-SUFFIX,9nali.com,XiMaLaYa
-HOST-SUFFIX,adbehavior.ximalaya.com,XiMaLaYa
-HOST-SUFFIX,adse.wsa.ximalaya.com,XiMaLaYa
-HOST-SUFFIX,adse.ximalaya.com,XiMaLaYa
 HOST-SUFFIX,conchdate.com,XiMaLaYa
 HOST-SUFFIX,himalaya.cool,XiMaLaYa
 HOST-SUFFIX,qingxuetang.com,XiMaLaYa

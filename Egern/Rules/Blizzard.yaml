@@ -7,20 +7,8 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Blizzard.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Blizzard.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 51
-# DOMAIN: 9
+# 规则统计: 42
 # DOMAIN-SUFFIX: 42
-
-domain_set:
-  - blizzard.nefficient.co.kr
-  - blizzcon-a.akamaihd.net
-  - blzddist1-a.akamaihd.net
-  - blzddistkr1-a.akamaihd.net
-  - blzmedia-a.akamaihd.net
-  - blznav.akamaized.net
-  - bnetcmsus-a.akamaihd.net
-  - bnetproduct-a.akamaihd.net
-  - bnetshopus.akamaized.net
 
 domain_suffix_set:
   - battle.net

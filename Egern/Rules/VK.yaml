@@ -6,30 +6,13 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/VK.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/VK.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 52
-# DOMAIN: 9
-# DOMAIN-SUFFIX: 43
-
-domain_set:
-  - adblogger.vk.com
-  - adblogger.vk.ru
-  - ads.vk.com
-  - ads.vk.ru
-  - adv.vk.ru
-  - advk.vk.ru
-  - analytics.vk.ru
-  - stats.vk-portal.net
-  - target.vk.com
+# 规则统计: 38
+# DOMAIN-SUFFIX: 38
 
 domain_suffix_set:
-  - adv.vk.com
-  - analytics.vk.com
   - cdn-vk.net
   - cdn-vk.ru
-  - ms.vk.com
-  - ms.vk.ru
   - mvk.com
-  - target.vk.ru
   - userapi.com
   - userapi.ru
   - vk-analytics.ru

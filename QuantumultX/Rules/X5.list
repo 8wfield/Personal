@@ -1,16 +1,12 @@
 # 规则名称: X5
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 35
-# DOMAIN: 3
+# 规则统计: 32
 # DOMAIN-SUFFIX: 32
 
-HOST,ads.x5.ru,X5
-HOST,ads.x5media.ru,X5
-HOST,sentry.x5.ru,X5
 HOST-SUFFIX,5ka.ru,X5
 HOST-SUFFIX,5post.market,X5
 HOST-SUFFIX,abonementx5.ru,X5

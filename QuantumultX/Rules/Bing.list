@@ -1,14 +1,13 @@
 # 规则名称: Bing
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 41
-# DOMAIN: 2
-# DOMAIN-SUFFIX: 39
+# 规则统计: 35
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 34
 
-HOST,bj1.api.bing.com,Bing
 HOST,location.microsoft.com,Bing
 HOST-SUFFIX,bing,Bing
 HOST-SUFFIX,bing.com,Bing
@@ -25,9 +24,6 @@ HOST-SUFFIX,bingstatic.com,Bing
 HOST-SUFFIX,bingvisualsearch.com,Bing
 HOST-SUFFIX,bingworld.com,Bing
 HOST-SUFFIX,bluehatnights.com,Bing
-HOST-SUFFIX,cn.bing.com,Bing
-HOST-SUFFIX,cn.bing.net,Bing
-HOST-SUFFIX,cn.mm.bing.net,Bing
 HOST-SUFFIX,copilot-stg.com,Bing
 HOST-SUFFIX,copilot.cloud.microsoft,Bing
 HOST-SUFFIX,copilot.com,Bing
@@ -45,7 +41,5 @@ HOST-SUFFIX,microsoftpartnersolutions.com,Bing
 HOST-SUFFIX,msunlimitedcloudsummit.com,Bing
 HOST-SUFFIX,office365love.com,Bing
 HOST-SUFFIX,office365tw.com,Bing
-HOST-SUFFIX,r.bing.com,Bing
 HOST-SUFFIX,renovacionoffice.com,Bing
 HOST-SUFFIX,sprinklesapp.com,Bing
-HOST-SUFFIX,th.bing.com,Bing

@@ -6,13 +6,8 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Wordpress.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Wordpress.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 12
-# DOMAIN: 2
+# 规则统计: 10
 # DOMAIN-SUFFIX: 10
-
-domain_set:
-  - stats.wordpress.com
-  - stats.wp.com
 
 domain_suffix_set:
   - videopress.com

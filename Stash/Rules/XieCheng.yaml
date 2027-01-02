@@ -5,17 +5,10 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/XieCheng.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 47
-# DOMAIN-SUFFIX: 47
+# 规则统计: 40
+# DOMAIN-SUFFIX: 40
 
 payload:
-- 'DOMAIN-SUFFIX,ak-p.tripcdn.com'
-- 'DOMAIN-SUFFIX,ak-s-cw.tripcdn.com'
-- 'DOMAIN-SUFFIX,ak-s.tripcdn.com'
-- 'DOMAIN-SUFFIX,akatest.tripcdn.com'
-- 'DOMAIN-SUFFIX,aw-d.tripcdn.com'
-- 'DOMAIN-SUFFIX,aw-p.tripcdn.com'
-- 'DOMAIN-SUFFIX,aw-s.tripcdn.com'
 - 'DOMAIN-SUFFIX,c-ctrip.com'
 - 'DOMAIN-SUFFIX,colinker.com'
 - 'DOMAIN-SUFFIX,ctrip.cn'

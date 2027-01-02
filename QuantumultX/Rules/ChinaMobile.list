@@ -5,8 +5,8 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ChinaMobile.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 56
-# DOMAIN-SUFFIX: 55
+# 规则统计: 54
+# DOMAIN-SUFFIX: 53
 # IP-CIDR: 1
 
 HOST-SUFFIX,10086.cn,ChinaMobile
@@ -60,8 +60,6 @@ HOST-SUFFIX,mnc004.mcc460.pub.3gppnetwork.org,ChinaMobile
 HOST-SUFFIX,mnc007.mcc460.pub.3gppnetwork.org,ChinaMobile
 HOST-SUFFIX,monternet.com,ChinaMobile
 HOST-SUFFIX,online-cmcc.cn,ChinaMobile
-HOST-SUFFIX,speedtest.hk.chinamobile.com,ChinaMobile
-HOST-SUFFIX,speedtestbb.hk.chinamobile.com,ChinaMobile
 HOST-SUFFIX,warmchina121.com,ChinaMobile
 HOST-SUFFIX,zdsdp.com,ChinaMobile
 IP-CIDR,117.161.2.5/32,ChinaMobile

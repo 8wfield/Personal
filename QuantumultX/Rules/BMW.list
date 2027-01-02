@@ -6,8 +6,8 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/BMW.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/BMW.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 730
-# DOMAIN-SUFFIX: 730
+# 规则统计: 729
+# DOMAIN-SUFFIX: 729
 
 HOST-SUFFIX,4myminicard.com,BMW
 HOST-SUFFIX,aboutyourmini.com,BMW
@@ -738,4 +738,3 @@ HOST-SUFFIX,trmini.com,BMW
 HOST-SUFFIX,troisrivieresmini.com,BMW
 HOST-SUFFIX,vancouverbmwretailers.ca,BMW
 HOST-SUFFIX,washingtondcbmw.com,BMW
-HOST-SUFFIX,yours-customised.mini.com,BMW

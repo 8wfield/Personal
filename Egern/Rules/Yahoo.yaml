@@ -1,24 +1,22 @@
 # 规则名称: Yahoo
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 178
+# 规则统计: 175
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 177
+# DOMAIN-SUFFIX: 174
 
 domain_set:
   - cdn.js7k.com
 
 domain_suffix_set:
-  - ads.yahoo.com
   - aolcdn.com
   - flic.kr
   - flickr
   - flickr.com
   - flickr.net
-  - gemini.yahoo.com
   - maktoob.com
   - myguide.hk
   - ouryahoo.com
@@ -187,5 +185,4 @@ domain_suffix_set:
   - yimg.com
   - yimg.jp
   - ymail.com
-  - ysm.yahoo.com
   - yusercontent.com

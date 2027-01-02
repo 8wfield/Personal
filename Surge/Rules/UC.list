@@ -5,11 +5,9 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/UC.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 42
-# DOMAIN-SUFFIX: 42
+# 规则统计: 40
+# DOMAIN-SUFFIX: 40
 
-DOMAIN-SUFFIX,ads.uc.cn
-DOMAIN-SUFFIX,adslot.uc.cn
 DOMAIN-SUFFIX,appchaoshi.cn
 DOMAIN-SUFFIX,appsmall.mobi
 DOMAIN-SUFFIX,babybubble.cn

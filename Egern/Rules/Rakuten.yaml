@@ -6,8 +6,8 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Rakuten.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Rakuten.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 37
-# DOMAIN-SUFFIX: 37
+# 规则统计: 36
+# DOMAIN-SUFFIX: 36
 
 domain_suffix_set:
   - bfads.net
@@ -38,7 +38,6 @@ domain_suffix_set:
   - rclon.com
   - rebates.jp
   - rrcbsn.com
-  - s-bid.rmp.rakuten.com
   - showtime.co.jp
   - vbcdn.com
   - vbcdn.net

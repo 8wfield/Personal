@@ -5,17 +5,10 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/XieCheng.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 47
-# DOMAIN-SUFFIX: 47
+# 规则统计: 40
+# DOMAIN-SUFFIX: 40
 
 domain_suffix_set:
-  - ak-p.tripcdn.com
-  - ak-s-cw.tripcdn.com
-  - ak-s.tripcdn.com
-  - akatest.tripcdn.com
-  - aw-d.tripcdn.com
-  - aw-p.tripcdn.com
-  - aw-s.tripcdn.com
   - c-ctrip.com
   - colinker.com
   - ctrip.cn

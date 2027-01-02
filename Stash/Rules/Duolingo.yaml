@@ -1,15 +1,12 @@
 # 规则名称: Duolingo
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 5
-# DOMAIN-SUFFIX: 5
+# 规则统计: 2
+# DOMAIN-SUFFIX: 2
 
 payload:
-- 'DOMAIN-SUFFIX,ads-api.duolingo.com'
-- 'DOMAIN-SUFFIX,analytics.vpc.duolingo.com'
 - 'DOMAIN-SUFFIX,duolingo.cn'
 - 'DOMAIN-SUFFIX,duolingo.com'
-- 'DOMAIN-SUFFIX,metrics.duolingo.com'

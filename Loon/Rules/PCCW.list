@@ -6,16 +6,12 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/PCCW.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/PCCW.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 35
-# DOMAIN: 4
-# DOMAIN-SUFFIX: 30
+# 规则统计: 29
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 28
 # DOMAIN-REGEX: 1
 
-DOMAIN,api.viu.now.com
-DOMAIN,d1k2us671qcoau.cloudfront.net
 DOMAIN,d2anahhhmp1ffz.cloudfront.net
-DOMAIN,dfp6rglgjqszk.cloudfront.net
-DOMAIN-REGEX,^ewcdn[0-9]+\.nowe\.com$
 DOMAIN-SUFFIX,1010.com.hk
 DOMAIN-SUFFIX,d1k2us671qcoau.cloudfront.net
 DOMAIN-SUFFIX,dfp6rglgjqszk.cloudfront.net
@@ -29,7 +25,6 @@ DOMAIN-SUFFIX,hkteducation.com
 DOMAIN-SUFFIX,hktpremier.com
 DOMAIN-SUFFIX,hktshop.com
 DOMAIN-SUFFIX,moov.hk
-DOMAIN-SUFFIX,mtg.now.com
 DOMAIN-SUFFIX,netvigator.com
 DOMAIN-SUFFIX,now-ashare.com
 DOMAIN-SUFFIX,now-tv.com
@@ -44,5 +39,4 @@ DOMAIN-SUFFIX,pccwsolutions.com
 DOMAIN-SUFFIX,theclub.com.hk
 DOMAIN-SUFFIX,uhub.com
 DOMAIN-SUFFIX,viu.com
-DOMAIN-SUFFIX,viu.now.com
 DOMAIN-SUFFIX,viu.tv

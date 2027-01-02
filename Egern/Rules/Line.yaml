@@ -6,8 +6,8 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Line.list
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Line.list
 # LICENSE: MIT; CC BY-SA 4.0
-# 规则统计: 41
-# DOMAIN-SUFFIX: 21
+# 规则统计: 40
+# DOMAIN-SUFFIX: 20
 # IP-CIDR: 20
 
 no_resolve: true
@@ -23,7 +23,6 @@ domain_suffix_set:
   - line-scdn.net
   - line.biz
   - line.me
-  - line.naver.jp
   - linecorp.com
   - linefriends.com
   - linefriends.com.tw

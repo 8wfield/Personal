@@ -9,20 +9,17 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Scholar.list
 # 上游: https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Scholar.yaml
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 535
-# DOMAIN: 90
-# DOMAIN-SUFFIX: 445
+# 规则统计: 512
+# DOMAIN: 86
+# DOMAIN-SUFFIX: 426
 
 HOST,angle.com.tw,Scholar
 HOST,beck-online.beck.de,Scholar
-HOST,databank.worldbank.org,Scholar
 HOST,database.asahi.com,Scholar
 HOST,dl.begellhouse.com,Scholar
 HOST,elib.maruzen.co.jp,Scholar
 HOST,firstsearch.oclc.org,Scholar
-HOST,imperial.insendi.com,Scholar
 HOST,medone-education.thieme.com,Scholar
-HOST,muse.jhu.edu,Scholar
 HOST,scholar.google.ae,Scholar
 HOST,scholar.google.at,Scholar
 HOST,scholar.google.be,Scholar
@@ -101,7 +98,6 @@ HOST,scholar.googleusercontent.com,Scholar
 HOST,scholar.l.google.com,Scholar
 HOST,t21.nikkei.co.jp,Scholar
 HOST,t21ipau.nikkei.co.jp,Scholar
-HOST,ulrichsweb.serialssolutions.com,Scholar
 HOST,wrds-www.wharton.upenn.edu,Scholar
 HOST-SUFFIX,1lib.cloud,Scholar
 HOST-SUFFIX,1lib.cz,Scholar
@@ -185,20 +181,17 @@ HOST-SUFFIX,brill.com,Scholar
 HOST-SUFFIX,bvdinfo.com,Scholar
 HOST-SUFFIX,cabdirect.org,Scholar
 HOST-SUFFIX,cairn.info,Scholar
-HOST-SUFFIX,cam.ac.uk,Scholar
 HOST-SUFFIX,cambridge.org,Scholar
 HOST-SUFFIX,cambridgedigital.net,Scholar
 HOST-SUFFIX,cambridgemaths.org,Scholar
 HOST-SUFFIX,cambridgeschoolshakespeare.com,Scholar
 HOST-SUFFIX,capitaliq.com,Scholar
 HOST-SUFFIX,cas.org,Scholar
-HOST-SUFFIX,ccdc.cam.ac.uk,Scholar
 HOST-SUFFIX,ceicdata.com,Scholar
 HOST-SUFFIX,cell.com,Scholar
 HOST-SUFFIX,chemnetbase.com,Scholar
 HOST-SUFFIX,choicereviews.org,Scholar
 HOST-SUFFIX,cios.org,Scholar
-HOST-SUFFIX,cityu.edu.hk,Scholar
 HOST-SUFFIX,cityu.hk,Scholar
 HOST-SUFFIX,clarivate.com,Scholar
 HOST-SUFFIX,clinicalkey.com,Scholar
@@ -208,12 +201,10 @@ HOST-SUFFIX,cochranelibrary.com,Scholar
 HOST-SUFFIX,computer.org,Scholar
 HOST-SUFFIX,computingreviews.com,Scholar
 HOST-SUFFIX,comsoc.org,Scholar
-HOST-SUFFIX,cpce-polyu.edu.hk,Scholar
 HOST-SUFFIX,cqvip.com,Scholar
 HOST-SUFFIX,crossref.org,Scholar
 HOST-SUFFIX,csiro.au,Scholar
 HOST-SUFFIX,csrankings.org,Scholar
-HOST-SUFFIX,cuhk.edu.hk,Scholar
 HOST-SUFFIX,cuhk.hk,Scholar
 HOST-SUFFIX,datasheets360.com,Scholar
 HOST-SUFFIX,de1lib.org,Scholar
@@ -228,7 +219,6 @@ HOST-SUFFIX,ebsco.com,Scholar
 HOST-SUFFIX,ebscohost.com,Scholar
 HOST-SUFFIX,edu.hk,Scholar
 HOST-SUFFIX,edu.ir,Scholar
-HOST-SUFFIX,eduhk.edu.hk,Scholar
 HOST-SUFFIX,eduhk.hk,Scholar
 HOST-SUFFIX,electrochem.org,Scholar
 HOST-SUFFIX,elgaronline.com,Scholar
@@ -264,16 +254,10 @@ HOST-SUFFIX,heinonline.org,Scholar
 HOST-SUFFIX,highwirepress.com,Scholar
 HOST-SUFFIX,hindawi.com,Scholar
 HOST-SUFFIX,hk1lib.org,Scholar
-HOST-SUFFIX,hkbu.edu.hk,Scholar
 HOST-SUFFIX,hkbu.hk,Scholar
-HOST-SUFFIX,hkcc-polyu.edu.hk,Scholar
-HOST-SUFFIX,hku.edu.hk,Scholar
 HOST-SUFFIX,hku.hk,Scholar
-HOST-SUFFIX,hkust.edu.hk,Scholar
 HOST-SUFFIX,hkust.hk,Scholar
 HOST-SUFFIX,hotcrp.com,Scholar
-HOST-SUFFIX,iau.ac.ir,Scholar
-HOST-SUFFIX,ic.ac.uk,Scholar
 HOST-SUFFIX,icevirtuallibrary.com,Scholar
 HOST-SUFFIX,icsd.fiz-karlsruhe.de,Scholar
 HOST-SUFFIX,ieee-aess.org,Scholar
@@ -319,7 +303,6 @@ HOST-SUFFIX,ieeeusa.org,Scholar
 HOST-SUFFIX,igi-global.com,Scholar
 HOST-SUFFIX,igpublish.com,Scholar
 HOST-SUFFIX,imf.org,Scholar
-HOST-SUFFIX,imperial.ac.uk,Scholar
 HOST-SUFFIX,imperial.insendi.com,Scholar
 HOST-SUFFIX,imperialbusiness.school,Scholar
 HOST-SUFFIX,infolinker.com.tw,Scholar
@@ -353,8 +336,6 @@ HOST-SUFFIX,libsolutions.domains,Scholar
 HOST-SUFFIX,libsolutions.net,Scholar
 HOST-SUFFIX,liebertpub.com,Scholar
 HOST-SUFFIX,literatumonline.com,Scholar
-HOST-SUFFIX,liv.ac.uk,Scholar
-HOST-SUFFIX,liverpool.ac.uk,Scholar
 HOST-SUFFIX,livinno.org,Scholar
 HOST-SUFFIX,ma1lib.org,Scholar
 HOST-SUFFIX,madsrevolution.net,Scholar
@@ -400,7 +381,6 @@ HOST-SUFFIX,osapublishing.org,Scholar
 HOST-SUFFIX,oup.com,Scholar
 HOST-SUFFIX,ouplaw.com,Scholar
 HOST-SUFFIX,ovid.com,Scholar
-HOST-SUFFIX,ox.ac.uk,Scholar
 HOST-SUFFIX,oxfordaasc.com,Scholar
 HOST-SUFFIX,oxfordartonline.com,Scholar
 HOST-SUFFIX,oxfordbibliographies.com,Scholar
@@ -423,7 +403,6 @@ HOST-SUFFIX,physiology.org,Scholar
 HOST-SUFFIX,pkulaw.com,Scholar
 HOST-SUFFIX,plos.org,Scholar
 HOST-SUFFIX,pnas.org,Scholar
-HOST-SUFFIX,polyu.edu.hk,Scholar
 HOST-SUFFIX,polyu.hk,Scholar
 HOST-SUFFIX,princeton.edu,Scholar
 HOST-SUFFIX,projecteuclid.org,Scholar
@@ -473,7 +452,6 @@ HOST-SUFFIX,singlelogin.me,Scholar
 HOST-SUFFIX,singlelogin.re,Scholar
 HOST-SUFFIX,singlelogin.site,Scholar
 HOST-SUFFIX,sipriyearbook.org,Scholar
-HOST-SUFFIX,speed-polyu.edu.hk,Scholar
 HOST-SUFFIX,spiedigitallibrary.org,Scholar
 HOST-SUFFIX,springer.com,Scholar
 HOST-SUFFIX,springerlink.com,Scholar
@@ -521,7 +499,6 @@ HOST-SUFFIX,wolframcloud.com,Scholar
 HOST-SUFFIX,wolterskluwer.com,Scholar
 HOST-SUFFIX,worldbank.org,Scholar
 HOST-SUFFIX,worldscientific.com,Scholar
-HOST-SUFFIX,xn----fr0b94b15d2ue8q7a1o3e.xn--wcvs22d.xn--j6w193g,Scholar
 HOST-SUFFIX,xn--fiq80y.hk,Scholar
 HOST-SUFFIX,xn--fiq80y.xn--j6w193g,Scholar
 HOST-SUFFIX,xn--fiq80y3xbiwr.hk,Scholar

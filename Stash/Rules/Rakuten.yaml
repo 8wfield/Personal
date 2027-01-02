@@ -6,8 +6,8 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Rakuten.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Rakuten.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 37
-# DOMAIN-SUFFIX: 37
+# 规则统计: 36
+# DOMAIN-SUFFIX: 36
 
 payload:
 - 'DOMAIN-SUFFIX,bfads.net'
@@ -38,7 +38,6 @@ payload:
 - 'DOMAIN-SUFFIX,rclon.com'
 - 'DOMAIN-SUFFIX,rebates.jp'
 - 'DOMAIN-SUFFIX,rrcbsn.com'
-- 'DOMAIN-SUFFIX,s-bid.rmp.rakuten.com'
 - 'DOMAIN-SUFFIX,showtime.co.jp'
 - 'DOMAIN-SUFFIX,vbcdn.com'
 - 'DOMAIN-SUFFIX,vbcdn.net'

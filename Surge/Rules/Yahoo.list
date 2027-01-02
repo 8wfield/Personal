@@ -1,21 +1,19 @@
 # 规则名称: Yahoo
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 178
+# 规则统计: 175
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 177
+# DOMAIN-SUFFIX: 174
 
 DOMAIN,cdn.js7k.com
-DOMAIN-SUFFIX,ads.yahoo.com
 DOMAIN-SUFFIX,aolcdn.com
 DOMAIN-SUFFIX,flic.kr
 DOMAIN-SUFFIX,flickr
 DOMAIN-SUFFIX,flickr.com
 DOMAIN-SUFFIX,flickr.net
-DOMAIN-SUFFIX,gemini.yahoo.com
 DOMAIN-SUFFIX,maktoob.com
 DOMAIN-SUFFIX,myguide.hk
 DOMAIN-SUFFIX,ouryahoo.com
@@ -184,5 +182,4 @@ DOMAIN-SUFFIX,yho.com
 DOMAIN-SUFFIX,yimg.com
 DOMAIN-SUFFIX,yimg.jp
 DOMAIN-SUFFIX,ymail.com
-DOMAIN-SUFFIX,ysm.yahoo.com
 DOMAIN-SUFFIX,yusercontent.com

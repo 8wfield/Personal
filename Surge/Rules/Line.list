@@ -6,8 +6,8 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Line.list
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Line.list
 # LICENSE: MIT; CC BY-SA 4.0
-# 规则统计: 41
-# DOMAIN-SUFFIX: 21
+# 规则统计: 40
+# DOMAIN-SUFFIX: 20
 # IP-CIDR: 20
 
 DOMAIN-SUFFIX,gcld-line.com
@@ -20,7 +20,6 @@ DOMAIN-SUFFIX,line-cdn.net
 DOMAIN-SUFFIX,line-scdn.net
 DOMAIN-SUFFIX,line.biz
 DOMAIN-SUFFIX,line.me
-DOMAIN-SUFFIX,line.naver.jp
 DOMAIN-SUFFIX,linecorp.com
 DOMAIN-SUFFIX,linefriends.com
 DOMAIN-SUFFIX,linefriends.com.tw

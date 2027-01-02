@@ -4,25 +4,23 @@
 # 更新时间：2027-01-02 18:07:38
 # 上游: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 # LICENSE: GPL-3.0
-# 规则统计: 213379
+# 规则统计: 213362
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 213377
+# DOMAIN-SUFFIX: 213360
 # DOMAIN-WILDCARD: 1
 
 domain_set:
-  - -tototix.gif
+  - '-tototix.gif'
 
 domain_suffix_set:
-  - *-datareceiver.aki-game.net
-  - *-default-cn.rum.aliyuncs.com
-  - *-sdk.rum.aliyuncs.com
-  - *.exaapi.com
-  - *adapt-beacon.awsprodops.movetv.com
-  - *cdn-settings.appsflyersdk.com
-  - *conversions.appsflyersdk.com
-  - *launches.appsflyersdk.com
-  - *register.appsflyersdk.com
-  - *two-gun-volley.pages.dev
+  - '*-datareceiver.aki-game.net'
+  - '*.exaapi.com'
+  - '*adapt-beacon.awsprodops.movetv.com'
+  - '*cdn-settings.appsflyersdk.com'
+  - '*conversions.appsflyersdk.com'
+  - '*launches.appsflyersdk.com'
+  - '*register.appsflyersdk.com'
+  - '*two-gun-volley.pages.dev'
   - 0.avmarket.rs
   - 0.myikas.com
   - 000491b06a.com
@@ -3690,8 +3688,7 @@ domain_suffix_set:
   - 9yspkomgq.com
   - 9ywl0cwf7e37m5yi.tapin.gg
   - 9z6p1shhsh.top
-  - a*.chajiaotong.com
-  - a*.smlog.co.kr
+  - 'a*.chajiaotong.com'
   - a-ads.com
   - a-affiliate.net
   - a-api.skz.dev
@@ -5849,7 +5846,7 @@ domain_suffix_set:
   - aamt.newsapp.telemundo.com
   - aamt.today.com
   - aamtsayh.com
-  - aan.amazon.*
+  - 'aan.amazon.*'
   - aan.amazon.com
   - aan.bellemaison.jp
   - aan8bq.ru
@@ -6418,8 +6415,8 @@ domain_suffix_set:
   - abyssalquabird.cfd
   - abyssfar.com
   - abzadd.com
-  - ac*.786ip.com
-  - ac*.faxingchina.com
+  - 'ac*.786ip.com'
+  - 'ac*.faxingchina.com'
   - ac-3.mix.tokyo
   - ac-ebis-otrk.usen.com
   - ac-ebis-stb.usen.com
@@ -6682,7 +6679,7 @@ domain_suffix_set:
   - acquitsurfspeeding.com
   - acqvzaqhsdmap.online
   - acqxgk1an3.com
-  - acr-*-prd.samsungcloud.tv
+  - 'acr-*-prd.samsungcloud.tv'
   - acrdfrcfapzvn.site
   - acrebackcharacter.com
   - acridtwist.com
@@ -6922,18 +6919,18 @@ domain_suffix_set:
   - aczoh.myhealth-lifestyle.com
   - aczqghbgetaef.store
   - acztihozztf.in
-  - ad*.bilgin.pro
-  - ad*.ettoday.net
-  - ad*.gyaloglo.hu
-  - ad*.mellesleg.hu
-  - ad*.nexage.com
-  - ad*.on.cc
-  - ad*.thisisgame.com
-  - ad*.tmgrup.com.tr
-  - ad*.wisenut.co.kr
-  - ad*.zonaplus.tv
-  - ad-*.amazonaws.com
-  - ad-*.appacc.dbankedge.cn
+  - 'ad*.bilgin.pro'
+  - 'ad*.ettoday.net'
+  - 'ad*.gyaloglo.hu'
+  - 'ad*.mellesleg.hu'
+  - 'ad*.nexage.com'
+  - 'ad*.on.cc'
+  - 'ad*.thisisgame.com'
+  - 'ad*.tmgrup.com.tr'
+  - 'ad*.wisenut.co.kr'
+  - 'ad*.zonaplus.tv'
+  - 'ad-*.amazonaws.com'
+  - 'ad-*.appacc.dbankedge.cn'
   - ad-1258444056.cos.accelerate.myqcloud.com
   - ad-a8.www.zeiri4.com
   - ad-adapex.io
@@ -6970,7 +6967,7 @@ domain_suffix_set:
   - ad-flow.com
   - ad-generation.jp
   - ad-hatena.com
-  - ad-host-backup-*.aliyuncs.com
+  - 'ad-host-backup-*.aliyuncs.com'
   - ad-host-backup-america.oss-us-west-1.aliyuncs.com
   - ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
   - ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
@@ -7018,7 +7015,6 @@ domain_suffix_set:
   - ad-virtua.net
   - ad-vortex.com
   - ad-x.co.uk
-  - ad.*.doubleclick.net
   - ad.001zb.com
   - ad.1k3.com
   - ad.22betpartners.com
@@ -7351,7 +7347,7 @@ domain_suffix_set:
   - adaos-ads.net
   - adapex.io
   - adapf.com
-  - adapi*.boomplaymusic.com
+  - 'adapi*.boomplaymusic.com'
   - adapi.about.co.kr
   - adapi.tuyensinh247.com
   - adappi.co
@@ -7634,12 +7630,12 @@ domain_suffix_set:
   - adconvert.richard-schubert.de
   - adconvert.wunderfell.com
   - adconverts.redeemedsmiles.dentist
-  - adcounter*.uptolike.ru
+  - 'adcounter*.uptolike.ru'
   - adcovery.com
   - adcrax.com
   - adcrowd.com
   - adcryp.to
-  - adcs-*.myappsget.com
+  - 'adcs-*.myappsget.com'
   - adcs.basspro.ca
   - adcs.basspro.com
   - adcs.cabelas.com
@@ -7935,7 +7931,7 @@ domain_suffix_set:
   - adhunt.net
   - adhunter.media
   - adhvmdroulpif.website
-  - adi*.cnool.net
+  - 'adi*.cnool.net'
   - adi.vcmedia.vn
   - adiam.tech
   - adiceltic.de
@@ -7947,7 +7943,7 @@ domain_suffix_set:
   - adimages.infotorg.se
   - adimages.rtvdrenthe.nl
   - adimages.sniffies.com
-  - adimg*.search.naver.net
+  - 'adimg*.search.naver.net'
   - adimg.cgv.co.kr
   - adimg.liba.com
   - adimg.newdaily.co.kr
@@ -8120,7 +8116,7 @@ domain_suffix_set:
   - admeridianads.com
   - admetricspro.com
   - admi49236.check-out.shop
-  - admicro*.vcmedia.vn
+  - 'admicro*.vcmedia.vn'
   - admicro.vn
   - admicro1.vcmedia.vn
   - admidainsight.com
@@ -8572,14 +8568,14 @@ domain_suffix_set:
   - adrttt.com
   - adrun.ru
   - adrunnr.com
-  - ads*-normal*.zijieapi.com
-  - ads*-normal-*.zijieapi.com
-  - ads*-normal-lq.zijieapi.com
-  - ads*.bojijulebu.com
-  - ads*.production-public.tubi.io
-  - ads*.textra.me
-  - ads-*-nfl.yinzcam.com
-  - ads-*.v.ssp.yahoo.com
+  - 'ads*-normal*.zijieapi.com'
+  - 'ads*-normal-*.zijieapi.com'
+  - 'ads*-normal-lq.zijieapi.com'
+  - 'ads*.bojijulebu.com'
+  - 'ads*.production-public.tubi.io'
+  - 'ads*.textra.me'
+  - 'ads-*-nfl.yinzcam.com'
+  - 'ads-*.v.ssp.yahoo.com'
   - ads-abc.com
   - ads-admin.hubs.vn
   - ads-adv.top
@@ -8608,7 +8604,7 @@ domain_suffix_set:
   - ads-connect.com
   - ads-delivery.gameforge.com
   - ads-delivery.gunosy.com
-  - ads-dmp-collect.*.karrotmarket.com
+  - 'ads-dmp-collect.*.karrotmarket.com'
   - ads-dot-fbc-web-2018.uc.r.appspot.com
   - ads-game-configuration-master.ads.prd.ie.internal.unity3d.com
   - ads-gdl.imovideo.ru
@@ -8786,7 +8782,7 @@ domain_suffix_set:
   - ads.liggavc.com.br
   - ads.linkedin.com
   - ads.linksrequest.com
-  - ads.livetv*.me
+  - 'ads.livetv*.me'
   - ads.livetvcdn.net
   - ads.lot-tissimo.com
   - ads.macsonuclari.mobi
@@ -9010,8 +9006,8 @@ domain_suffix_set:
   - adserve.lasentinelle.mu
   - adserve.ph
   - adserve.work
-  - adserver*.euroweeklynews.com
-  - adserver.*.yahoodns.net
+  - 'adserver*.euroweeklynews.com'
+  - 'adserver.*.yahoodns.net'
   - adserver.a24.com.tr
   - adserver.asiantb.com
   - adserver.associationheadquarters.com
@@ -9446,7 +9442,7 @@ domain_suffix_set:
   - adv.unionesarda.it
   - adv.vz.ru
   - adv.zdnet.co.kr
-  - adv0*.msa.cdn.mediaset.net
+  - 'adv0*.msa.cdn.mediaset.net'
   - advack.net
   - advaction.ru
   - advally.com
@@ -9487,8 +9483,8 @@ domain_suffix_set:
   - adversaldisplay.com
   - adversalservers.com
   - adverserve.net
-  - advert*.livesportmedia.eu
-  - advert*.ultraweb.hu
+  - 'advert*.livesportmedia.eu'
+  - 'advert*.ultraweb.hu'
   - advert-admin.vnay.vn
   - advert-layer.de
   - advert.livesportmedia.eu
@@ -9496,7 +9492,7 @@ domain_suffix_set:
   - advert.punyu.com
   - advert.rabaldermedia.se
   - advertica.com
-  - adverticum.*.hu
+  - 'adverticum.*.hu'
   - adverticum.net
   - advertipros.com
   - advertise.com
@@ -9611,8 +9607,8 @@ domain_suffix_set:
   - adworx.at
   - adwstats.com
   - adwx6vcj.com
-  - adx-*.dbankedge.cn
-  - adx-*.op.dbankcloud.com.edgekey.net
+  - 'adx-*.dbankedge.cn'
+  - 'adx-*.op.dbankcloud.com.edgekey.net'
   - adx-dre.op.hicloud.com
   - adx-exchange.toast.com
   - adx-in.ads.heytapmobile.com
@@ -9887,7 +9883,7 @@ domain_suffix_set:
   - afenildrapingdissect.cfd
   - afeteforfood.com
   - afevxr.guydemarle.com
-  - aff*.kolektiva.net
+  - 'aff*.kolektiva.net'
   - aff-handler.com
   - aff-jp.dxlive.com
   - aff-online.com
@@ -10464,7 +10460,7 @@ domain_suffix_set:
   - agateharbor.biz
   - agateisland.mobi
   - agatelilac.com
-  - agatha-log-service-*.a.run.app
+  - 'agatha-log-service-*.a.run.app'
   - agathisdented.com
   - agattlaidvkmm.website
   - agavesjokier.com
@@ -11556,7 +11552,7 @@ domain_suffix_set:
   - alhpdp.petsupplies4less.com
   - alhrghtkvtwvz.online
   - ali-ad.a.yximgs.com
-  - ali-bj-pcdn-*.biliapi.net
+  - 'ali-bj-pcdn-*.biliapi.net'
   - aliadvert.ru
   - alias.cloud-marketing.dimensiondata.com
   - aliasanvil.com
@@ -11594,7 +11590,7 @@ domain_suffix_set:
   - alinitroods.qpon
   - alinpay.store
   - aliptaegivers.com
-  - alishop*.ru
+  - 'alishop*.ru'
   - alitems.co
   - alitems.site
   - alitui.weibo.com
@@ -12269,7 +12265,7 @@ domain_suffix_set:
   - an.xemvtv.net
   - an.yandex.ru
   - an9ynwsct.com
-  - ana*.inews24.com
+  - 'ana*.inews24.com'
   - ana.3751chat.com
   - ana.bandi.so
   - ana.chat.shalove.net
@@ -12420,10 +12416,9 @@ domain_suffix_set:
   - analytically.net
   - analyticcdn.globalmailer.com
   - analyticcdn.wlmediahub.com
-  - analytics*.carambo.la
-  - analytics*.clickdimensions.com
-  - analytics*.prezly.com
-  - analytics-*-nfl.yinzcam.com
+  - 'analytics*.clickdimensions.com'
+  - 'analytics*.prezly.com'
+  - 'analytics-*-nfl.yinzcam.com'
   - analytics-1.cavai.com
   - analytics-2.aasaam.com
   - analytics-3.aasaam.com
@@ -12482,7 +12477,7 @@ domain_suffix_set:
   - analytics-prod.readtheory.org
   - analytics-production-api.codedesign.ai
   - analytics-proxy-501188673100.us-central1.run.app
-  - analytics-rollout-*.amazonaws.com
+  - 'analytics-rollout-*.amazonaws.com'
   - analytics-script.ad-shield.io
   - analytics-scripts.cablelabs.com
   - analytics-sdk.yle.fi
@@ -12501,12 +12496,12 @@ domain_suffix_set:
   - analytics-stg.samsungknox.com
   - analytics-tracker.thescore.com
   - analytics-tracking.meetup.com
-  - analytics-v*.eip.telegraph.co.uk
+  - 'analytics-v*.eip.telegraph.co.uk'
   - analytics-v2.wetransfer.com
   - analytics-wcms.joins.net
   - analytics-webhook.doximity.com
   - analytics-wpt.smhi.se
-  - analytics.*.sky.com
+  - 'analytics.*.sky.com'
   - analytics.0to1.site
   - analytics.101lab.it
   - analytics.126.net
@@ -14888,7 +14883,7 @@ domain_suffix_set:
   - analyze.webruix.cn
   - analyze.yahooapis.com
   - analyzecorona.com
-  - analyzer*.fc2.com
+  - 'analyzer*.fc2.com'
   - analyzer52.fc2.com
   - analyzeunsettled.com
   - anamaembush.com
@@ -15452,12 +15447,11 @@ domain_suffix_set:
   - aphthaskiapod.com
   - aphtn.dsw.ca
   - aphxav.green-acres.it
-  - api*.amplitude.com
-  - api*.batmobi.net
-  - api*.batmobil.net
-  - api*.bidmachine.io
-  - api*.moengage.com
-  - api-*.hismarttv.com
+  - 'api*.amplitude.com'
+  - 'api*.batmobi.net'
+  - 'api*.batmobil.net'
+  - 'api*.moengage.com'
+  - 'api-*.hismarttv.com'
   - api-abtest-cdn.learnings.ai
   - api-access.pangolin-sdk-toutiao1.com
   - api-ad-adapter.wps.com
@@ -16737,7 +16731,7 @@ domain_suffix_set:
   - api1.assentio.de
   - api1.golink.cc
   - api1.zcloud1.com
-  - api16-access-ttp*.tiktokpangle-b.us
+  - 'api16-access-ttp*.tiktokpangle-b.us'
   - api168168.com
   - api2.anaonoue.com.br
   - api2.appsflyer.com
@@ -16804,7 +16798,7 @@ domain_suffix_set:
   - apiolinarriere.com
   - apionloadmedia.com
   - apip.chessiverse.com
-  - apiproxy-log-nlb-1f304af4d3ac01a4.elb.us-east-*.amazonaws.com
+  - 'apiproxy-log-nlb-1f304af4d3ac01a4.elb.us-east-*.amazonaws.com'
   - apiramirez.ecomacademy.jp
   - apis.appnxt.net
   - apis.jesuscopy.com.br
@@ -16898,7 +16892,7 @@ domain_suffix_set:
   - apozemzebrule.com
   - app-ads-services.com
   - app-analysislog.sto.cn
-  - app-analytics-*.snapchat.com
+  - 'app-analytics-*.snapchat.com'
   - app-analytics-ru.huami.com
   - app-analytics-services.com
   - app-analytics.snapchat.com
@@ -17468,7 +17462,7 @@ domain_suffix_set:
   - app1.silkify.nl
   - app2.rottne.com
   - appallsmanche.rest
-  - appanalysis*.banggood.com
+  - 'appanalysis*.banggood.com'
   - apparatus49.top
   - apparatusvoyage.com
   - appbaqend.com
@@ -17496,7 +17490,7 @@ domain_suffix_set:
   - appimg.0575bbs.com
   - applaus.buehnen-graz.com
   - applausetint.com
-  - apple-*.le.com
+  - 'apple-*.le.com'
   - apple-vn.shop
   - apple.analnoe24.com
   - apple.arabtoons.net
@@ -17570,7 +17564,7 @@ domain_suffix_set:
   - applifier.com
   - applixir.com
   - applocus.com
-  - applog*.matrix.easebar.com
+  - 'applog*.matrix.easebar.com'
   - applog.lc.quark.cn
   - applog.ssgdfs.com
   - applog.uc.cn
@@ -18132,7 +18126,7 @@ domain_suffix_set:
   - aryjjg.freeco.com.br
   - arzanfilmish.rest
   - arztgkaxj.com
-  - as*.prog.hu
+  - 'as*.prog.hu'
   - as-api.whitecoatinvestor.com
   - as-pet.ams3.cdn.digitaloceanspaces.com
   - as.adfonic.net
@@ -18686,7 +18680,7 @@ domain_suffix_set:
   - aszsfjntyvrbg.website
   - aszwjigjbbxrs.space
   - aszxvpavyvvpl.website
-  - at*.doubanio.com
+  - 'at*.doubanio.com'
   - at-af.outfit7.com
   - at-cdn.swisscom.ch
   - at-go.experian.com
@@ -19025,7 +19019,7 @@ domain_suffix_set:
   - attozgqfafig.in
   - attpmhuguafrl.space
   - attr-2p.com
-  - attr-logs.*.amazonaws.com
+  - 'attr-logs.*.amazonaws.com'
   - attr-shift.dotabuff.com
   - attr.appsflyer.com
   - attr.appsflyersdk.com
@@ -19254,7 +19248,7 @@ domain_suffix_set:
   - ausubospict.click
   - auszeichnungen.pokale-nrw.de
   - autchoog.net
-  - auth-*.hismarttv.com
+  - 'auth-*.hismarttv.com'
   - auth-srv.launchthatapps.com
   - auth.be.sec.miui.com
   - auth.bitdefenderupdate.com
@@ -19634,7 +19628,7 @@ domain_suffix_set:
   - awzbijw.com
   - awzlqpoojoeqkq.com
   - awzpvorsyltel.website
-  - ax.*.ifeng.com
+  - 'ax.*.ifeng.com'
   - ax.amnezia.org
   - ax.babe.today
   - ax.dailyhelplocal.com
@@ -20606,11 +20600,11 @@ domain_suffix_set:
   - bankvn1s.com
   - banlieuopiningpangene.cyou
   - bannacksubfeu.cyou
-  - banner*.kinogo.by
+  - 'banner*.kinogo.by'
   - banner-iframe.com
   - banner-media.ru
   - banner-online.nl
-  - banner.*.tccapis.com
+  - 'banner.*.tccapis.com'
   - banner.5giay.vn
   - banner.aismo.ru
   - banner.appsflyer.com
@@ -20728,7 +20722,7 @@ domain_suffix_set:
   - bapzzmqirewtn.space
   - baqbargafwlvd.site
   - baqczoryagbvi.online
-  - bar*.shinobi.jp
+  - 'bar*.shinobi.jp'
   - barabrabronzy.com
   - barattehairpin.qpon
   - barbafvgixbsa.website
@@ -20843,15 +20837,15 @@ domain_suffix_set:
   - bastingart.com
   - bastsscotty.com
   - basuey.toyscenter.it
-  - basvformu*.xyz
+  - 'basvformu*.xyz'
   - baszzpnskdtvj.site
   - bat.bing.net
   - bat.heelix.be
   - bat31.gimmeporn.xyz
   - bata.miletheory.com
   - batajfkuzos.in
-  - batchlogging*-eu.truecaller.com
-  - batchlogging*-noneu.truecaller.com
+  - 'batchlogging*-eu.truecaller.com'
+  - 'batchlogging*-noneu.truecaller.com'
   - batcrack.icu
   - batebalmy.com
   - batemanlyopoma.cyou
@@ -21208,7 +21202,7 @@ domain_suffix_set:
   - bdcode.35d1.com
   - bdcode.qinglue.com
   - bdcode.youke.com
-  - bdcpro*.techweb.com.cn
+  - 'bdcpro*.techweb.com.cn'
   - bddeampqxylbg.space
   - bddujehaeaubs.space
   - bddzutnlebxqc.site
@@ -21241,7 +21235,7 @@ domain_suffix_set:
   - bdkscuti.com
   - bdkuth.smartbuyglasses.co.uk
   - bdli.jacopomtl.com
-  - bdlm*.hc360.com
+  - 'bdlm*.hc360.com'
   - bdlswelled.qpon
   - bdm.911cha.com
   - bdm.ye-su.cn
@@ -21377,7 +21371,7 @@ domain_suffix_set:
   - beaconadnetwork.com
   - beaconcdn.qq.com
   - beaconimages.netflix.net
-  - beacons*.gvt3.com
+  - 'beacons*.gvt3.com'
   - beacons-prod.fubo.tv
   - beacons-wbd.mediamelon.com
   - beacons.ads.fubo.tv
@@ -21503,7 +21497,7 @@ domain_suffix_set:
   - beefcommercialcase.e.epiqnotification.com
   - beefinbagoong.qpon
   - beefsflamer.com
-  - beehiiv-adnetwork-production.s*.amazonaws.com
+  - 'beehiiv-adnetwork-production.s*.amazonaws.com'
   - beeishwrap.com
   - beeline.beeline-tire.co.jp
   - beelinecolor.com
@@ -22501,7 +22495,7 @@ domain_suffix_set:
   - bhzpqpxidbsho.site
   - bhzsid.deghishop.it
   - bi-events-collector.spot.im
-  - bi-eventtracker-*.amazonaws.com
+  - 'bi-eventtracker-*.amazonaws.com'
   - bi-metrics.aramuz.net
   - bi-report.maxnapps.com
   - bi-tracker-global.rivergame.net
@@ -23275,7 +23269,7 @@ domain_suffix_set:
   - blnog.bautafirm.com
   - bloatbalkish.cfd
   - bloatingexpectantretinal.com
-  - block.s*block.com
+  - 'block.s*block.com'
   - block.s2blosh.com
   - blockadsnot.com
   - blockbreaker.io
@@ -24737,7 +24731,7 @@ domain_suffix_set:
   - brooklotus.com
   - brookrivet.com
   - broolamphore.com
-  - broredir*s.site
+  - 'broredir*s.site'
   - brothdiscoversupposed.com
   - brotherinlawbarbedspend.com
   - brothersincash.com
@@ -24761,7 +24755,7 @@ domain_suffix_set:
   - browser-fp.production.linktr.ee
   - browser-http-intake.logs.datadoghq.com
   - browser-http-intake.logs.datadoghq.eu
-  - browser-intake-*-datadoghq.com
+  - 'browser-intake-*-datadoghq.com'
   - browser-intake-datadoghq.com
   - browser-intake-datadoghq.eu
   - browser-statistik.de
@@ -25909,7 +25903,7 @@ domain_suffix_set:
   - bzzoedvaxpaeu.space
   - bzzsfbdwmucyv.space
   - bzzvahnd.chapeudeviagem.com.br
-  - c*hit.zerkalo.io
+  - 'c*hit.zerkalo.io'
   - c-5uwzmx78pmca09x24aiux2euavx2ekwu.g00.msn.com
   - c-o-u-n-t.com
   - c-points.de
@@ -28094,12 +28088,11 @@ domain_suffix_set:
   - cdlpwgslkpgma.online
   - cdmnmrgwdltpe.site
   - cdmvwwwusfbrq.website
-  - cdn*.swaxis.com
-  - cdn-*.gravityfield.ai
+  - 'cdn*.swaxis.com'
+  - 'cdn-*.gravityfield.ai'
   - cdn-4k-webp.site
   - cdn-a.raptor.digital
   - cdn-ad.wtzw.com
-  - cdn-adn-*.rayjump.com
   - cdn-ads.thesaigontimes.vn
   - cdn-adtech.com
   - cdn-adtrue.com
@@ -28696,7 +28689,7 @@ domain_suffix_set:
   - cdymqigrkwzav.site
   - cdzjqz.gratis.com.tr
   - cdzobd.ateliergs.fr
-  - ce-global-track-*.amazonaws.com
+  - 'ce-global-track-*.amazonaws.com'
   - ce-is-gtm.byu.edu
   - ce.adsdomaintracking.com
   - ce.chi.com
@@ -29966,7 +29959,7 @@ domain_suffix_set:
   - ckykhkw5yjy2zy9tm.rest
   - ckzbkmaajuijf.website
   - ckzkucfmuzzif.space
-  - cl*.k5a.io
+  - 'cl*.k5a.io'
   - cl-997764a8.gcdn.co
   - cl-ad.x-flow.app
   - cl-eu2.k5a.io
@@ -30422,7 +30415,7 @@ domain_suffix_set:
   - clickguard.com
   - clickguardian.app
   - clickhere.ru
-  - clickhouse-collector.*.prod.plat.agency
+  - 'clickhouse-collector.*.prod.plat.agency'
   - clicki.cn
   - clickinc.com
   - clickintext.com
@@ -30472,7 +30465,7 @@ domain_suffix_set:
   - clickshop.misstomrsbox.com
   - clicksor.com
   - clicksor.net
-  - clickstream-*.homedepot.com
+  - 'clickstream-*.homedepot.com'
   - clickstream.cresendo.net
   - clickstream.sberbank.ru
   - clickstrm.wf.com
@@ -30518,7 +30511,7 @@ domain_suffix_set:
   - client.midosoo.com
   - client.perimeterx.net
   - client.rottne.com
-  - client.rum.*.amazonaws.com
+  - 'client.rum.*.amazonaws.com'
   - client.smartpushedm.com
   - client.tbadni.com
   - client.velpa.pl
@@ -30614,7 +30607,7 @@ domain_suffix_set:
   - clk.ourdream.ai
   - clk.pdn-eu.com
   - clk.rratrack.com
-  - clk.rtpdn*.com
+  - 'clk.rtpdn*.com'
   - clk.savingsalertguide.com
   - clk.slutcam.org
   - clk.taptica.com
@@ -30713,7 +30706,7 @@ domain_suffix_set:
   - clockwiseleaderfilament.com
   - clockwisequillwilfrid.com
   - clockwm.clock-work.co.uk
-  - clog*.yuanfudao.com
+  - 'clog*.yuanfudao.com'
   - clog.geniex.com
   - clog.go.com
   - clog.lghv.net
@@ -31496,10 +31489,10 @@ domain_suffix_set:
   - collarity.com
   - collationuppermodel.com
   - collect-ap2.attraqt.io
-  - collect-elb-*.amazonaws.com
+  - 'collect-elb-*.amazonaws.com'
   - collect-eu.attraqt.io
   - collect-metrics.aquro.com
-  - collect-v*.51.la
+  - 'collect-v*.51.la'
   - collect-v6.51.la
   - collect-vsl.safetias.online
   - collect.4gtv.tv
@@ -31807,13 +31800,13 @@ domain_suffix_set:
   - collection.srhproperties.ae
   - collection.theaa.com
   - collections.equifax.com
-  - collector*.ex.co
-  - collector-*.luigisbox.com
-  - collector-*.perimeterx.net
-  - collector-*.px-cdn.net
-  - collector-*.px-client.net
-  - collector-*.pxchk.net
-  - collector-*.tvsquared.com
+  - 'collector*.ex.co'
+  - 'collector-*.luigisbox.com'
+  - 'collector-*.perimeterx.net'
+  - 'collector-*.px-cdn.net'
+  - 'collector-*.px-client.net'
+  - 'collector-*.pxchk.net'
+  - 'collector-*.tvsquared.com'
   - collector-1.ex.co
   - collector-analytics.efigence.com
   - collector-api.99designs.com
@@ -33445,9 +33438,8 @@ domain_suffix_set:
   - countabledawdlerunaudited.com
   - countar.de
   - countdown.emser.com
-  - counter*-yadro*-ru.unblocked.lol
-  - counter*.freecounter.ovh
-  - counter*.stat.ovh
+  - 'counter*-yadro*-ru.unblocked.lol'
+  - 'counter*.stat.ovh'
   - counter-go.de
   - counter-gratis.com
   - counter-growthbook.minute-ly.com
@@ -34081,7 +34073,7 @@ domain_suffix_set:
   - creatfringed.cyou
   - creationpartnershipputrescent.com
   - creationsmedia.unclebeef.co.uk
-  - creative*.bidease.com
+  - 'creative*.bidease.com'
   - creative-bunny.bidease.com
   - creative-klepon-3f0ecb.netlify.app
   - creative-sb1.com
@@ -34449,7 +34441,7 @@ domain_suffix_set:
   - crz.pecado.ro
   - crzohw.intersport.gr
   - crzzbyrea5.com
-  - cs*.mp3bars.com
+  - 'cs*.mp3bars.com'
   - cs.analytics.lego.com
   - cs.avito.ru
   - cs.budgetwellnessguard.com
@@ -35350,7 +35342,7 @@ domain_suffix_set:
   - customercare.myomnipod.com
   - customerevents.dradis.netflix.com
   - customerevents.netflix.com
-  - customerevents.us-east-*.internal.dradis.netflix.com
+  - 'customerevents.us-east-*.internal.dradis.netflix.com'
   - customerjourney.mba.org
   - customerlabs.co
   - customerrelations.theinstitutes.org
@@ -35795,7 +35787,7 @@ domain_suffix_set:
   - cz.100zinhodasorte.me
   - cz.carzonedover.com
   - cz16vlh0la.com
-  - cza*.crazygames.com
+  - 'cza*.crazygames.com'
   - czabtzbcciqyn.space
   - czapqaaydakss.online
   - czapwobjmqucl.online
@@ -35904,8 +35896,8 @@ domain_suffix_set:
   - czzbkqsxipgtm.site
   - czzhejnrhgtsc.site
   - czzpv.iowtomatoes.co.uk
-  - d*.ruiwen.com
-  - d*.xinshipu.com
+  - 'd*.ruiwen.com'
+  - 'd*.xinshipu.com'
   - d-064.com
   - d-agency.net
   - d-bi.fr
@@ -40548,7 +40540,7 @@ domain_suffix_set:
   - data-stream.level.agency
   - data-stream.lindenwood.edu
   - data-stream.pmi.edu
-  - data-track*.yingxiong.com
+  - 'data-track*.yingxiong.com'
   - data-us.hilo.com
   - data-www-weaver.wanted.co.kr
   - data.07eins.com
@@ -44505,13 +44497,13 @@ domain_suffix_set:
   - databridge.sixpad.jp
   - databull.ahmedgagan.in
   - datacluster.club
-  - datacollect*.abtasty.com
+  - 'datacollect*.abtasty.com'
   - datacollect-dev.cisco.com
   - datacollect.cisco.com
   - datacollection.adelaideuni.edu.au
   - datacollection.sharmusic.com
-  - datacollector-*.dt.dbankcloud.cn
-  - datacollector-*.dt.hicloud.com
+  - 'datacollector-*.dt.dbankcloud.cn'
+  - 'datacollector-*.dt.hicloud.com'
   - datacollector-dra.dt.hicloud.com
   - datacollector-drru.dt.dbankcloud.ru
   - dataconsumed.com
@@ -45917,8 +45909,8 @@ domain_suffix_set:
   - devgottia.github.io
   - devhipaa.duke.edu
   - devianthazle.rest
-  - device-metrics-*.amazon.com
-  - device-metrics-us*.amazon.com
+  - 'device-metrics-*.amazon.com'
+  - 'device-metrics-us*.amazon.com'
   - device9.com
   - deviceprotect.eu
   - devicesbeagle.cyou
@@ -46978,7 +46970,7 @@ domain_suffix_set:
   - discoveredcowardlymadden.com
   - discovermustystarter.com
   - discovernative.com
-  - discovery-ios-*.ertelecom.ru
+  - 'discovery-ios-*.ertelecom.ru'
   - discovery-script.newspic.kr
   - discovery.newspic.kr
   - discreetfield.com
@@ -47444,7 +47436,7 @@ domain_suffix_set:
   - dlzbax.street-academy.com
   - dlzlyoxcasiey.online
   - dlzxazsvocjfy.online
-  - dm*.yxlady.com
+  - 'dm*.yxlady.com'
   - dm-target.thermofisher.com
   - dm.21hubei.com
   - dm.51okc.com
@@ -47602,7 +47594,7 @@ domain_suffix_set:
   - dmzls.safe-installation.com
   - dmztddoxovori.space
   - dmztm.varley.com
-  - dn*.ixinwei.com
+  - 'dn*.ixinwei.com'
   - dn.cydno.co.uk
   - dn.dailyneed.org
   - dn1pvim4v1.com
@@ -49337,7 +49329,7 @@ domain_suffix_set:
   - dualstack-cgicol.amap.com
   - dualstack-collection.rong-edge.com
   - dualstack-logs.amap.com
-  - dualstack.adbert-web-lbs-*.elb.amazonaws.com
+  - 'dualstack.adbert-web-lbs-*.elb.amazonaws.com'
   - duamgl.magdeburger-jobanzeiger.de
   - duamilsyr.com
   - duarchygotraja.cyou
@@ -49602,7 +49594,7 @@ domain_suffix_set:
   - dvzhqyas.tuexamen.mx
   - dvzycytrxbxav.space
   - dw-eu.com.com
-  - dw-informer-*.newsru.com
+  - 'dw-informer-*.newsru.com'
   - dw.dewa.pl
   - dw3wytlo38.com
   - dw55pg05c2rl5.cloudfront.net
@@ -51033,7 +51025,7 @@ domain_suffix_set:
   - eclick.vn
   - eclipticgtm.atlasobscura.com
   - eclkmpsa.com
-  - eclog*-*.cafe24.com
+  - 'eclog*-*.cafe24.com'
   - eclzoaiippely.site
   - ecm.agravis.de
   - ecm.ecurepairebooks.com
@@ -51055,7 +51047,7 @@ domain_suffix_set:
   - ecom.saibai.com.br
   - ecom.touti.com.br
   - ecomm.events
-  - ecommerce-events*.adscale.com
+  - 'ecommerce-events*.adscale.com'
   - ecommerce-events.adscale.com
   - ecommerce.fluidofactory.com
   - ecommerce.longevitylab.hu
@@ -51716,7 +51708,7 @@ domain_suffix_set:
   - efji4wl5ouowgv1r.cfd
   - efjsvt.patyka.com
   - efjxaystvdybe.site
-  - eflbundles.*.com.tr
+  - 'eflbundles.*.com.tr'
   - eflewandatnig.org
   - efljvtbtvlypv.online
   - efllovitttofl.site
@@ -54234,7 +54226,7 @@ domain_suffix_set:
   - etacaen0.harmoniousblossom.com
   - etahub.com
   - etarg.ru
-  - etargetnet.*.hu
+  - 'etargetnet.*.hu'
   - etargetnet.com
   - etaslingas.cyou
   - etbbde.holyart.es
@@ -54542,7 +54534,7 @@ domain_suffix_set:
   - eulo11.com
   - eulo99.com
   - eultech.fnac.com
-  - eum*.instana.io
+  - 'eum*.instana.io'
   - eum-appdynamics.com
   - eum.instana.io
   - eumarketing.sedgwick.com
@@ -54686,8 +54678,8 @@ domain_suffix_set:
   - event-tracker.inditex.com
   - event-tracking.deliverr.com
   - event-tracking.hellohealthgroup.com
-  - event.*.karrotmarket.com
-  - event.*.shoplive.cloud
+  - 'event.*.karrotmarket.com'
+  - 'event.*.shoplive.cloud'
   - event.aieverythingabudhabi.com
   - event.aieverythingegypt.com
   - event.aieverythingturkiye.com
@@ -54816,9 +54808,9 @@ domain_suffix_set:
   - eventpiper.vlcapi.net
   - eventrecorder.cm.bloomberg.com
   - eventriansieusao.com
-  - events*.cre.ma
-  - events-*.op.hicloud.com
-  - events-api*.outfit7.com
+  - 'events*.cre.ma'
+  - 'events-*.op.hicloud.com'
+  - 'events-api*.outfit7.com'
   - events-api.gazetadopovo.com.br
   - events-api.lyrebirdstudio.net
   - events-api.negocedespros.com
@@ -54839,7 +54831,7 @@ domain_suffix_set:
   - events-stream-svc.cordial.io
   - events-stream-svc.usw2.cordial.com
   - events-tracker.deliveroo.net
-  - events.*.oci.oraclecloud.com
+  - 'events.*.oci.oraclecloud.com'
   - events.10krms.com
   - events.1785.club
   - events.2ndwindhvac.com
@@ -55912,7 +55904,7 @@ domain_suffix_set:
   - f-counter.jp
   - f-counter.net
   - f-emc.ngsp.gov.vn
-  - f-log-*.grammarly.io
+  - 'f-log-*.grammarly.io'
   - f-log-at.grammarly.io
   - f-log-test.grammarly.io
   - f-tra.com
@@ -56351,7 +56343,7 @@ domain_suffix_set:
   - fannierunarysmalm.cfd
   - fannonsmalter.cfd
   - fanpapers.com
-  - fanpingbi*.gaokao.com
+  - 'fanpingbi*.gaokao.com'
   - fanplayr.com
   - fansign.streamray.com
   - fansunlax.com
@@ -56414,7 +56406,7 @@ domain_suffix_set:
   - farm-cn.plista.com
   - farmergoldfish.com
   - farmoutuvulas.qpon
-  - faro-collector-prod-*.grafana.net
+  - 'faro-collector-prod-*.grafana.net'
   - faro-collector-prod-eu-west-0.grafana.net
   - faro.cochesmenorca.es
   - faroffdilling.com
@@ -58798,8 +58790,8 @@ domain_suffix_set:
   - flumpsobliged.cfd
   - fluorhia.com
   - fluorylghannonair.cfd
-  - flurry.agentportal-*.yahoodns.net
-  - flurry.agentportal.*.yahoodns.net
+  - 'flurry.agentportal-*.yahoodns.net'
+  - 'flurry.agentportal.*.yahoodns.net'
   - flurry.cachefly.net
   - flurry.com
   - flurryad.com
@@ -59442,7 +59434,7 @@ domain_suffix_set:
   - fozekikikiminu.com
   - fozrududhirsf.site
   - foztcbbfdnnla.space
-  - fp-*it*.fengkongcloud.com
+  - 'fp-*it*.fengkongcloud.com'
   - fp-cdn.azureedge.net
   - fp-flame.vercel.app
   - fp-it.fengkongcloud.com
@@ -61862,7 +61854,7 @@ domain_suffix_set:
   - gbuy.shop
   - gbuzz.net
   - gbvrgf.hibarai.com
-  - gbxreport-*.wf.com
+  - 'gbxreport-*.wf.com'
   - gbxvvcynqbzxb.site
   - gbyzknuej.com
   - gbzifwaudssho.site
@@ -61957,7 +61949,7 @@ domain_suffix_set:
   - gcvistudfaezp.site
   - gcvns12jp.com
   - gcvvonniryzal.com
-  - gcw*.2liang.cn
+  - 'gcw*.2liang.cn'
   - gcwbg.l2wf6uxn3jgfj6yf.cyou
   - gcwjzmskqecmt.space
   - gcwlkudaxdohy.space
@@ -62286,10 +62278,9 @@ domain_suffix_set:
   - geoip.syracuse.com
   - geoip.viamichelin.com
   - geoiplookup.wikimedia.org
-  - geoloc*.9cd47096ab1495d8d3b18667f6a52b9c.com
-  - geoloc*.geo20120530.com
-  - geoloc*.geostats.ovh
-  - geoloc*.geovisite.ovh
+  - 'geoloc*.9cd47096ab1495d8d3b18667f6a52b9c.com'
+  - 'geoloc*.geo20120530.com'
+  - 'geoloc*.geostats.ovh'
   - geoloc.yospace.com
   - geolocation.outreach.com
   - geologypraised.com
@@ -62349,7 +62340,7 @@ domain_suffix_set:
   - gestpileata.com
   - gestsgenoa.qpon
   - gesupdfknxzae.website
-  - get*bannerads-6egeg2u34q-du.a.run.app
+  - 'get*bannerads-6egeg2u34q-du.a.run.app'
   - get-ads.ru
   - get-gx.net
   - get-trust-vpn.info
@@ -64724,7 +64715,7 @@ domain_suffix_set:
   - gonamic.de
   - gondolagnome.com
   - goneviral.com
-  - gonews*.net
+  - 'gonews*.net'
   - gonimicinsigne.click
   - gonionstroys.com
   - gonofsmoronry.cyou
@@ -65520,7 +65511,7 @@ domain_suffix_set:
   - gsc.fortressinsurance.co.uk
   - gsclubfhopzec.site
   - gscontxt.net
-  - gscounters.*.gigya.com
+  - 'gscounters.*.gigya.com'
   - gscounters.gigya.com
   - gsdhrj.esthermall.co.kr
   - gsdk-quic-gcp-va.bytegsdk.com
@@ -72286,7 +72277,7 @@ domain_suffix_set:
   - h32rbpk7ne.com
   - h353.ncadvertiser.com
   - h3f1fccgc.wlj9l6yziu8etr2euq1ktqv9q8.cyou
-  - h3v9p8x2q1r7-agckaeh6g2ehcaes.*.azurewebsites.net
+  - 'h3v9p8x2q1r7-agckaeh6g2ehcaes.*.azurewebsites.net'
   - h40q9nv18.com
   - h49vnk.cyou
   - h4crrebc1mn9tlccmi96zjm.cfd
@@ -72888,7 +72879,7 @@ domain_suffix_set:
   - hb4muqyf.ujoxqluovwwvy79p5rz2h.cyou
   - hb7fo8o4hy81viw.cfd
   - hb94dnbe.de
-  - hba*.hepsiburada.com
+  - 'hba*.hepsiburada.com'
   - hba.hebammen.at
   - hbaazk.bukalapak.com
   - hbagency.it
@@ -74442,7 +74433,7 @@ domain_suffix_set:
   - hmzupe.image-republic.com
   - hmzv.m7hp6rnw1wtitj4incmuf48mt57.cyou
   - hmzxoegngasft.site
-  - hn-ping*.hashnode.com
+  - 'hn-ping*.hashnode.com'
   - hn3h5lwzrbwi82kwegwjnc2iw6.cfd
   - hnaqgojrtvgns.online
   - hnawhikpsdwbv.space
@@ -74821,12 +74812,12 @@ domain_suffix_set:
   - hospitalforgery.com
   - hospitality.redbull.racing
   - hosrqzpxezdou.online
-  - host*.carl-ras.dk
-  - host*.ncoi.nl
-  - host*.nti.nl
-  - host*.polaroid.com
-  - host*.rigbyandpeller.com
-  - host*.rvshare.com
+  - 'host*.carl-ras.dk'
+  - 'host*.ncoi.nl'
+  - 'host*.nti.nl'
+  - 'host*.polaroid.com'
+  - 'host*.rigbyandpeller.com'
+  - 'host*.rvshare.com'
   - host-override.ad-shield.dev
   - host.entimio.com
   - host.gamerg.gg
@@ -74850,7 +74841,7 @@ domain_suffix_set:
   - hosterapisstite.cfd
   - hosthentai.xyz
   - hostileconductive.com
-  - hostingcloud.*.wasm
+  - 'hostingcloud.*.wasm'
   - hostingcloud.racing
   - hostip.info
   - hostk.cfd
@@ -75285,7 +75276,7 @@ domain_suffix_set:
   - hst.hey-sign.de
   - hstagsmhbdvtk.site
   - hstajibd.nettjek24.dk
-  - hstats*.hepsiburada.com
+  - 'hstats*.hepsiburada.com'
   - hstats.askmiso.com
   - hsteve.racechip.it
   - hstew.moosmann.de
@@ -75363,7 +75354,7 @@ domain_suffix_set:
   - htlis.tubbytodd.com
   - htlvni.atperrys.com
   - htlwbn.icu
-  - htm*.hepsiburada.com
+  - 'htm*.hepsiburada.com'
   - htm1.ch
   - htmeookhkyixx.online
   - htmgrl.jollyroom.no
@@ -75818,7 +75809,7 @@ domain_suffix_set:
   - hvyzvahhnolsw.space
   - hvzbn.humbler.com
   - hw-ot-ad.a.yximgs.com
-  - hw-sh-pcdn-*.biliapi.net
+  - 'hw-sh-pcdn-*.biliapi.net'
   - hw-t.hypers.com.cn
   - hw.6ihuxf4e7o9zw3ibl3ggtkm81twjkiq.cyou
   - hw.haqwear.com
@@ -76134,7 +76125,7 @@ domain_suffix_set:
   - hzypeiepdzlie.online
   - hzzba.holeymoley.com
   - hzzycu.captainhooks.co.kr
-  - i-*.ci360.sas.com
+  - 'i-*.ci360.sas.com'
   - i-cmg-amlg-prod.appspot.com
   - i-goda.shop
   - i-j.site
@@ -76267,8 +76258,8 @@ domain_suffix_set:
   - iachpi.icu
   - iacjsv.robinzon.ru
   - iaczomkixcfat.website
-  - iad-*.appboy.com
-  - iad-*.braze.com
+  - 'iad-*.appboy.com'
+  - 'iad-*.braze.com'
   - iad.anm.co.uk
   - iad.appboy.com
   - iadbsntna.com
@@ -78125,7 +78116,7 @@ domain_suffix_set:
   - imovel.alliancyimobiliaria.com.br
   - imovpznxkujbh.space
   - imoznjl9k3n1i2ipyum85q7.rest
-  - imp-*.jampp.com
+  - 'imp-*.jampp.com'
   - imp.accesstra.de
   - imp.ad-plus.cn
   - imp.comfyballs.com
@@ -78220,8 +78211,8 @@ domain_suffix_set:
   - improvisevariables.com
   - impruads.com
   - impseeineclots.com
-  - impservice*.yodao.com
-  - impservice*.youdao.com
+  - 'impservice*.yodao.com'
+  - 'impservice*.youdao.com'
   - impul.yeilovesports.com
   - impulsejewel.com
   - impunerues.cyou
@@ -79948,7 +79939,7 @@ domain_suffix_set:
   - inspiredcataloguehometown.com
   - inspoloji.com
   - instaflrt.com
-  - install*.zonastat.com
+  - 'install*.zonastat.com'
   - install-check.com
   - install.orderwork.online
   - install.rottne.com
@@ -80520,7 +80511,7 @@ domain_suffix_set:
   - ipt.versusarthritis.org
   - iptmgi.akan.co.kr
   - iptmih.hifi-regler.de
-  - iptracker-lb-*.amazonaws.com
+  - 'iptracker-lb-*.amazonaws.com'
   - ipumkcstqolgp.online
   - ipummv.pharao24.de
   - ipuqsk.mistral.com.br
@@ -80628,7 +80619,6 @@ domain_suffix_set:
   - iqzjdpmkzglge.online
   - iqzone.com
   - iqzqagolxwjwj.website
-  - ir-new-cdn-eu-west-*-hb.rayjump.com
   - ir-sdk.guardease.com
   - ir.ecomatelas.fr
   - ir.mihanstore.net
@@ -81508,8 +81498,8 @@ domain_suffix_set:
   - j95zoxihzc8hyrz.rest
   - j98bl7jrcx5pz6rxv.cfd
   - j9qz1ekpqtr9l59iq6iw6q.cfd
-  - ja*.apppure.net
-  - ja*.gamersky.com
+  - 'ja*.apppure.net'
+  - 'ja*.gamersky.com'
   - ja-jp-a8.etudehouse.com
   - ja-jp.siemensplmevents.com
   - ja2n2u30a6rgyd.com
@@ -83551,7 +83541,7 @@ domain_suffix_set:
   - jtav.cn
   - jtbaoo.belvini.de
   - jtbfbkobnabhi.online
-  - jtbo*.nqxvevk.cn
+  - 'jtbo*.nqxvevk.cn'
   - jtbsfc.bcommerce.co.kr
   - jtcqp.zjoxa.com
   - jtcyezxi.com
@@ -84525,7 +84515,7 @@ domain_suffix_set:
   - kbofh.pronatural.online
   - kbogmhqtrpiwh.site
   - kborst.modivo.sk
-  - kbox-analytics-prod.s*.amazonaws.com
+  - 'kbox-analytics-prod.s*.amazonaws.com'
   - kbpdm.manscaped.com
   - kbpdm.manscaped.io
   - kbpljd.aydin.edu.tr
@@ -88406,7 +88396,6 @@ domain_suffix_set:
   - letysheeps.ru
   - leucoidstyed.com
   - leudvisitor.qpon
-  - leue.stape.net
   - leuhkoijpjwk.com
   - leukomaplanishredroop.cfd
   - leumia.io
@@ -89261,13 +89250,13 @@ domain_suffix_set:
   - livedjeopardizeemotion.com
   - livejasmin.tv
   - livelumber.com
-  - lively-collect-elb-*.amazonaws.com
+  - 'lively-collect-elb-*.amazonaws.com'
   - livelyalmond.com
   - livelycanoe.com
   - livelydonut.biz
   - livelylaugh.com
   - livelymatter.com
-  - liveme-sensors-collect2-*.amazonaws.com
+  - 'liveme-sensors-collect2-*.amazonaws.com'
   - livenjujuist.cfd
   - livenswhacked.com
   - livenza-il.com
@@ -89288,7 +89277,7 @@ domain_suffix_set:
   - livestt.co
   - livesurf.ru
   - livetech.shopee.com.br
-  - livetracker.*.pangea-cms.com
+  - 'livetracker.*.pangea-cms.com'
   - livetrafficfeed.com
   - liveuniversenetwork.com
   - liveviewer.ez.no
@@ -96803,18 +96792,18 @@ domain_suffix_set:
   - lofterstertium.com
   - loftilywhup.com
   - loftyknifeeducate.com
-  - log*-misc-lf.amemv.com
-  - log*-normal-*.tiktokv.us
-  - log*-normal-useast1a.lemon8-app.com
-  - log*.aliyuncs.com
-  - log*.boomplaymusic.com
-  - log*.byteoversea.com
-  - log*.vietnamplus.vn
-  - log*.zijieapi.com
-  - log-*.epicdn.me
-  - log-*.isnssdk.com
-  - log-*.previewnetworks.com
-  - log-*.zadn.vn
+  - 'log*-misc-lf.amemv.com'
+  - 'log*-normal-*.tiktokv.us'
+  - 'log*-normal-useast1a.lemon8-app.com'
+  - 'log*.aliyuncs.com'
+  - 'log*.boomplaymusic.com'
+  - 'log*.byteoversea.com'
+  - 'log*.vietnamplus.vn'
+  - 'log*.zijieapi.com'
+  - 'log-*.epicdn.me'
+  - 'log-*.isnssdk.com'
+  - 'log-*.previewnetworks.com'
+  - 'log-*.zadn.vn'
   - log-ana.h3z.jp
   - log-api.cli.im
   - log-api.newrelic.com
@@ -96847,8 +96836,8 @@ domain_suffix_set:
   - log-upload-os.hoyoverse.com
   - log-upload-os.mihoyo.com
   - log-upload.mihoyo.com
-  - log-v*-boot.capcutapi.com
-  - log-va*.capcutapi.com
+  - 'log-v*-boot.capcutapi.com'
+  - 'log-va*.capcutapi.com'
   - log-verify.mob.com
   - log-video.baotintuc.vn
   - log-vietnamplus-vn.cdn.ampproject.org
@@ -97146,7 +97135,7 @@ domain_suffix_set:
   - logfr.vietnamplus.vn
   - logg4u.cnnd.vn
   - logg9r.io
-  - logger-*.dailymotion.com
+  - 'logger-*.dailymotion.com'
   - logger-test.mno.link
   - logger.applovefrom.com
   - logger.cloudmobi.net
@@ -97163,7 +97152,7 @@ domain_suffix_set:
   - logger.tvchosun.com
   - logger.viki.io
   - logger.yp.ca
-  - logging.*.oci.oraclecloud.com
+  - 'logging.*.oci.oraclecloud.com'
   - logging.api.intuit.com
   - logging.e-himart.co.kr
   - logging.g.sst.secureserver.net
@@ -97341,13 +97330,13 @@ domain_suffix_set:
   - logql.yahoo.co.jp
   - logr-ingest.com
   - logrcv.adseyeservice.com
-  - logreport-global-dual.cool*cloud.com
+  - 'logreport-global-dual.cool*cloud.com'
   - logreport-global-dual.coolbcloud.com
   - logreport-global-dual.coolhcloud.com
   - logretrieve.duetapp.net
   - logru.vietnamplus.vn
-  - logs*.smithsonian.museum
-  - logs-*.rebxgame.com
+  - 'logs*.smithsonian.museum'
+  - 'logs-*.rebxgame.com'
   - logs-api.shoprunner.com
   - logs-ingester.prod.zuddl.com
   - logs-ingress.svc.vinted.com
@@ -97362,7 +97351,7 @@ domain_suffix_set:
   - logs.betterstack.com
   - logs.chatboost-cv.algoage.co.jp
   - logs.classdojo.com
-  - logs.collector.*.cloud.solarwinds.com
+  - 'logs.collector.*.cloud.solarwinds.com'
   - logs.docnhanh.com.vn
   - logs.dradis.netflix.com
   - logs.dynamicauth.com
@@ -97396,7 +97385,7 @@ domain_suffix_set:
   - logsbin.dantri.com.vn
   - logscafef.channelvn.net
   - logsdk.kwai-pro.com
-  - logservice-*.platform.dbankcloud.cn
+  - 'logservice-*.platform.dbankcloud.cn'
   - logservice.hicloud.com
   - logservice1.dbankcloud.cn
   - logservice1.hicloud.com
@@ -97404,7 +97393,7 @@ domain_suffix_set:
   - logsink.zedge.net
   - logsk.glomancloud.gr
   - logssug.ucweb.com
-  - logstash-*.radio-canada.ca
+  - 'logstash-*.radio-canada.ca'
   - logtake.weidian.com
   - logua.com
   - logupdate.avlyun.sec.miui.com
@@ -97412,7 +97401,7 @@ domain_suffix_set:
   - logv2.mp3.zing.vn
   - logv3.metric.vn
   - logwisebagoong.qpon
-  - logws*.ati-host.net
+  - 'logws*.ati-host.net'
   - logxp.ru
   - logz.ru
   - logz.tekiusa.com
@@ -98265,7 +98254,7 @@ domain_suffix_set:
   - lsxymknlbwhfi.site
   - lszjdluv.east-hamburg.de
   - lszjuj.chemnitzer-jobanzeiger.de
-  - lt*.tritondigital.com
+  - 'lt*.tritondigital.com'
   - lt.lytrangbds.com
   - lt.rempire-media.com
   - lt3f9p5ox2.com
@@ -99273,7 +99262,7 @@ domain_suffix_set:
   - ma9gqw1l4.com
   - maabrgtemogqi.online
   - maaiuh.tomorrowland.co.jp
-  - maas-*.phunware.com
+  - 'maas-*.phunware.com'
   - mab-mob2.websearchapp.com
   - mabaya.com
   - mabila.ua
@@ -99758,7 +99747,7 @@ domain_suffix_set:
   - mapea.omgnational.com
   - maper.info
   - maphuahin.com
-  - mapi-log.qoo*.jp
+  - 'mapi-log.qoo*.jp'
   - mapi.datarudder.com
   - mapi.juniorneves.com.br
   - mapkfi.pronosoft.com
@@ -101593,7 +101582,7 @@ domain_suffix_set:
   - marketjavgg124.fun
   - marketleverage.com
   - marketo.net
-  - marketplace-*.hyprmx.com
+  - 'marketplace-*.hyprmx.com'
   - marketresearch.jacksonhealthcare.com
   - marketroemerspeaks.cyou
   - marketspiders.com
@@ -101778,13 +101767,13 @@ domain_suffix_set:
   - mato.pruebasfondeo.com
   - mato.rov.dufr.digital
   - matomo-cdn-bunny.ramsalt.com
-  - matomo-demo-*.amazonaws.com
+  - 'matomo-demo-*.amazonaws.com'
   - matomo-elkwue.wbk-dev.de
   - matomo-hlfm.srv2160668.hstgr.cloud
   - matomo-prod.cgorod.pw
   - matomo-production-3e7d.up.railway.app
   - matomo-production-61fb.up.railway.app
-  - matomo.*.vn
+  - 'matomo.*.vn'
   - matomo.100-kreative-ideen.de
   - matomo.1000germanwords.de
   - matomo.100tka.eu
@@ -104072,7 +104061,7 @@ domain_suffix_set:
   - mausk.shopbeam.com
   - mautcytons.cfd
   - mautic-learn.teky.edu.vn
-  - mautic.*.vn
+  - 'mautic.*.vn'
   - mautic.200lab.io
   - mautic.teky.edu.vn
   - mavairagi.rest
@@ -104291,7 +104280,6 @@ domain_suffix_set:
   - mcdmetric.aaa.com
   - mcdmetrics.aaa.com
   - mcdmetrics2.aaa.com
-  - mcdp-*.outbrain.com
   - mcdrhiplbfxfk.website
   - mcds.dalyfeds.com
   - mcegpoujeecux.online
@@ -104340,15 +104328,15 @@ domain_suffix_set:
   - mcredit.vaynhanh-bankcredits.com
   - mcrhhmyeahbyo.online
   - mcrqobitegdlk.space
-  - mcs-*.lemon8-app.com
-  - mcs-*.lemon8-app.us
-  - mcs-*.tiktok.com
-  - mcs-normal-*.capcutapi.com
-  - mcs-va-*.tiktokv.com
+  - 'mcs-*.lemon8-app.com'
+  - 'mcs-*.lemon8-app.us'
+  - 'mcs-*.tiktok.com'
+  - 'mcs-normal-*.capcutapi.com'
+  - 'mcs-va-*.tiktokv.com'
   - mcs-va.capcutapi.com
   - mcs-va.tiktokv.com
-  - mcs.*.tiktok.com
-  - mcs.*.tiktokv.com
+  - 'mcs.*.tiktok.com'
+  - 'mcs.*.tiktokv.com'
   - mcs.snssdk.com
   - mcs.tiktokv.us
   - mcs.tiktokw.us
@@ -105071,7 +105059,7 @@ domain_suffix_set:
   - mediasolutions.netinsight.net
   - mediasystems.am
   - mediatarget.com
-  - mediate-ios-*.hyprmx.com
+  - 'mediate-ios-*.hyprmx.com'
   - mediatemotivesredos.cyou
   - mediatescarf.com
   - mediation-tracking.prd.mz.internal.unity3d.com
@@ -105607,7 +105595,7 @@ domain_suffix_set:
   - metr.garazastyle.com
   - metredesculic.com
   - metri.abreu.pt
-  - metric*.rediff.com
+  - 'metric*.rediff.com'
   - metric-agent.i10c.net
   - metric-api.newrelic.com
   - metric-nonssl.nomura.co.jp
@@ -105814,7 +105802,7 @@ domain_suffix_set:
   - metricas.zionerp.com.br
   - metricfresh.com
   - metricreceiver.cellrebel.com
-  - metrics*.fitanalytics.com
+  - 'metrics*.fitanalytics.com'
   - metrics-a.wbx2.com
   - metrics-api.librato.com
   - metrics-broker.prod.p.tf1.fr
@@ -109107,7 +109095,6 @@ domain_suffix_set:
   - mezkzq.dress-cons.com
   - mezquitashery.com
   - mezzobit.com
-  - mf*.advantage.as
   - mf.edge44.testandtarget.omniture.com
   - mf.militairefaction.com
   - mf.uk38mhbj7hlehg2.cyou
@@ -109606,7 +109593,7 @@ domain_suffix_set:
   - minishop.linkprice.com
   - ministercheckingpeering.com
   - ministryensuetribute.com
-  - minitds-*.info
+  - 'minitds-*.info'
   - miniye.xjts.cn
   - minizechins.cfd
   - mink.faq-bregenzerwald.com
@@ -110393,7 +110380,7 @@ domain_suffix_set:
   - moartraffic.com
   - moatads.com
   - moatads.com.edgekey.net
-  - mob*.novanewsapp.com
+  - 'mob*.novanewsapp.com'
   - mob1ledev1ces.com
   - mob2.bpt.apprevork.com
   - mob2.cactus-bp.com
@@ -110419,7 +110406,7 @@ domain_suffix_set:
   - mobfox.com
   - mobi.yanosik.pl
   - mobiads.ru
-  - mobiadvert*.livesportmedia.eu
+  - 'mobiadvert*.livesportmedia.eu'
   - mobicow.com
   - mobidriven.com
   - mobiexchange.com
@@ -110446,7 +110433,7 @@ domain_suffix_set:
   - mobileadvertise.de
   - mobileadvertiser.yanosik.pl
   - mobileadx.ru
-  - mobileanalytics.*.amazonaws.com
+  - 'mobileanalytics.*.amazonaws.com'
   - mobileapptracking.com
   - mobilebanking-shopee.vn
   - mobilebankingvn.com
@@ -110715,18 +110702,18 @@ domain_suffix_set:
   - momowa.momoshop.com.tw
   - momoxxx.net
   - momrollback.com
-  - mon*-*.tiktokv.com
-  - mon*-*.tiktokv.us
-  - mon*-misc-lf.fqnovel.com
-  - mon*-misc.fqnovel.com
-  - mon*.tiktokv.us
-  - mon-*.lemon8-app.com
-  - mon-*.lemon8-app.us
-  - mon-*.tiktokv.com
+  - 'mon*-*.tiktokv.com'
+  - 'mon*-*.tiktokv.us'
+  - 'mon*-misc-lf.fqnovel.com'
+  - 'mon*-misc.fqnovel.com'
+  - 'mon*.tiktokv.us'
+  - 'mon-*.lemon8-app.com'
+  - 'mon-*.lemon8-app.us'
+  - 'mon-*.tiktokv.com'
   - mon-sg.byteintlapi.com
   - mon-sg.capcutapi.com
-  - mon-v*-boot.capcutapi.com
-  - mon-va*.capcutapi.com
+  - 'mon-v*-boot.capcutapi.com'
+  - 'mon-va*.capcutapi.com'
   - mon-va.byteoversea.com
   - mon-va.capcutapi.com
   - mon.apotekaheba.me
@@ -111466,7 +111453,7 @@ domain_suffix_set:
   - mrzkh.earthbreeze.com
   - mrzncayrlbjop.website
   - mrzxrghekdefe.online
-  - ms*.applvn.com
+  - 'ms*.applvn.com'
   - ms-acweb.clog3.net
   - ms-era-wkuptsu.work
   - ms-report.uu.cc
@@ -111576,8 +111563,8 @@ domain_suffix_set:
   - msrvt.net
   - msrvwc.camperscaravans.nl
   - mss.bsxl.nl
-  - mssdk*.capcutapi.com
-  - mssdk*.zijieapi.com
+  - 'mssdk*.capcutapi.com'
+  - 'mssdk*.zijieapi.com'
   - mssdk-sg.byteoversea.com
   - mssdk-va.byteoversea.com
   - mssdk.bytedance.com
@@ -111624,7 +111611,7 @@ domain_suffix_set:
   - mt3.maisontheatre.com
   - mt67.net
   - mtabdil.com
-  - mtag-*.wedevs.com
+  - 'mtag-*.wedevs.com'
   - mtag.markopolo.ai
   - mtagnpuxbkhon.site
   - mtaitdupf.com
@@ -113797,7 +113784,7 @@ domain_suffix_set:
   - nellbeakerconsistency.com
   - nelo2-col.linecorp.com
   - nelo2-col.navercorp.com
-  - nelonenmedia-pmd-ads-*.nm-stream.nelonenmedia.fi
+  - 'nelonenmedia-pmd-ads-*.nm-stream.nelonenmedia.fi'
   - nelp-defender.pro
   - nelsonsbubby.com
   - nelsyndemwbye.online
@@ -119392,7 +119379,7 @@ domain_suffix_set:
   - oratorio77.com
   - oraxpucqdpacj.site
   - orbidder.otto.de
-  - orbit*.lun.ua
+  - 'orbit*.lun.ua'
   - orbit-cdn.xyz
   - orbit-static.click
   - orbit-static.xyz
@@ -119472,7 +119459,7 @@ domain_suffix_set:
   - order.weaversofireland.com
   - order.weider.de
   - order.workweargiant.co.uk
-  - orderana*.spankbang.com
+  - 'orderana*.spankbang.com'
   - orderdata.tryorder.com
   - orderjumper.com
   - orderlytwal.cfd
@@ -121174,7 +121161,7 @@ domain_suffix_set:
   - pangiuseable.com
   - pangle-b.io
   - pangle.io
-  - pangolin*.sgsnssdk.com
+  - 'pangolin*.sgsnssdk.com'
   - pangolin-sdk-toutiao-b.com
   - pangolin-sdk-toutiao.com
   - pangolin16.isnssdk.com
@@ -121295,7 +121282,7 @@ domain_suffix_set:
   - parisjeroleinpg.com
   - paritygauily.com
   - park.onairparking.com
-  - parkdomainreal*.site
+  - 'parkdomainreal*.site'
   - parkerwarmful.qpon
   - parkflatdata.apcoa.de
   - parking.godaddy.com
@@ -121702,7 +121689,7 @@ domain_suffix_set:
   - partner.streetinteractive.com
   - partner.stromkyonline.cz
   - partner.summermyles.cz
-  - partner.superbahisaffiliates*.com
+  - 'partner.superbahisaffiliates*.com'
   - partner.susmevem.com
   - partner.svetcukrarov.sk
   - partner.svetcukraru.cz
@@ -123450,7 +123437,7 @@ domain_suffix_set:
   - piilzpumrozlb.space
   - piiuxacppeqrh.website
   - piiyjbdkwblncw.com
-  - pijama.*.elasticbeanstalk.com
+  - 'pijama.*.elasticbeanstalk.com'
   - pijenfcpgsham.space
   - pijsrixbgcqqe.site
   - pik.ad-zahnzentrum-dortmund.de
@@ -123522,7 +123509,7 @@ domain_suffix_set:
   - pineegypt.com
   - pinesandsoup.com
   - pinetech.vn
-  - ping*.bidease.com
+  - 'ping*.bidease.com'
   - ping.buto.tv
   - ping.dozuki.com
   - ping.fastsimon.com
@@ -123695,7 +123682,7 @@ domain_suffix_set:
   - pivotfresh.com
   - pivqkudaln.in
   - piwik-lukas.w-commerce.de
-  - piwik.*.vn
+  - 'piwik.*.vn'
   - piwik.agglo-larochelle.fr
   - piwik.astiga.com
   - piwik.auswaertiges-amt.de
@@ -123752,9 +123739,9 @@ domain_suffix_set:
   - pixad.com.tr
   - pixanalytics.com
   - pixazza.com
-  - pixel*.production-public.tubi.io
-  - pixel-*.convertagain.net
-  - pixel-*.rubiconproject.com
+  - 'pixel*.production-public.tubi.io'
+  - 'pixel-*.convertagain.net'
+  - 'pixel-*.rubiconproject.com'
   - pixel-a.basis.net
   - pixel-cdp.sberhealth.ru
   - pixel-config.reddit.com
@@ -123887,7 +123874,7 @@ domain_suffix_set:
   - pixel.yola.com
   - pixel2.realclever.com
   - pixel6.wp.pl
-  - pixelapi-*.cs.mysamba.tv
+  - 'pixelapi-*.cs.mysamba.tv'
   - pixelapi.mariafloratelie.com
   - pixelappcollector.thesun.co.uk
   - pixelcounter.marca.com
@@ -124985,7 +124972,7 @@ domain_suffix_set:
   - polarcdn-terrax.com
   - polarichip.com
   - polaridsyre.com
-  - polaris*-normal-*.zijieapi.com
+  - 'polaris*-normal-*.zijieapi.com'
   - polaris.zijieapi.com
   - polarisuaupe.com
   - polarmobile.com
@@ -125395,7 +125382,7 @@ domain_suffix_set:
   - povkxo.colchonexpres.com
   - povtbi.automovilesalhambra.es
   - pow46ru6c.com
-  - powa-ingest-prod-*.video-player.arcpublishing.com
+  - 'powa-ingest-prod-*.video-player.arcpublishing.com'
   - powantoke.rest
   - powderencouraged.com
   - powdrycrust.click
@@ -125712,8 +125699,8 @@ domain_suffix_set:
   - preaf.jp
   - preampsciboney.cyou
   - preanalytication.com
-  - prebid-*.rubiconproject.com
-  - prebid-cache*.ifunny.co
+  - 'prebid-*.rubiconproject.com'
+  - 'prebid-cache*.ifunny.co'
   - prebid-log.getpublica.com
   - prebid-server-canary.ifunny.co
   - prebid-server.newsbreak.com
@@ -126345,7 +126332,7 @@ domain_suffix_set:
   - product.cel-fi.com
   - product.waterandplant.com
   - product28.top
-  - production-adserver-*.amazonaws.com
+  - 'production-adserver-*.amazonaws.com'
   - production-tracking.riviu.co
   - production.gtm.inscale.net
   - production.rottne.com
@@ -127521,7 +127508,7 @@ domain_suffix_set:
   - putdo.kineon.io
   - putlockertv.com
   - putmtmkfjbitxzlhijfc.top
-  - putrr*.com
+  - 'putrr*.com'
   - putrr16.com
   - putrr7.com
   - putsaggies.com
@@ -127687,7 +127674,7 @@ domain_suffix_set:
   - pwxficwnvzjlr.website
   - pwyamrbild.in
   - pwzrfznosfblpi.com
-  - px*.mediahills.ru
+  - 'px*.mediahills.ru'
   - px-intl.ucweb.com
   - px.8yfpe8h8ym534jk7g8.cyou
   - px.adfulplatform.com
@@ -127737,7 +127724,7 @@ domain_suffix_set:
   - pxkvhqunujrx.com
   - pxkvpx.euro-fh.de
   - pxkwdipexmwjx.online
-  - pxl-*.ozone.ru
+  - 'pxl-*.ozone.ru'
   - pxl.knam.pro
   - pxl.retaku.net
   - pxlanvvuiyrcm.space
@@ -127908,7 +127895,7 @@ domain_suffix_set:
   - pzyzpohudsgnl.space
   - pzzdhj.rockyboots.com
   - pzzkyiyiwhfkm.space
-  - q*-publick.club
+  - 'q*-publick.club'
   - q-counter.com
   - q-stats.nl
   - q.11ghqextfougerengtx5gyueby4.cyou
@@ -129024,7 +129011,7 @@ domain_suffix_set:
   - qpaju.equimea.de
   - qpastswynfzcb.space
   - qpaypmpajlzdkm.com
-  - qpb*.sohu.com
+  - 'qpb*.sohu.com'
   - qpbiyued.com
   - qpc4.visilab.ch
   - qpclei.koningaap.nl
@@ -129467,7 +129454,7 @@ domain_suffix_set:
   - quamemberthang9-freefirevn.com
   - quamomo.vn
   - quandoi-viettel.com
-  - quangcao-*.epicdn.me
+  - 'quangcao-*.epicdn.me'
   - quangcao.24h.com.vn
   - quangcao.thanhnien.vn
   - quangcao.tuoitre.vn
@@ -129582,7 +129569,6 @@ domain_suffix_set:
   - queqq.iumhealth.com
   - queriesumm.cfd
   - querngipsy.com
-  - query*.petametrics.com
   - quesid.com
   - quest.alis3.com.br
   - questcorne.questcorn7538ercv.cc
@@ -130631,7 +130617,7 @@ domain_suffix_set:
   - razon.saree02.com
   - razzlylyttas.click
   - razzweb.com
-  - rb*.design.ru
+  - 'rb*.design.ru'
   - rb.rfn.ru
   - rb.sport-express.ru
   - rb.umspecrek.ru
@@ -130917,7 +130903,7 @@ domain_suffix_set:
   - reach.harvestpillar.com
   - reach.jensenprecast.com
   - reach.terumo-bct.com
-  - reachableads-av.*.amazonaws.com
+  - 'reachableads-av.*.amazonaws.com'
   - reachableads.com
   - reachedxeroses.com
   - reacheffecti.work
@@ -130955,7 +130941,7 @@ domain_suffix_set:
   - reagussies.cfd
   - reajyu.net
   - reaksinhivehypho.cyou
-  - real*traf.ru
+  - 'real*traf.ru'
   - real-feedback.toros.daum.net
   - realbig.media
   - realclick.co.kr
@@ -131522,7 +131508,7 @@ domain_suffix_set:
   - rehearsominous.com
   - rehidknarry.com
   - rehoeclobber.qpon
-  - rehs.*.hu
+  - 'rehs.*.hu'
   - rehtrike.com
   - rehvbghwe.cc
   - rehyqhtvaihtg.site
@@ -131909,13 +131895,12 @@ domain_suffix_set:
   - repnctirfhukm.online
   - repo.rakanto.com
   - reporo.net
-  - report*.appmetrica.webvisor.com
   - report-edge.agora.io
   - report-edge.rtesvc.com
   - report-ps.meettech.net
   - report-stats.ad.jiguang.cn
-  - report.*.gbqofs.io
-  - report.*.qq.com
+  - 'report.*.gbqofs.io'
+  - 'report.*.qq.com'
   - report.1-1.io
   - report.23video.com
   - report.alhalalcosmetics.de
@@ -131988,7 +131973,7 @@ domain_suffix_set:
   - rerjk.bugmd.com
   - rertrc.abc-mart.net
   - reryodzat.com
-  - res*.pinpai8.cn
+  - 'res*.pinpai8.cn'
   - res.casinosestrangeirospt.com
   - res.elle.fr
   - res.estuariorankpt.com
@@ -134177,7 +134162,7 @@ domain_suffix_set:
   - rtalffozjnwkq.space
   - rtapi.abbi.io
   - rtapyplnwnfrg.space
-  - rtb-*.anysex.com
+  - 'rtb-*.anysex.com'
   - rtb-1.jizzberry.com
   - rtb-1.mylust.com
   - rtb-1.xcafe.com
@@ -134659,7 +134644,7 @@ domain_suffix_set:
   - rtbdemand.com
   - rtbfactory.com
   - rtbhouse.com
-  - rtbimp-loadbalancer-*.amazonaws.com
+  - 'rtbimp-loadbalancer-*.amazonaws.com'
   - rtbix.com
   - rtbix.xyz
   - rtblab.net
@@ -134851,8 +134836,8 @@ domain_suffix_set:
   - rtkafifcfouig.site
   - rtl.t.thedigestionboost.com
   - rtlnvpbehccde.site
-  - rtlog*.tiktokv.com
-  - rtlog*.tiktokv.us
+  - 'rtlog*.tiktokv.com'
+  - 'rtlog*.tiktokv.us'
   - rtlog.byteoversea.com
   - rtlog.isnssdk.com
   - rtlog.tiktokv.com
@@ -135069,8 +135054,8 @@ domain_suffix_set:
   - ruledkaimanthiolic.qpon
   - ruloc.com
   - rulrdow.solawave.co
-  - rum*.a.trbcdn.net
-  - rum*.cdnvideo.ru
+  - 'rum*.a.trbcdn.net'
+  - 'rum*.cdnvideo.ru'
   - rum-collector.leaderint.workers.dev
   - rum-http-intake.logs.datadoghq.eu
   - rum-ingress-coralogix.com
@@ -135595,8 +135580,8 @@ domain_suffix_set:
   - rzynyeavnkqso.space
   - rzytwpkefeoyw.site
   - rzyucr.triphunters.co.uk
-  - s*.adduplex.com
-  - s*.skencituer.com
+  - 's*.adduplex.com'
+  - 's*.skencituer.com'
   - s-ad.rmp.rakuten.co.jp
   - s-adobe.wacoal.jp
   - s-adobeanalytics.vice.com
@@ -137312,7 +137297,7 @@ domain_suffix_set:
   - salzburg.sashimson.com
   - salzburg.semsea.at
   - salzsau.webnetz.de
-  - sam*.baby-kingdom.com
+  - 'sam*.baby-kingdom.com'
   - sam.100xvoice.com
   - sam.brandrapdev.co
   - sam.conversaoempresarial.com
@@ -137332,7 +137317,7 @@ domain_suffix_set:
   - samc.zkb.ch
   - samc.zuerilaufcup.ch
   - samcenter-vn.com
-  - same*.stockstar.com
+  - 'same*.stockstar.com'
   - same-building.com
   - same-feature.pro
   - same-origin.sailsupply.de
@@ -138685,7 +138670,7 @@ domain_suffix_set:
   - sdjmtziuarexc.online
   - sdjof.nadinemerabi.com
   - sdjthl.tvguide.dk
-  - sdk-*.moengage.com
+  - 'sdk-*.moengage.com'
   - sdk-api-v1.singular.net
   - sdk-api.kidoz.net
   - sdk-cdn.optimove.net
@@ -138699,7 +138684,7 @@ domain_suffix_set:
   - sdk.adtiming.com
   - sdk.airbridge.io
   - sdk.appsflyer.com
-  - sdk.fra-*.braze.eu
+  - 'sdk.fra-*.braze.eu'
   - sdk.mrf.io
   - sdk.optimove.net
   - sdk.out.usbla.net
@@ -139569,7 +139554,7 @@ domain_suffix_set:
   - sensors.ibreader.com
   - sensors.snappea.com
   - sensors.snaptube.app
-  - sensorsdata*.read.duokan.com
+  - 'sensorsdata*.read.duokan.com'
   - sensorsdata-datasink.stardust-tv.com
   - sensorsdata.cn
   - sensorsdata.glowapp.vip
@@ -144023,7 +144008,7 @@ domain_suffix_set:
   - servingcdn.net
   - servingformatfaster.com
   - servizi.polostrategiconazionale.it
-  - servo-report.keepstreams.*
+  - 'servo-report.keepstreams.*'
   - servo.vetro.dk
   - servojocote.com
   - servote.de
@@ -147728,7 +147713,7 @@ domain_suffix_set:
   - sheoil.newyorkandcompany.com
   - sheolswrntburrock.cyou
   - shepherd.ff.avast.com
-  - sher.*.hu
+  - 'sher.*.hu'
   - shera.sheramarket.com
   - sherbetpeptids.click
   - sheriatomalgia.com
@@ -154997,7 +154982,7 @@ domain_suffix_set:
   - snowmentor.com
   - snowpeaksoftware.com
   - snowplain.biz
-  - snowplow-collector-*.amazonaws.com
+  - 'snowplow-collector-*.amazonaws.com'
   - snowplow-pixel.tradingview.com
   - snowplow.swm.digital
   - snowplowjs.darwin.cx
@@ -155136,7 +155121,7 @@ domain_suffix_set:
   - sociaplus.com
   - society.discoverylandco.com
   - sociomantic.com
-  - sock*-goguardian.pusher.com
+  - 'sock*-goguardian.pusher.com'
   - sockedplussesglycide.cfd
   - socket.streamable.com
   - socketawayobject.com
@@ -155716,7 +155701,6 @@ domain_suffix_set:
   - sonabudsshop-ss.checkoutera.com
   - sonabudsshop-sst.shopboosta.com
   - sonancejingals.qpon
-  - sonar*.xy.fbcdn.net
   - sonar.ryanmoodyfishing.com
   - sonarsurveyof.cfd
   - sonchusbulimic.cyou
@@ -156088,7 +156072,7 @@ domain_suffix_set:
   - sp7588p.com
   - sp77888.com
   - sp8668vn.com
-  - spa-tracker*.spapi.io
+  - 'spa-tracker*.spapi.io'
   - spa-tracker.spapi.io
   - spa.admissions.ucdenver.edu
   - spa.arabtoons.net
@@ -157019,7 +157003,7 @@ domain_suffix_set:
   - srlzkjyamxgyc.website
   - srm4.destinia.co.no
   - srmcychtzaeny.online
-  - srmdata-*.com
+  - 'srmdata-*.com'
   - srmdata.com
   - srmdvb.ekohealth.com
   - srmqt.sunice.com
@@ -161688,7 +161672,7 @@ domain_suffix_set:
   - ssogkvsgjskhe.site
   - ssootnhnblbmcs.com
   - ssotlctvjiuei.site
-  - ssp*.rtb.beeline.ru
+  - 'ssp*.rtb.beeline.ru'
   - ssp-ad.momento.dev
   - ssp.21ic.com
   - ssp.asiaflix.net
@@ -169082,12 +169066,12 @@ domain_suffix_set:
   - ssyjsfnjmkzot.space
   - ssyqcsnuiqjce.site
   - sszpuw.tbs.fr
-  - st-*.dynamicyield.com
+  - 'st-*.dynamicyield.com'
   - st-a.vtvdigital.vn
   - st-a8.tscubic.com
   - st-azkaban.saikoo.ai
   - st-fly.b-cdn.net
-  - st-n.ads*-adnow.com
+  - 'st-n.ads*-adnow.com'
   - st-nlyss.plala.or.jp
   - st-nlyss1.plala.or.jp
   - st.7figureofferformula.com
@@ -169413,7 +169397,7 @@ domain_suffix_set:
   - stagging.raezen.com
   - stagging.rh-match.com
   - stagging.tokalana.com
-  - staging-*.ispot.tv
+  - 'staging-*.ispot.tv'
   - staging-api.rottne.com
   - staging-pt.ispot.tv
   - staging-tneve.fastloanapp.com
@@ -172769,7 +172753,7 @@ domain_suffix_set:
   - starwinmedia.com
   - staserv.csp.hugomattos.com
   - stasimajacket.cfd
-  - stat*.1internet.tv
+  - 'stat*.1internet.tv'
   - stat-analytics.mediavitrina.ru
   - stat-feedot.ru
   - stat-rock.com
@@ -173052,7 +173036,7 @@ domain_suffix_set:
   - statgw.devtodev.com
   - stathat.com
   - stathound.com
-  - static*.365inews.com
+  - 'static*.365inews.com'
   - static-addtoany-com.cdn.ampproject.org
   - static-ads.zaloapp.com
   - static-assets.vanvast.nl
@@ -173711,8 +173695,8 @@ domain_suffix_set:
   - statok.net
   - statorkumyk.com
   - statowl.com
-  - stats*.videonow.ru
-  - stats-*.p2pnow.ru
+  - 'stats*.videonow.ru'
+  - 'stats-*.p2pnow.ru'
   - stats-001.easybuild.website
   - stats-001.sitiosimple.com
   - stats-a.maxthon.com
@@ -173733,8 +173717,8 @@ domain_suffix_set:
   - stats-sdk.tange365.com
   - stats-sg.ganymede.eu
   - stats-ssl.mdanderson.org
-  - stats.*.ronghub.com
-  - stats.*.rongnav.com
+  - 'stats.*.ronghub.com'
+  - 'stats.*.rongnav.com'
   - stats.0attack.cc
   - stats.101-lab.com
   - stats.123c.vn
@@ -174916,7 +174900,7 @@ domain_suffix_set:
   - stats.manz.at
   - stats.maonta.com
   - stats.mappl.tv
-  - stats.mapple.*
+  - 'stats.mapple.*'
   - stats.marienhoehe-norderney.de
   - stats.markenuwe.de
   - stats.marketsmith.com
@@ -176023,7 +176007,7 @@ domain_suffix_set:
   - stats.zynreel.com
   - stats1.wiredpipeline.com
   - stats1.wpmudev.com
-  - stats2.*.fdnames.com
+  - 'stats2.*.fdnames.com'
   - stats2.agilecrm.com
   - stats2.agoraline.fr
   - stats2.algo.at
@@ -176371,7 +176355,7 @@ domain_suffix_set:
   - stliom.vidaxl.cz
   - stlkh.janeiredale.com
   - stlkrzlm.movingapt.com
-  - stlog*-local.kakao.com
+  - 'stlog*-local.kakao.com'
   - stlog.d.dmkt-sp.jp
   - stlog.dmarket.docomo.ne.jp
   - stm.aboutnet.gr
@@ -177307,7 +177291,7 @@ domain_suffix_set:
   - submissivejuice.com
   - submit.neubergerberman.com
   - submitnet.net
-  - subnewss*.net
+  - 'subnewss*.net'
   - subornscurlew.cfd
   - subot.hellobacsi.com
   - subpartproudly.com
@@ -177476,7 +177460,7 @@ domain_suffix_set:
   - suionesoxims.cfd
   - suitablecondemntin.com
   - suitablepartner.life
-  - suite*.linximpulse.net
+  - 'suite*.linximpulse.net'
   - suite.odensesymfoni.dk
   - suitedeatercrutch.com
   - suitlybehindsripal.qpon
@@ -178919,8 +178903,8 @@ domain_suffix_set:
   - szxnzntbkdds.com
   - szznfxbxmgeuv.website
   - szzrkszzyg.com
-  - t*.playdigo.live
-  - t*.zcvh.net
+  - 't*.playdigo.live'
+  - 't*.zcvh.net'
   - t-ak.hulu.com
   - t-dsp.pinduoduo.com
   - t-odx.op-mobile.opera.com
@@ -180245,9 +180229,9 @@ domain_suffix_set:
   - tafimedia.com
   - tafrebadus.com
   - tafwizkibbled.cyou
-  - tag-based.s3.*.amazonaws.com
+  - 'tag-based.s3.*.amazonaws.com'
   - tag-manager.playbuzz.com
-  - tag-v*.kuzen.io
+  - 'tag-v*.kuzen.io'
   - tag.aftvnews.com
   - tag.airportshuttleiceland.com
   - tag.akbteam.com
@@ -182405,11 +182389,11 @@ domain_suffix_set:
   - telemenpuking.cfd
   - telemetric.dk
   - telemetrics.klaviyo.com
-  - telemetry*.transcend.io
+  - 'telemetry*.transcend.io'
   - telemetry-in.battle.net
-  - telemetry.*.oci.oraclecloud.com
-  - telemetry.*.oraclecloud.com
-  - telemetry.*.pvp.net
+  - 'telemetry.*.oci.oraclecloud.com'
+  - 'telemetry.*.oraclecloud.com'
+  - 'telemetry.*.pvp.net'
   - telemetry.adobe.io
   - telemetry.am.pictet.com
   - telemetry.anytype.io
@@ -182489,7 +182473,7 @@ domain_suffix_set:
   - telemetrydeck.com
   - telephoneapparatus.com
   - teleport.soom.la
-  - teleriumads-*.netdna-ssl.com
+  - 'teleriumads-*.netdna-ssl.com'
   - teletarget.ru
   - teleuryqtcbzc.space
   - televoxdietic.qpon
@@ -184720,15 +184704,15 @@ domain_suffix_set:
   - tnative.ru
   - tnavb.elvou.com
   - tnbjek.indekskitap.com
-  - tnc*.tiktokv.com
-  - tnc*.tiktokv.us
-  - tnc*.zijieapi.com
+  - 'tnc*.tiktokv.com'
+  - 'tnc*.tiktokv.us'
+  - 'tnc*.zijieapi.com'
   - tnc-boot.capcutapi.com
   - tnc-sg.capcutapi.com
   - tnc-v2-boot.capcutapi.com
-  - tnc-va*.capcutapi.com
-  - tnc16-*.byteoversea.com
-  - tnc16-*.hypic.com
+  - 'tnc-va*.capcutapi.com'
+  - 'tnc16-*.byteoversea.com'
+  - 'tnc16-*.hypic.com'
   - tnc16-alisg.isnssdk.com
   - tnc16-normal-us-ttp.capcutapi.us
   - tnc16-useast1a.isnssdk.com
@@ -186950,7 +186934,7 @@ domain_suffix_set:
   - tr7593.pollin.de
   - tr7njkasd.keyfy.com
   - tr9n6lto.xyz
-  - tra-*.free-reels.com
+  - 'tra-*.free-reels.com'
   - tra.housewhey.com.br
   - tra.signaturelogos.com.br
   - tra.suitstore.shop
@@ -186977,8 +186961,8 @@ domain_suffix_set:
   - traccoon.intellectsoft.net
   - tracdelight.com
   - tracdelight.io
-  - trace-*.free-reels.com
-  - trace-*.hungrypanda.co
+  - 'trace-*.free-reels.com'
+  - 'trace-*.hungrypanda.co'
   - trace-2000.com
   - trace-flow.ru
   - trace.51jingying.com
@@ -187007,7 +186991,7 @@ domain_suffix_set:
   - tracing-collector.strava.com
   - tracing.roblox.com
   - tracing.yelp.com
-  - track-*.hungrypanda.co
+  - 'track-*.hungrypanda.co'
   - track-abroad.ostad.app
   - track-acton.healthengine.com.au
   - track-bd.jaaeem.com
@@ -187031,7 +187015,7 @@ domain_suffix_set:
   - track-us.bidease.com
   - track-v4.ipadpresence.com
   - track-victoriadates.com
-  - track.*.roku.com
+  - 'track.*.roku.com'
   - track.10am-club.de
   - track.10bet.com
   - track.17goforward.com
@@ -188558,8 +188542,8 @@ domain_suffix_set:
   - trackicollect.ibase.fr
   - trackid.globoid.globo.com
   - trackimpression.com
-  - tracking*.euroads.fi
-  - tracking-*.trnox.com
+  - 'tracking*.euroads.fi'
+  - 'tracking-*.trnox.com'
   - tracking-amp.vnexpress.net
   - tracking-api-4lasu2nlcq-ew.a.run.app
   - tracking-api.g2.com
@@ -188592,13 +188576,13 @@ domain_suffix_set:
   - tracking-service.glority.com
   - tracking-sst.clicksafety.com
   - tracking-uat.veritas.com
-  - tracking-v*.a.run.app
+  - 'tracking-v*.a.run.app'
   - tracking-vss.vidaahub.com
   - tracking-web.smobgame.com
   - tracking-widget.fillr.com
   - tracking-www.yourtourguidetours.com
   - tracking-zy.com
-  - tracking.*.miui.com
+  - 'tracking.*.miui.com'
   - tracking.10gb.vn
   - tracking.1updigitalmarketing.com
   - tracking.2048.com.hk
@@ -190706,7 +190690,6 @@ domain_suffix_set:
   - trccvt.dhc.co.jp
   - trck-connect.ais.arrow.com
   - trck-connect.globalservices.arrow.com
-  - trck.*.prod-na.turntable.sonic.advertising.amazon.dev
   - trck.academy.nuvia.media
   - trck.acetrck.com
   - trck.adamembersinsuranceplans.protective.com
@@ -191215,7 +191198,7 @@ domain_suffix_set:
   - trjhdeildosxc.online
   - trjjolkmaxwyb.space
   - trjs2.mediafin.be
-  - trk*.vidible.tv
+  - 'trk*.vidible.tv'
   - trk-aspernatur.com
   - trk-consulatu.com
   - trk-egestas.com
@@ -193155,7 +193138,7 @@ domain_suffix_set:
   - tvyaxsazuceik.site
   - tvynopubluqgi.online
   - tvzyqtgcqhvtr.space
-  - tw-726620180914.*.run.app
+  - 'tw-726620180914.*.run.app'
   - tw-api.vpon.com
   - tw-go.experian.com
   - tw-shopee.store
@@ -193543,7 +193526,7 @@ domain_suffix_set:
   - tzzdo.tiffanylightingdirect.co.uk
   - tzzgrh.precisionski.fr
   - tzzzt.boppy.com
-  - u*.takru.com
+  - 'u*.takru.com'
   - u-ad.info
   - u-ai.vip
   - u-on.eu
@@ -193787,7 +193770,7 @@ domain_suffix_set:
   - ub1.job592.com
   - ub1cn.k7ro9c5hf22tgjw7.cyou
   - ub6weu52p.com
-  - ubacollect-*.cloud.dbankcloud.cn
+  - 'ubacollect-*.cloud.dbankcloud.cn'
   - ubar-pro4.ru
   - ubbsaxcfvmhmj.online
   - ubcaih.xlmoto.dk
@@ -193867,7 +193850,7 @@ domain_suffix_set:
   - ubzdk.opopop.com
   - ubzmzxtdosgdh.online
   - ubztowsnyurmy.space
-  - uc*.atobo.com
+  - 'uc*.atobo.com'
   - uc.ucweb.com
   - uc.xddi.ru
   - uc5gbql.c1qoyyyjlnkx4h.cyou
@@ -194635,13 +194618,13 @@ domain_suffix_set:
   - ulmusunkink.click
   - ulndk.shopyogastrong.com
   - ulny.cn
-  - ulog*.gifshow.com
-  - ulog*.kwai-pro.com
-  - ulog*.kwaipros.com
-  - ulog-*.ksapisrv.com
+  - 'ulog*.gifshow.com'
+  - 'ulog*.kwai-pro.com'
+  - 'ulog*.kwaipros.com'
+  - 'ulog-*.ksapisrv.com'
   - ulog-sdk.gifshow.com
-  - ulog.*.ksapisrv.com
-  - ulog.*.kwai-pro.com
+  - 'ulog.*.ksapisrv.com'
+  - 'ulog.*.kwai-pro.com'
   - ulog.ksapisrv.com
   - ulog.kwai-pro.com
   - ulog.kwaipros.com
@@ -195209,7 +195192,7 @@ domain_suffix_set:
   - unilobepoha.com
   - uninterestedquarter.com
   - uniolaicecaps.com
-  - union*.365inews.com
+  - 'union*.365inews.com'
   - union-wifi.com
   - union.china.com.cn
   - union.yihaodian.com
@@ -195997,7 +195980,7 @@ domain_suffix_set:
   - usdiagnosis.icocofun.com
   - usdtrating.top
   - use-cr.svr-algorix.com
-  - use-trk*.bluevoox.com
+  - 'use-trk*.bluevoox.com'
   - use.ergotherapie-obergruber.de
   - use.hetzner.com
   - useablyseiner.qpon
@@ -196185,7 +196168,7 @@ domain_suffix_set:
   - utics.nodejibi.in
   - utiddorp.monvierre.co
   - utifuwilkltlf.space
-  - util-*.simply-hentai.com
+  - 'util-*.simply-hentai.com'
   - utility.gorillasports.ch
   - utility.gorillasports.co.uk
   - utility.gorillasports.de
@@ -197246,8 +197229,8 @@ domain_suffix_set:
   - uzyavlejgpwpy.website
   - uzyywphj4.com
   - uzyzsowhwgmmv.online
-  - v*-ad.video.yximgs.com
-  - v*.sitecounter.site
+  - 'v*-ad.video.yximgs.com'
+  - 'v*.sitecounter.site'
   - v-collector.dp.aws.charter.com
   - v-vay.com
   - v.2bf7wbzkue9b1ixb5i1ehvnkbe2knvn8i7.cyou
@@ -197258,7 +197241,7 @@ domain_suffix_set:
   - v.ipinfo.io
   - v.kidoz.net
   - v.mappa.ai
-  - v.newsportal*.ru
+  - 'v.newsportal*.ru'
   - v.nunify.com
   - v.oney.es
   - v.oui.sncf
@@ -197270,7 +197253,7 @@ domain_suffix_set:
   - v.supercorner.ai
   - v.tampermonkey.net
   - v.teamer.university
-  - v.tzbox*.xyz
+  - 'v.tzbox*.xyz'
   - v.veshio.com
   - v.vl404.cn
   - v.voloalto.eu
@@ -197427,7 +197410,7 @@ domain_suffix_set:
   - valemedia.net
   - valencia-beacons.xumo.com
   - valentin.cool-shoe.com
-  - valentine.xhamster.*
+  - 'valentine.xhamster.*'
   - valentinosverige.com
   - valeriascarts.com
   - valesalon.cfd
@@ -199501,7 +199484,7 @@ domain_suffix_set:
   - vital.smartervitamins.com
   - vitalbreak.pro
   - vitalickitten.com
-  - vitals-prod-*.run.app
+  - 'vitals-prod-*.run.app'
   - vitals.cgddrd.me
   - vitals.easyspirit.com
   - vitals.flyingpress.com
@@ -201235,7 +201218,7 @@ domain_suffix_set:
   - vzztat.inkan-takumi.com
   - vzzun.boxlunch.com
   - vzzvfpvwyyhfvo.com
-  - w*statistics.info
+  - 'w*statistics.info'
   - w-m-w.net
   - w.5irl66qb4cuv86l1.cyou
   - w.8bcv9nboc9uum1bw8.cyou
@@ -202731,7 +202714,7 @@ domain_suffix_set:
   - weblog.kma.go.kr
   - weblog.woowa.in
   - weblog.zdnet.co.kr
-  - weblogger-wss.cool*cloud.com
+  - 'weblogger-wss.cool*cloud.com'
   - webls.net
   - webmail.eyecarebeautytips.com
   - webmail.lplnow.com
@@ -204966,7 +204949,7 @@ domain_suffix_set:
   - wsknow.net
   - wsknwakvkeiad.site
   - wsktql.mopar.eu
-  - wslog-global-dual.cool*cloud.com
+  - 'wslog-global-dual.cool*cloud.com'
   - wslog-global-dual.coolccloud.com
   - wslubggeuxqtj.online
   - wsmcdn.audioeye.com
@@ -205432,8 +205415,8 @@ domain_suffix_set:
   - www.fodgfip.fr
   - www.formulrr.co.uk
   - www.futureofcoffee.com
-  - www.fuze-hill*.xyz
-  - www.fuze-sea*.xyz
+  - 'www.fuze-hill*.xyz'
+  - 'www.fuze-sea*.xyz'
   - www.gaylordhotelsnews.com
   - www.geoadserver.com
   - www.get.ukg.com
@@ -206940,7 +206923,7 @@ domain_suffix_set:
   - xlmuhiaozekzh.site
   - xlneeiwufswce.online
   - xlnkn.axparis.com
-  - xlog*-*.tiktokv.com
+  - 'xlog*-*.tiktokv.com'
   - xlog-va.musical.ly
   - xlog-va.tiktokv.com
   - xlog.byteoversea.com
@@ -209158,7 +209141,7 @@ domain_suffix_set:
   - y900.greenwichtime.com
   - y9oog9hyuo.com
   - y9sh.vidmqs.life
-  - ya*.dwstatic.com
+  - 'ya*.dwstatic.com'
   - yaaigc.laissepasse.jp
   - yaanom.tentenhunukwa.space
   - yaayoi.neatfx.fr
@@ -210610,7 +210593,7 @@ domain_suffix_set:
   - yscorqzbhudtw.space
   - yscrh.brunaebody.com
   - yscuspceqmprq.site
-  - ysdm*.ys137.com.cn
+  - 'ysdm*.ys137.com.cn'
   - yseaftztnuwjq.site
   - yseemjov.com
   - ysekcv.voyage-prive.co.uk
@@ -211403,7 +211386,7 @@ domain_suffix_set:
   - zb4ohbnsf9.com
   - zbafh.elevenaustralia.com
   - zbaukwruxrkyf.online
-  - zbb.bbb.*.pics
+  - 'zbb.bbb.*.pics'
   - zbbuttbhoybvc.space
   - zbc6.28qvhnyngwm787nn3q86rjb4ox693ht.cyou
   - zbcnfjuttikis.online
@@ -211915,7 +211898,7 @@ domain_suffix_set:
   - zhihu.xmcimg.com
   - zhipylwdtiuih.online
   - zhius.meritcoffee.com
-  - zhizhizhizhi.oss-*.aliyuncs.com
+  - 'zhizhizhizhi.oss-*.aliyuncs.com'
   - zhlbk.driveredtogo.com
   - zhldb.hushcrib.com
   - zhmil.nebuluxury.com
@@ -213392,4 +213375,4 @@ domain_suffix_set:
   - zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
 
 domain_wildcard_set:
-  - analytics-*.aasaam.com
+  - 'analytics-*.aasaam.com'

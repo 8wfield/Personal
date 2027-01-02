@@ -5,24 +5,18 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/HunanTV.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 15
-# DOMAIN-SUFFIX: 14
+# 规则统计: 9
+# DOMAIN-SUFFIX: 8
 # USER-AGENT: 1
 
 domain_suffix_set:
-  - click.hunantv.com
-  - da.hunantv.com
-  - da.mgtv.com
   - hifuntv.com
   - hitv.com
   - hnbntv.com
   - hunaniptv.com
   - hunantv.com
   - imgo.tv
-  - log.hunantv.com
-  - log.v2.hunantv.com
   - mgtv.com
-  - res.hunantv.com
   - tazai.com
 
 user_agent_set:

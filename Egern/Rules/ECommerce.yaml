@@ -1,53 +1,18 @@
 # 规则名称: ECommerce
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 1333
-# DOMAIN: 39
-# DOMAIN-SUFFIX: 1294
+# 规则统计: 1296
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 1292
 
 domain_set:
-  - ad.ozone.ru
-  - ads-gate.wildberries.ru
-  - ads-media.wildberries.ru
-  - ads.wildberries.ru
-  - adv.ozon.ru
-  - advert-api-sandbox.wb.ru
-  - advert-api-sandbox.wildberries.ru
-  - advert-api.wb.ru
-  - advert-api.wildberries.ru
-  - advert-media-api.wb.ru
-  - advert-media-api.wildberries.ru
-  - agency-adv.ozon.ru
-  - analytics-adv.ozon.ru
-  - analytics-stage.wildberries.ru
-  - analytics.wildberries.ru
   - api-p.videomarket.jp
-  - beginners-adv.ozon.ru
   - ebay-25-assets.s3-us-west-1.amazonaws.com
   - ecapi-pchome.cdn.hinet.net
   - funko.my.site.com
-  - google-analytics-suite.ozon.ru
-  - loyalnost-adv.ozon.ru
-  - marketing-info.wildberries.ru
-  - marketplace-sentry.wb.ru
-  - new-adv.ozon.ru
-  - pchomeonline.com.tw
-  - prodvizhenie-adv.ozon.ru
-  - questions-adv.ozon.ru
-  - sentry.ozon.ru
-  - sentry.wb.ru
-  - stats.avito.ru
-  - web-analytics.wildberries.ru
-  - xapi.ozon.by
-  - xapi.ozon.com
-  - xapi.ozon.com.by
-  - xapi.ozon.com.kz
-  - xapi.ozon.kz
-  - xapi.ozon.ru
-  - xapi.ozonru.me
 
 domain_suffix_set:
   - 21centuryaccess.com
@@ -56,7 +21,6 @@ domain_suffix_set:
   - abb.travel
   - accomable.com
   - achievementanalytics.com
-  - ad.games.dmm.com
   - adcommerce.cn
   - adcommerce.tv
   - adidas-archive.org
@@ -1119,7 +1083,6 @@ domain_suffix_set:
   - rwbautomation.ru
   - rwbautomation.tech
   - rwbgeo.ru
-  - s-bid.rmp.rakuten.com
   - sale-nikeshoes.com
   - sfunpay.com
   - shop.app

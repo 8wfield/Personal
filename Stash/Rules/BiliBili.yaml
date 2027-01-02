@@ -7,8 +7,8 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Bilibili.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/BiliBili.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 125
-# DOMAIN: 51
+# 规则统计: 123
+# DOMAIN: 49
 # DOMAIN-SUFFIX: 67
 # IP-CIDR: 7
 # PROCESS-NAME: 2
@@ -63,8 +63,6 @@ payload:
 - 'DOMAIN,3geauymtsgrzdrcbzfahue.ourdvsss.com'
 - 'DOMAIN,3geauymtsgrzdrcbzfahuk.ourdvsss.com'
 - 'DOMAIN,4go41hcjtgazdoctqge4o.ourdvsss.com'
-- 'DOMAIN,apiintl.biliapi.net'
-- 'DOMAIN,upos-hz-mirrorakam.akamaized.net'
 - 'DOMAIN-SUFFIX,acg.tv'
 - 'DOMAIN-SUFFIX,acgvideo.com'
 - 'DOMAIN-SUFFIX,animetamashi.cn'
@@ -132,10 +130,10 @@ payload:
 - 'DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net'
 - 'DOMAIN-SUFFIX,uposdash-302-bilivideo.yfcdn.net'
 - 'DOMAIN-SUFFIX,yo9.com'
-- 'IP-CIDR,106.75.74.76/32'
-- 'IP-CIDR,111.206.25.147/32'
-- 'IP-CIDR,119.3.238.64/32'
-- 'IP-CIDR,120.92.108.182/32'
-- 'IP-CIDR,120.92.113.99/32'
-- 'IP-CIDR,120.92.153.217/32'
-- 'IP-CIDR,134.175.207.130/32'
+- 'IP-CIDR,106.75.74.76/32,no-resolve'
+- 'IP-CIDR,111.206.25.147/32,no-resolve'
+- 'IP-CIDR,119.3.238.64/32,no-resolve'
+- 'IP-CIDR,120.92.108.182/32,no-resolve'
+- 'IP-CIDR,120.92.113.99/32,no-resolve'
+- 'IP-CIDR,120.92.153.217/32,no-resolve'
+- 'IP-CIDR,134.175.207.130/32,no-resolve'

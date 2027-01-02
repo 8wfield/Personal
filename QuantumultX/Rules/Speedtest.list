@@ -7,8 +7,8 @@
 # 上游: https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml
 # 上游: https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
-# 规则统计: 3644
-# DOMAIN: 3511
+# 规则统计: 3641
+# DOMAIN: 3509
 # DOMAIN-SUFFIX: 130
 # DOMAIN-KEYWORD: 1
 # DOMAIN-REGEX: 1
@@ -484,7 +484,6 @@ HOST,ookla-mispeed.rackgenius.com,Speedtest
 HOST,ookla-mrs.services.proxad.net,Speedtest
 HOST,ookla-rm.tech.tiscali.it,Speedtest
 HOST,ookla-server.vim.web.tr,Speedtest
-HOST,ookla-speedtest-central.hgconair.hgc.com.hk,Speedtest
 HOST,ookla-speedtest.e-ports.eu,Speedtest
 HOST,ookla-speedtest.hgconair.hgc.com.hk,Speedtest
 HOST,ookla-speedtest.iu13.net,Speedtest
@@ -906,7 +905,6 @@ HOST,speed.datahouse.net,Speedtest
 HOST,speed.ddbroadband.co.in,Speedtest
 HOST,speed.de-west-02.wiit-cloud.io,Speedtest
 HOST,speed.dedi.zone,Speedtest
-HOST,speed.dler.io,Speedtest
 HOST,speed.econett.com.br,Speedtest
 HOST,speed.farknet.net,Speedtest
 HOST,speed.fgtelecom.com.br,Speedtest
@@ -3526,7 +3524,6 @@ HOST,yyz-speedtest.xplore.ca,Speedtest
 HOST,zdt-iptv.highspeed.com.tr,Speedtest
 HOST,zeusnet.almotafael.com,Speedtest
 HOST-KEYWORD,speedtest,Speedtest
-DOMAIN-REGEX,^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$,Speedtest
 HOST-SUFFIX,backend.librespeed.org,Speedtest
 HOST-SUFFIX,cdnst.net,Speedtest
 HOST-SUFFIX,cellmaps.com,Speedtest

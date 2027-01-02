@@ -6,9 +6,9 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/NetEase.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Netease.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 190
+# 规则统计: 168
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 159
+# DOMAIN-SUFFIX: 137
 # IP-CIDR: 30
 
 DOMAIN,netease.ugcvideoss.ourdvs.com
@@ -48,21 +48,11 @@ DOMAIN-SUFFIX,188.net
 DOMAIN-SUFFIX,188cdn.com
 DOMAIN-SUFFIX,21cntx.com
 DOMAIN-SUFFIX,321fenx.com
-DOMAIN-SUFFIX,a.youdao.com
 DOMAIN-SUFFIX,adl163.com
-DOMAIN-SUFFIX,admusicpic.music.126.net
-DOMAIN-SUFFIX,ads.music.126.net
-DOMAIN-SUFFIX,analytics.163.com
-DOMAIN-SUFFIX,api.iplay.163.com
-DOMAIN-SUFFIX,apm.music.163.com
-DOMAIN-SUFFIX,apm3.music.163.com
 DOMAIN-SUFFIX,chatnos.com
-DOMAIN-SUFFIX,crash.163.com
-DOMAIN-SUFFIX,crashlytics.163.com
 DOMAIN-SUFFIX,dingwei.link
 DOMAIN-SUFFIX,easebar.com
 DOMAIN-SUFFIX,easebar.net
-DOMAIN-SUFFIX,g.163.com
 DOMAIN-SUFFIX,gamehaopu.com
 DOMAIN-SUFFIX,gameviewer.cn
 DOMAIN-SUFFIX,gameviewer.com
@@ -78,11 +68,6 @@ DOMAIN-SUFFIX,hukenb.com
 DOMAIN-SUFFIX,hukesxm.com
 DOMAIN-SUFFIX,hukewq.com
 DOMAIN-SUFFIX,hukexyy.com
-DOMAIN-SUFFIX,hz.netease.com
-DOMAIN-SUFFIX,iadmat.nosdn.127.net
-DOMAIN-SUFFIX,iadmatapk.nosdn.127.net
-DOMAIN-SUFFIX,iadmusicmat.music.126.net
-DOMAIN-SUFFIX,iadmusicmatvideo.music.126.net
 DOMAIN-SUFFIX,icourse163.cn
 DOMAIN-SUFFIX,icourse163.com
 DOMAIN-SUFFIX,icourse163.org
@@ -90,19 +75,13 @@ DOMAIN-SUFFIX,icourses163.cn
 DOMAIN-SUFFIX,icourses163.com
 DOMAIN-SUFFIX,icourses163.org
 DOMAIN-SUFFIX,infiniteborders3kingdoms.com
-DOMAIN-SUFFIX,interface.music.163.com
-DOMAIN-SUFFIX,interface3.music.163.com
 DOMAIN-SUFFIX,kada.com
 DOMAIN-SUFFIX,kada163.com
 DOMAIN-SUFFIX,laiqukankan.com
 DOMAIN-SUFFIX,lf126.net
 DOMAIN-SUFFIX,lf127.net
 DOMAIN-SUFFIX,lofter.com
-DOMAIN-SUFFIX,mam.netease.com
 DOMAIN-SUFFIX,marvelunlimitedresources.com
-DOMAIN-SUFFIX,music.126.net
-DOMAIN-SUFFIX,music.163.com
-DOMAIN-SUFFIX,music.163.com.163jiasu.com
 DOMAIN-SUFFIX,nbhuke.com
 DOMAIN-SUFFIX,ndiip.com
 DOMAIN-SUFFIX,nease.net
@@ -123,7 +102,6 @@ DOMAIN-SUFFIX,playfab.cn
 DOMAIN-SUFFIX,qiyukf.com
 DOMAIN-SUFFIX,qiyukf.net
 DOMAIN-SUFFIX,qiyukf.net.cn
-DOMAIN-SUFFIX,sentry.music.163.com
 DOMAIN-SUFFIX,static163.net
 DOMAIN-SUFFIX,tx163.com
 DOMAIN-SUFFIX,weiyang.cn

@@ -6,14 +6,10 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Kuaishou.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/KuaiShou.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 694
-# DOMAIN: 3
-# DOMAIN-SUFFIX: 691
+# 规则统计: 689
+# DOMAIN-SUFFIX: 689
 
 payload:
-- 'DOMAIN,apilog-web.acfun.cn'
-- 'DOMAIN,log-sdk.gifshow.com'
-- 'DOMAIN,wlog.kuaishou.com'
 - 'DOMAIN-SUFFIX,00y9334535.com'
 - 'DOMAIN-SUFFIX,027g3nkf40.com'
 - 'DOMAIN-SUFFIX,02a5ji7vso.com'
@@ -203,8 +199,6 @@ payload:
 - 'DOMAIN-SUFFIX,diyiyt.com'
 - 'DOMAIN-SUFFIX,doutianshequ.com'
 - 'DOMAIN-SUFFIX,dqf14u8573.com'
-- 'DOMAIN-SUFFIX,e.kuaishou.cn'
-- 'DOMAIN-SUFFIX,e.kuaishou.com'
 - 'DOMAIN-SUFFIX,e1evh0lp4n.com'
 - 'DOMAIN-SUFFIX,e84p8174c7.com'
 - 'DOMAIN-SUFFIX,e9x51y8t91.com'

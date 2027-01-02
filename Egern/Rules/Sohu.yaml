@@ -5,8 +5,8 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Sohu.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 83
-# DOMAIN-SUFFIX: 83
+# 规则统计: 67
+# DOMAIN-SUFFIX: 67
 
 domain_suffix_set:
   - 17173.com
@@ -16,13 +16,7 @@ domain_suffix_set:
   - 56.com
   - 56img.com
   - acoloo.com
-  - adnet.sohu.com
-  - ads.sohu.com
-  - adv-sv-show.focus.cn
-  - adv-sv-stat.focus.cn
-  - assp.sohu.com
   - baokang.com
-  - bdu.focus.cn
   - changyou.com
   - cy.com
   - didipai.com
@@ -31,7 +25,6 @@ domain_suffix_set:
   - domeos.com.cn
   - focus-img.cn
   - focus.cn
-  - fpb.sohu.com
   - gfeel.com.cn
   - ggoplay.com
   - ggowan.com
@@ -39,22 +32,14 @@ domain_suffix_set:
   - goodfeel.cn
   - hixiaoe.com
   - imancheng.cn
-  - imp.go.sohu.com
   - itc.cn
   - itc.com.cn
   - k.sohu
   - kuaizhan.com
-  - m.aty.sohu.com
   - m.sohu
-  - p.aty.sohu.com
   - pinyin.cn
   - playcool.com
-  - pv.hd.sohu.com
-  - pv.sohu.com
   - qd.ink
-  - qpb.sohu.com
-  - qpb1.sohu.com
-  - reke.at.sohu.com
   - sg.cn
   - sgyeyou.com
   - sgyouxi.com
@@ -82,7 +67,6 @@ domain_suffix_set:
   - sososnap.com
   - t.sohu
   - teemo.cn
-  - track.sohu.com
   - tv.sohu
   - v.sohu
   - wowenwen.com

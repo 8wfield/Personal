@@ -7,14 +7,11 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Garena.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Garena.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 19
-# DOMAIN: 4
+# 规则统计: 16
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 15
 
-HOST,avatargarenanow-a.akamaihd.net,Garena
-HOST,cdngarenanow-a.akamaihd.net,Garena
 HOST,dlgarenanow-a.akamaihd.net,Garena
-HOST,dlmobilegarena-a.akamaihd.net,Garena
 HOST-SUFFIX,avatargarenanow-a.akamaihd.net,Garena
 HOST-SUFFIX,cdngarenanow-a.akamaihd.net,Garena
 HOST-SUFFIX,dlmobilegarena-a.akamaihd.net,Garena

@@ -6,12 +6,10 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Qualcomm.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Qualcomm.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 50
-# DOMAIN: 1
+# 规则统计: 49
 # DOMAIN-SUFFIX: 49
 
 payload:
-- 'DOMAIN,qualcomm.sc.omtrdc.net'
 - 'DOMAIN-SUFFIX,airgonetworks.com'
 - 'DOMAIN-SUFFIX,berkanawireless.com'
 - 'DOMAIN-SUFFIX,brewmp.com'

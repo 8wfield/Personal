@@ -6,12 +6,9 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Dropbox.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Dropbox.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 27
-# DOMAIN: 2
+# 规则统计: 25
 # DOMAIN-SUFFIX: 25
 
-HOST,dropbox.zendesk.com,Dropbox
-HOST,paper-attachments.s3.amazonaws.com,Dropbox
 HOST-SUFFIX,addtodropbox.com,Dropbox
 HOST-SUFFIX,dash.ai,Dropbox
 HOST-SUFFIX,db.tt,Dropbox

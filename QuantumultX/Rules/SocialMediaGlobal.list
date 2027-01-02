@@ -1,30 +1,18 @@
 # 规则名称: SocialMediaGlobal
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 631
-# DOMAIN: 17
-# DOMAIN-SUFFIX: 614
+# 规则统计: 610
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 605
 
-HOST,adblogger.vk.com,SocialMediaGlobal
-HOST,adblogger.vk.ru,SocialMediaGlobal
-HOST,ads-api.twitter.com,SocialMediaGlobal
-HOST,ads.vk.com,SocialMediaGlobal
-HOST,ads.vk.ru,SocialMediaGlobal
-HOST,adv.vk.ru,SocialMediaGlobal
-HOST,advk.vk.ru,SocialMediaGlobal
-HOST,analytics.vk.ru,SocialMediaGlobal
 HOST,e122475.dscg.akamaiedge.net,SocialMediaGlobal
 HOST,fbcdn-a.akamaihd.net,SocialMediaGlobal
 HOST,licdn.cn.cdn20.com,SocialMediaGlobal
 HOST,linkedin.sc.omtrdc.net,SocialMediaGlobal
 HOST,o30969.ingest.us.sentry.io,SocialMediaGlobal
-HOST,st-ok-pts.cdn-vk.ru,SocialMediaGlobal
-HOST,st-ok.cdn-vk.ru,SocialMediaGlobal
-HOST,stats.vk-portal.net,SocialMediaGlobal
-HOST,target.vk.com,SocialMediaGlobal
 HOST-SUFFIX,9ineverse.com,SocialMediaGlobal
 HOST-SUFFIX,aboutfacebook.com,SocialMediaGlobal
 HOST-SUFFIX,accessfacebookfromschool.com,SocialMediaGlobal
@@ -35,11 +23,8 @@ HOST-SUFFIX,acheter-followers-instagram.com,SocialMediaGlobal
 HOST-SUFFIX,acheterdesfollowersinstagram.com,SocialMediaGlobal
 HOST-SUFFIX,acheterfollowersinstagram.com,SocialMediaGlobal
 HOST-SUFFIX,ads-twitter.com,SocialMediaGlobal
-HOST-SUFFIX,adv.vk.com,SocialMediaGlobal
 HOST-SUFFIX,advancediddetection.com,SocialMediaGlobal
 HOST-SUFFIX,alive.bar,SocialMediaGlobal
-HOST-SUFFIX,analytics.facebook.com,SocialMediaGlobal
-HOST-SUFFIX,analytics.vk.com,SocialMediaGlobal
 HOST-SUFFIX,apiok.ru,SocialMediaGlobal
 HOST-SUFFIX,askfacebook.net,SocialMediaGlobal
 HOST-SUFFIX,askfacebook.org,SocialMediaGlobal
@@ -395,8 +380,6 @@ HOST-SUFFIX,futureofbusinesssurvey.org,SocialMediaGlobal
 HOST-SUFFIX,gacebook.com,SocialMediaGlobal
 HOST-SUFFIX,gameroom.com,SocialMediaGlobal
 HOST-SUFFIX,gfacecbook.com,SocialMediaGlobal
-HOST-SUFFIX,graph-fallback.instagram.com,SocialMediaGlobal
-HOST-SUFFIX,graph.instagram.com,SocialMediaGlobal
 HOST-SUFFIX,groups.com,SocialMediaGlobal
 HOST-SUFFIX,gyutte.site,SocialMediaGlobal
 HOST-SUFFIX,hackerfacebook.com,SocialMediaGlobal
@@ -515,8 +498,6 @@ HOST-SUFFIX,mk.yopo.work,SocialMediaGlobal
 HOST-SUFFIX,mobilefacebook.com,SocialMediaGlobal
 HOST-SUFFIX,mof.kemomi.me,SocialMediaGlobal
 HOST-SUFFIX,moneywithfacebook.com,SocialMediaGlobal
-HOST-SUFFIX,ms.vk.com,SocialMediaGlobal
-HOST-SUFFIX,ms.vk.ru,SocialMediaGlobal
 HOST-SUFFIX,msk.ilnk.info,SocialMediaGlobal
 HOST-SUFFIX,msk.kitazawa.me,SocialMediaGlobal
 HOST-SUFFIX,mvk.com,SocialMediaGlobal
@@ -548,7 +529,6 @@ HOST-SUFFIX,onlyfans.com,SocialMediaGlobal
 HOST-SUFFIX,opencreate.org,SocialMediaGlobal
 HOST-SUFFIX,pawoo.net,SocialMediaGlobal
 HOST-SUFFIX,periscope.tv,SocialMediaGlobal
-HOST-SUFFIX,pixel.facebook.com,SocialMediaGlobal
 HOST-SUFFIX,pscp.tv,SocialMediaGlobal
 HOST-SUFFIX,reachtheworldonfacebook.com,SocialMediaGlobal
 HOST-SUFFIX,redkix.com,SocialMediaGlobal
@@ -559,7 +539,6 @@ HOST-SUFFIX,submarin.online,SocialMediaGlobal
 HOST-SUFFIX,supportfacebook.com,SocialMediaGlobal
 HOST-SUFFIX,sushi.ski,SocialMediaGlobal
 HOST-SUFFIX,t.co,SocialMediaGlobal
-HOST-SUFFIX,target.vk.ru,SocialMediaGlobal
 HOST-SUFFIX,tellapart.com,SocialMediaGlobal
 HOST-SUFFIX,terragraph.com,SocialMediaGlobal
 HOST-SUFFIX,tfbnw.net,SocialMediaGlobal

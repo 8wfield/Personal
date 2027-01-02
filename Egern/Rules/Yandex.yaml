@@ -6,56 +6,29 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Yandex.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Yandex.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 215
-# DOMAIN: 18
-# DOMAIN-SUFFIX: 140
+# 规则统计: 182
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 122
 # IP-CIDR: 41
 # IP-CIDR6: 16
 
 no_resolve: true
 
 domain_set:
-  - adfstat.yandex.ru
-  - ads.yandex.com
-  - ads.yango.com
-  - adsdk.yandex.ru
-  - amc.yandex.ru
-  - analytics.mobile.yandex.net
-  - clck.yandex.com
-  - clck.yandex.net
-  - clck.yango.com
-  - informer.yandex.ru
   - kp-config-smart-tv.akamaized.net
   - kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
-  - log.strm.yandex.ru
-  - mc.yandex.com
-  - mc.yandex.net
-  - mc.yango.com
-  - pixel.yandex.com
   - report.ap.yandex-net.ru
 
 domain_suffix_set:
   - adfox.ru
-  - adfox.yandex.ru
   - admetrica.ru
   - ads.yandex
-  - ads.yandex.ru
-  - adv.yandex.com
-  - adv.yandex.ru
-  - an.yandex.ru
-  - appmetrica.yandex.com
-  - appmetrica.yandex.net
-  - appmetrica.yandex.ru
-  - appmetrica.yango.com
   - berizaryad.ru
   - beru.ru
   - bookmate.ru
-  - bs.yandex.ru
   - cabconnect.org
   - clck.ru
-  - clck.yandex.ru
   - clstorage.net
-  - counter.yandex.ru
   - delivery-club.ru
   - driveawaytaxi.org
   - edadeal.ru
@@ -64,15 +37,9 @@ domain_suffix_set:
   - gogettaxi.org
   - goup.ai
   - hayya.ae
-  - kinopoisk-ru.clstorage.net
   - kinopoisk.ru
-  - kp.yandex.net
   - market.ru
-  - mc.yandex.ru
   - meteum.ai
-  - metrika.yandex.com
-  - metrika.yandex.net
-  - metrika.yandex.ru
   - my-manager-account.com
   - naydex.net
   - nic.yandex
@@ -220,19 +187,19 @@ ip_cidr_set:
   - 95.108.128.0/17
 
 ip_cidr6_set:
-  - 2620:10f:d000::/44
-  - 2a02:6b8:101::/48
-  - 2a02:6b8:20::/48
-  - 2a02:6b8:21::/48
-  - 2a02:6b8:22::/48
-  - 2a02:6b8:4::/48
-  - 2a02:6b8:6::/48
-  - 2a02:6b8:8::/48
-  - 2a02:6b8:9::/48
-  - 2a02:6b8::/29
-  - 2a02:6b8::/32
-  - 2a02:6b8:a::/48
-  - 2a02:6b8:b::/48
-  - 2a02:6b8:c::/48
-  - 2a02:6b8:d::/48
-  - 2a02:6b8:e::/48
+  - '2620:10f:d000::/44'
+  - '2a02:6b8:101::/48'
+  - '2a02:6b8:20::/48'
+  - '2a02:6b8:21::/48'
+  - '2a02:6b8:22::/48'
+  - '2a02:6b8:4::/48'
+  - '2a02:6b8:6::/48'
+  - '2a02:6b8:8::/48'
+  - '2a02:6b8:9::/48'
+  - '2a02:6b8::/29'
+  - '2a02:6b8::/32'
+  - '2a02:6b8:a::/48'
+  - '2a02:6b8:b::/48'
+  - '2a02:6b8:c::/48'
+  - '2a02:6b8:d::/48'
+  - '2a02:6b8:e::/48'

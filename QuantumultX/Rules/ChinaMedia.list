@@ -4,9 +4,9 @@
 # 更新时间：2026-02-09 18:58:17
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Media/DomesticMedia.list
 # LICENSE: MIT
-# 规则统计: 239
+# 规则统计: 228
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 143
+# DOMAIN-SUFFIX: 132
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 13
 # IP-CIDR: 39
@@ -74,17 +74,6 @@ HOST-SUFFIX,biliimg.com,ChinaMedia
 HOST-SUFFIX,biliintl.com,ChinaMedia
 HOST-SUFFIX,cibntv.net,ChinaMedia
 HOST-SUFFIX,corari.com,ChinaMedia
-HOST-SUFFIX,domestic media.cc,ChinaMedia
-HOST-SUFFIX,domestic media.cn,ChinaMedia
-HOST-SUFFIX,domestic media.co,ChinaMedia
-HOST-SUFFIX,domestic media.com,ChinaMedia
-HOST-SUFFIX,domestic media.net,ChinaMedia
-HOST-SUFFIX,domestic media.tv,ChinaMedia
-HOST-SUFFIX,domestic mediagame.cn,ChinaMedia
-HOST-SUFFIX,domestic mediagame.co,ChinaMedia
-HOST-SUFFIX,domestic mediagame.net,ChinaMedia
-HOST-SUFFIX,domestic mediapay.cn,ChinaMedia
-HOST-SUFFIX,domestic mediapay.com,ChinaMedia
 HOST-SUFFIX,dreamcast.hk,ChinaMedia
 HOST-SUFFIX,dyhgames.com,ChinaMedia
 HOST-SUFFIX,e8h2ty.tdum.alibaba.com,ChinaMedia

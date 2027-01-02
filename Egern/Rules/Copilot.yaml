@@ -5,9 +5,9 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
-# 规则统计: 881
-# DOMAIN: 318
-# DOMAIN-SUFFIX: 550
+# 规则统计: 878
+# DOMAIN: 316
+# DOMAIN-SUFFIX: 549
 # DOMAIN-KEYWORD: 5
 # IP-CIDR: 4
 # IP-CIDR6: 2
@@ -30,7 +30,6 @@ domain_set:
   - aigc.s3.amazonaws.com
   - aip.baidubce.com
   - aisandbox-pa-webchannel.clients6.google.com
-  - aisandbox-pa.googleapis.com
   - alkalicore-pa.clients.google.com
   - alkalicore-pa.clients6.google.com
   - alkalimakersuite-pa.clients.google.com
@@ -157,7 +156,6 @@ domain_set:
   - jetski-webchannel.googleapis.com
   - js.stripe.com
   - kieai.redpandaai.co
-  - labs.google
   - labstailwind.pa.googleapis.com
   - lf3-lv-buz.vlabstatic.com
   - lh3.googleusercontent.com
@@ -826,7 +824,6 @@ domain_suffix_set:
   - tongyi.com
   - topview.ai
   - topviewai.app
-  - trae-api-sg.mchost.guru
   - trae.ai
   - trae.cn
   - trae.com.cn
@@ -902,8 +899,8 @@ ip_cidr_set:
   - 64.23.132.171/32
 
 ip_cidr6_set:
-  - 2604:f20::/32
-  - 2607:6bc0::/32
+  - '2604:f20::/32'
+  - '2607:6bc0::/32'
 
 asn_set:
   - '399358'

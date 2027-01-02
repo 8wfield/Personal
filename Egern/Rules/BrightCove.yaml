@@ -6,14 +6,8 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/BrightCove.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/BrightCove.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 17
-# DOMAIN: 3
+# 规则统计: 14
 # DOMAIN-SUFFIX: 14
-
-domain_set:
-  - bcovlive-a.akamaihd.net
-  - bcsecure01-a.akamaihd.net
-  - brightcove.imgix.net
 
 domain_suffix_set:
   - bcove.video

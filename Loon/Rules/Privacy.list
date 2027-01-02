@@ -6,21 +6,18 @@
 # 上游: https://ruleset.skk.moe/List/non_ip/reject-drop.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf
 # LICENSE: CC BY-SA 4.0; AGPL-3.0
-# 规则统计: 40427
-# DOMAIN: 13
-# DOMAIN-SUFFIX: 40395
+# 规则统计: 40419
+# DOMAIN: 10
+# DOMAIN-SUFFIX: 40390
 # DOMAIN-KEYWORD: 2
 # DOMAIN-WILDCARD: 8
 # IP-CIDR: 9
 
-DOMAIN,aepxlg.adobe.com
 DOMAIN,api.segment.io
-DOMAIN,data.bilibili.com
 DOMAIN,dataflow.biliapi.com
 DOMAIN,livewebbs2pcdn.msstatic.com
 DOMAIN,nom.telemetrydeck.com
 DOMAIN,qn-cdnfile1pcdn.msstatic.com
-DOMAIN,stat.youpin.mi.com
 DOMAIN,stats.grafana.org
 DOMAIN,stun.douyucdn.cn
 DOMAIN,stun1.douyucdn.cn
@@ -2894,7 +2891,6 @@ DOMAIN-SUFFIX,a8.toraiz.jp
 DOMAIN-SUFFIX,a8.tour-sys.com
 DOMAIN-SUFFIX,a8.tour.jtrip.co.jp
 DOMAIN-SUFFIX,a8.toyoumo.jp
-DOMAIN-SUFFIX,a8.track.entry.dokoyorimo.com
 DOMAIN-SUFFIX,a8.triple-m.jp
 DOMAIN-SUFFIX,a8.tscubic.com
 DOMAIN-SUFFIX,a8.uchi-iwai.net
@@ -12227,8 +12223,6 @@ DOMAIN-SUFFIX,etwovr.underarmour.eu
 DOMAIN-SUFFIX,etx.indiatimes.com
 DOMAIN-SUFFIX,etznkn.ec-store.net
 DOMAIN-SUFFIX,eu-1-id5-sync.com
-DOMAIN-SUFFIX,eu-mobile.events.data.microsoft.com
-DOMAIN-SUFFIX,eu-office.events.data.microsoft.com
 DOMAIN-SUFFIX,eu.business.samsung.com
 DOMAIN-SUFFIX,eu.cignaglobalhealth.com
 DOMAIN-SUFFIX,eu.gldn.io
@@ -22265,7 +22259,6 @@ DOMAIN-SUFFIX,mit.dws.com
 DOMAIN-SUFFIX,mit.dws.de
 DOMAIN-SUFFIX,mit.postbank.de
 DOMAIN-SUFFIX,mit.researchlog.db.com
-DOMAIN-SUFFIX,mit.researchlog.dbresearch.com
 DOMAIN-SUFFIX,mit.researchlog.dbresearch.de
 DOMAIN-SUFFIX,mit3app.3.dk
 DOMAIN-SUFFIX,mitour.de
@@ -38427,7 +38420,6 @@ DOMAIN-SUFFIX,vonazon.actonservice.com
 DOMAIN-SUFFIX,vonvdn.garden.ne.jp
 DOMAIN-SUFFIX,voqysr.afr-web.co.jp
 DOMAIN-SUFFIX,voroud.wine.com.br
-DOMAIN-SUFFIX,vortex.data.microsoft.com
 DOMAIN-SUFFIX,vortex.hulu.com
 DOMAIN-SUFFIX,vote.speaqapp.com
 DOMAIN-SUFFIX,votedotorg.outvote.io

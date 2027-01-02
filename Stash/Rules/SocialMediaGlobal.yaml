@@ -1,31 +1,19 @@
 # 规则名称: SocialMediaGlobal
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 631
-# DOMAIN: 17
-# DOMAIN-SUFFIX: 614
+# 规则统计: 610
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 605
 
 payload:
-- 'DOMAIN,adblogger.vk.com'
-- 'DOMAIN,adblogger.vk.ru'
-- 'DOMAIN,ads-api.twitter.com'
-- 'DOMAIN,ads.vk.com'
-- 'DOMAIN,ads.vk.ru'
-- 'DOMAIN,adv.vk.ru'
-- 'DOMAIN,advk.vk.ru'
-- 'DOMAIN,analytics.vk.ru'
 - 'DOMAIN,e122475.dscg.akamaiedge.net'
 - 'DOMAIN,fbcdn-a.akamaihd.net'
 - 'DOMAIN,licdn.cn.cdn20.com'
 - 'DOMAIN,linkedin.sc.omtrdc.net'
 - 'DOMAIN,o30969.ingest.us.sentry.io'
-- 'DOMAIN,st-ok-pts.cdn-vk.ru'
-- 'DOMAIN,st-ok.cdn-vk.ru'
-- 'DOMAIN,stats.vk-portal.net'
-- 'DOMAIN,target.vk.com'
 - 'DOMAIN-SUFFIX,9ineverse.com'
 - 'DOMAIN-SUFFIX,aboutfacebook.com'
 - 'DOMAIN-SUFFIX,accessfacebookfromschool.com'
@@ -36,11 +24,8 @@ payload:
 - 'DOMAIN-SUFFIX,acheterdesfollowersinstagram.com'
 - 'DOMAIN-SUFFIX,acheterfollowersinstagram.com'
 - 'DOMAIN-SUFFIX,ads-twitter.com'
-- 'DOMAIN-SUFFIX,adv.vk.com'
 - 'DOMAIN-SUFFIX,advancediddetection.com'
 - 'DOMAIN-SUFFIX,alive.bar'
-- 'DOMAIN-SUFFIX,analytics.facebook.com'
-- 'DOMAIN-SUFFIX,analytics.vk.com'
 - 'DOMAIN-SUFFIX,apiok.ru'
 - 'DOMAIN-SUFFIX,askfacebook.net'
 - 'DOMAIN-SUFFIX,askfacebook.org'
@@ -396,8 +381,6 @@ payload:
 - 'DOMAIN-SUFFIX,gacebook.com'
 - 'DOMAIN-SUFFIX,gameroom.com'
 - 'DOMAIN-SUFFIX,gfacecbook.com'
-- 'DOMAIN-SUFFIX,graph-fallback.instagram.com'
-- 'DOMAIN-SUFFIX,graph.instagram.com'
 - 'DOMAIN-SUFFIX,groups.com'
 - 'DOMAIN-SUFFIX,gyutte.site'
 - 'DOMAIN-SUFFIX,hackerfacebook.com'
@@ -516,8 +499,6 @@ payload:
 - 'DOMAIN-SUFFIX,mobilefacebook.com'
 - 'DOMAIN-SUFFIX,mof.kemomi.me'
 - 'DOMAIN-SUFFIX,moneywithfacebook.com'
-- 'DOMAIN-SUFFIX,ms.vk.com'
-- 'DOMAIN-SUFFIX,ms.vk.ru'
 - 'DOMAIN-SUFFIX,msk.ilnk.info'
 - 'DOMAIN-SUFFIX,msk.kitazawa.me'
 - 'DOMAIN-SUFFIX,mvk.com'
@@ -549,7 +530,6 @@ payload:
 - 'DOMAIN-SUFFIX,opencreate.org'
 - 'DOMAIN-SUFFIX,pawoo.net'
 - 'DOMAIN-SUFFIX,periscope.tv'
-- 'DOMAIN-SUFFIX,pixel.facebook.com'
 - 'DOMAIN-SUFFIX,pscp.tv'
 - 'DOMAIN-SUFFIX,reachtheworldonfacebook.com'
 - 'DOMAIN-SUFFIX,redkix.com'
@@ -560,7 +540,6 @@ payload:
 - 'DOMAIN-SUFFIX,supportfacebook.com'
 - 'DOMAIN-SUFFIX,sushi.ski'
 - 'DOMAIN-SUFFIX,t.co'
-- 'DOMAIN-SUFFIX,target.vk.ru'
 - 'DOMAIN-SUFFIX,tellapart.com'
 - 'DOMAIN-SUFFIX,terragraph.com'
 - 'DOMAIN-SUFFIX,tfbnw.net'

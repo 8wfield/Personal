@@ -6,7 +6,7 @@
 # 上游: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/anthropic.list
 # 上游: https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/refs/heads/master/Anthropic.yaml
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 47
+# 规则统计: 52
 # DOMAIN: 9
 # DOMAIN-SUFFIX: 32
 # DOMAIN-KEYWORD: 3
@@ -62,3 +62,8 @@ DOMAIN-SUFFIX,statsigapi.net
 IP-ASN,399358,no-resolve
 IP-CIDR,160.79.104.0/21,no-resolve
 IP-CIDR6,2607:6bc0::/32,no-resolve
+PROCESS-NAME,Claude
+PROCESS-NAME,Claude.exe
+PROCESS-NAME,claude
+PROCESS-NAME,claude.exe
+PROCESS-NAME,cowork-svc.exe

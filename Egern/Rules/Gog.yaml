@@ -5,14 +5,13 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Gog.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 14
-# DOMAIN: 3
-# DOMAIN-SUFFIX: 11
+# 规则统计: 7
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 5
 
 domain_set:
   - gog-cdn-lumen.secure2.footprint.net
   - gog-cdn.akamaized.net
-  - gog.qtlglb.com
 
 domain_suffix_set:
   - gog-services.com
@@ -20,9 +19,3 @@ domain_suffix_set:
   - gog.com
   - gog.qtlglb.com
   - gogalaxy.com
-  - gogalaxy.gog-statics.com
-  - insights-collector.gog.com
-  - menu-static.gog-statics.com
-  - productcard.gog-statics.com
-  - static-login.gog-statics.com
-  - www4-static.gog-statics.com

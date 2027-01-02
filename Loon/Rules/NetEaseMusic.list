@@ -8,20 +8,16 @@
 # 上游: https://raw.githubusercontent.com/Mazetsz/ACL4SSR/master/Clash/NetEaseCloudMusic.list
 # 上游: https://ruleset.skk.moe/List/non_ip/neteasemusic.conf
 # LICENSE: CC BY-SA 4.0; 未声明许可证; AGPL-3.0
-# 规则统计: 52
+# 规则统计: 48
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 13
+# DOMAIN-SUFFIX: 9
 # USER-AGENT: 3
 # IP-CIDR: 35
 
 DOMAIN,netease.ugcvideoss.ourdvs.com
 DOMAIN-SUFFIX,163yun.com
 DOMAIN-SUFFIX,api.iplay.163.com
-DOMAIN-SUFFIX,apm.music.163.com
-DOMAIN-SUFFIX,apm3.music.163.com
 DOMAIN-SUFFIX,hz.netease.com
-DOMAIN-SUFFIX,interface.music.163.com
-DOMAIN-SUFFIX,interface3.music.163.com
 DOMAIN-SUFFIX,mam.netease.com
 DOMAIN-SUFFIX,music.126.com
 DOMAIN-SUFFIX,music.126.net

@@ -7,7 +7,7 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/OneDrive.yaml
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/OneDrive.list
 # LICENSE: MIT; CC BY-SA 4.0
-# 规则统计: 22
+# 规则统计: 24
 # DOMAIN-SUFFIX: 19
 # DOMAIN-KEYWORD: 3
 # PROCESS-NAME: 2
@@ -34,3 +34,5 @@ DOMAIN-SUFFIX,skydrive.wns.windows.com
 DOMAIN-SUFFIX,spoprod-a.akamaihd.net
 DOMAIN-SUFFIX,storage.live.com
 DOMAIN-SUFFIX,storage.msn.com
+PROCESS-NAME,OneDrive
+PROCESS-NAME,OneDriveUpdater

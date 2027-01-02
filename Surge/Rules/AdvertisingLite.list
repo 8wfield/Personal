@@ -5,8 +5,8 @@
 # 上游: https://ruleset.skk.moe/List/domainset/reject.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/reject.conf
 # LICENSE: AGPL-3.0
-# 规则统计: 157178
-# DOMAIN: 1152
+# 规则统计: 157174
+# DOMAIN: 1148
 # DOMAIN-SUFFIX: 155806
 # DOMAIN-KEYWORD: 151
 # DOMAIN-WILDCARD: 15
@@ -449,7 +449,6 @@ DOMAIN,doh.iqiyi.com
 DOMAIN,doh.ptqy.gitv.tv
 DOMAIN,doh.zjurl.cn
 DOMAIN,donate.wikimedia.org
-DOMAIN,dotserver.douyucdn.cn
 DOMAIN,download.wan.sohu.com
 DOMAIN,dp.im.weibo.cn
 DOMAIN,dp3.qq.com
@@ -572,8 +571,6 @@ DOMAIN,httpdns.alicdn.com
 DOMAIN,httpdns.baidu.com
 DOMAIN,httpdns.baidubce.com
 DOMAIN,httpdns.bcelive.com
-DOMAIN,httpdns.bilivideo.com
-DOMAIN,httpdns.browser.miui.com
 DOMAIN,httpdns.c.cdnhwc2.com
 DOMAIN,httpdns.calorietech.com
 DOMAIN,httpdns.cctv.com
@@ -937,7 +934,6 @@ DOMAIN,sdkconfig.video.qq.com
 DOMAIN,sdkinit.taobao.com
 DOMAIN,sentry.d.mi.com
 DOMAIN,sentry.netease.com
-DOMAIN,serveraddr.service.kugou.com
 DOMAIN,sf0.market.xiaomi.com
 DOMAIN,shoes.app-xae.xiaomi.com
 DOMAIN,short-video.kakamobi.cn
@@ -157185,8 +157181,8 @@ IP-CIDR,47.101.175.206/32,no-resolve
 IP-CIDR,59.111.239.61/32,no-resolve
 IP-CIDR,59.111.239.62/32,no-resolve
 IP-CIDR,59.82.99.47/32,no-resolve
-IP-CIDR6,2402:4e00:1200:ed00::9089:6dac:96b6/128,no-resolve
-IP-CIDR6,2402:4e00:1900:1700::9554:1ad9:c3a/128,no-resolve
+IP-CIDR6,2402:4e00:1200:ed00:0:9089:6dac:96b6/128,no-resolve
+IP-CIDR6,2402:4e00:1900:1700:0:9554:1ad9:c3a/128,no-resolve
 IP-CIDR6,2402:db40:5100:1011::5/128,no-resolve
 IP-CIDR6,240e:928:1400:10::25/128,no-resolve
 URL-REGEX,/\d+/resolve

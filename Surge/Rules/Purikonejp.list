@@ -5,11 +5,9 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Purikonejp.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 5
-# DOMAIN: 1
+# 规则统计: 4
 # DOMAIN-SUFFIX: 4
 
-DOMAIN,prd-priconne-redive.akamaized.net
 DOMAIN-SUFFIX,api-priconne-redive.cygames.jp
 DOMAIN-SUFFIX,omotenashi.cygames.jp
 DOMAIN-SUFFIX,prd-priconne-redive.akamaized.net

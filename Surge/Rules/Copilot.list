@@ -5,9 +5,9 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
-# 规则统计: 881
-# DOMAIN: 318
-# DOMAIN-SUFFIX: 550
+# 规则统计: 903
+# DOMAIN: 316
+# DOMAIN-SUFFIX: 549
 # DOMAIN-KEYWORD: 5
 # IP-CIDR: 4
 # IP-CIDR6: 2
@@ -27,7 +27,6 @@ DOMAIN,aida.googleapis.com
 DOMAIN,aigc.s3.amazonaws.com
 DOMAIN,aip.baidubce.com
 DOMAIN,aisandbox-pa-webchannel.clients6.google.com
-DOMAIN,aisandbox-pa.googleapis.com
 DOMAIN,alkalicore-pa.clients.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients.google.com
@@ -154,7 +153,6 @@ DOMAIN,integrate.api.nvidia.com
 DOMAIN,jetski-webchannel.googleapis.com
 DOMAIN,js.stripe.com
 DOMAIN,kieai.redpandaai.co
-DOMAIN,labs.google
 DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,lf3-lv-buz.vlabstatic.com
 DOMAIN,lh3.googleusercontent.com
@@ -826,7 +824,6 @@ DOMAIN-SUFFIX,tongyi.aliyun.com
 DOMAIN-SUFFIX,tongyi.com
 DOMAIN-SUFFIX,topview.ai
 DOMAIN-SUFFIX,topviewai.app
-DOMAIN-SUFFIX,trae-api-sg.mchost.guru
 DOMAIN-SUFFIX,trae.ai
 DOMAIN-SUFFIX,trae.cn
 DOMAIN-SUFFIX,trae.com.cn
@@ -895,3 +892,28 @@ IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2604:f20::/32,no-resolve
 IP-CIDR6,2607:6bc0::/32,no-resolve
+PROCESS-NAME,Antigravity
+PROCESS-NAME,Antigravity.exe
+PROCESS-NAME,Augment
+PROCESS-NAME,Augment.exe
+PROCESS-NAME,ChatGPT
+PROCESS-NAME,ChatGPT.exe
+PROCESS-NAME,Claude
+PROCESS-NAME,Claude.exe
+PROCESS-NAME,Codex
+PROCESS-NAME,Codex.exe
+PROCESS-NAME,Cursor
+PROCESS-NAME,Cursor.exe
+PROCESS-NAME,Windsurf
+PROCESS-NAME,Windsurf.exe
+PROCESS-NAME,agy
+PROCESS-NAME,agy.exe
+PROCESS-NAME,antigravity
+PROCESS-NAME,augment
+PROCESS-NAME,chatgpt
+PROCESS-NAME,claude
+PROCESS-NAME,claude.exe
+PROCESS-NAME,codex
+PROCESS-NAME,cowork-svc.exe
+PROCESS-NAME,cursor
+PROCESS-NAME,windsurf

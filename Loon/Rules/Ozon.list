@@ -1,31 +1,12 @@
 # 规则名称: Ozon
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 63
-# DOMAIN: 18
+# 规则统计: 45
 # DOMAIN-SUFFIX: 45
 
-DOMAIN,ad.ozone.ru
-DOMAIN,adv.ozon.ru
-DOMAIN,agency-adv.ozon.ru
-DOMAIN,analytics-adv.ozon.ru
-DOMAIN,beginners-adv.ozon.ru
-DOMAIN,google-analytics-suite.ozon.ru
-DOMAIN,loyalnost-adv.ozon.ru
-DOMAIN,new-adv.ozon.ru
-DOMAIN,prodvizhenie-adv.ozon.ru
-DOMAIN,questions-adv.ozon.ru
-DOMAIN,sentry.ozon.ru
-DOMAIN,xapi.ozon.by
-DOMAIN,xapi.ozon.com
-DOMAIN,xapi.ozon.com.by
-DOMAIN,xapi.ozon.com.kz
-DOMAIN,xapi.ozon.kz
-DOMAIN,xapi.ozon.ru
-DOMAIN,xapi.ozonru.me
 DOMAIN-SUFFIX,ewisdom.us.kg
 DOMAIN-SUFFIX,o-courier.ru
 DOMAIN-SUFFIX,o3.ru

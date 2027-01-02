@@ -8,9 +8,9 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Steam.list
 # 上游: https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Steam.yaml
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 98
-# DOMAIN: 19
-# DOMAIN-SUFFIX: 64
+# 规则统计: 81
+# DOMAIN: 6
+# DOMAIN-SUFFIX: 60
 # DOMAIN-KEYWORD: 3
 # IP-CIDR: 12
 
@@ -18,29 +18,13 @@ no_resolve: true
 
 domain_set:
   - a4e8s8k3.map2.ssl.hwcdn.net
-  - alibaba.cdn.steampipe.steamcontent.com
-  - f3b7q2p3.ssl.hwcdn.net
   - lv.queniujq.cn
-  - steambroadcast.akamaized.net
-  - steamcdn-a.akamaihd.net
   - steamcloudsweden.blob.core.windows.net
-  - steamcommunity-a.akamaihd.net
   - steamcommunity-a.akamaihd.net.edgesuite.net
-  - steammobile.akamaized.net
-  - steampipe-kr.akamaized.net
-  - steampipe-partner.akamaized.net
-  - steampipe.akamaized.net
-  - steamstore-a.akamaihd.net
   - steamugcquincy.blob.core.windows.net
-  - steamusercontent-a.akamaihd.net
-  - steamuserimages-a.akamaihd.net
-  - steamvideo-a.akamaihd.net
   - xz.pphimalayanrt.com
 
 domain_suffix_set:
-  - cdn-ali.content.steamchina.com
-  - cdn-qc.content.steamchina.com
-  - cdn-ws.content.steamchina.com
   - client-update.queniuqe.com
   - csgo.com.cn
   - csgo.wmsj.cn
@@ -85,7 +69,6 @@ domain_suffix_set:
   - steampipe-kr.akamaized.net
   - steampipe-partner.akamaized.net
   - steampipe.akamaized.net
-  - steampipe.steamcontent.tnkjmec.com
   - steampowered.com
   - steampowered.com.8686c.com
   - steamserver.net

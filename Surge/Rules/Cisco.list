@@ -6,12 +6,9 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Cisco.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Cisco.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 123
-# DOMAIN: 2
+# 规则统计: 121
 # DOMAIN-SUFFIX: 121
 
-DOMAIN,cisco.evergage.com
-DOMAIN,ciscolivehls-i.akamaihd.net
 DOMAIN-SUFFIX,academynetriders.com
 DOMAIN-SUFFIX,app-dynamics.com
 DOMAIN-SUFFIX,appdynamics.co.uk

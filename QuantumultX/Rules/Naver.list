@@ -6,9 +6,9 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Naver.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Naver.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 249
+# 规则统计: 248
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 52
+# DOMAIN-SUFFIX: 51
 # USER-AGENT: 1
 # IP-CIDR: 144
 # IP-CIDR6: 50
@@ -30,7 +30,6 @@ HOST-SUFFIX,line-cdn.net,Naver
 HOST-SUFFIX,line-scdn.net,Naver
 HOST-SUFFIX,line.biz,Naver
 HOST-SUFFIX,line.me,Naver
-HOST-SUFFIX,line.naver.jp,Naver
 HOST-SUFFIX,linecorp.com,Naver
 HOST-SUFFIX,linefriends.com,Naver
 HOST-SUFFIX,linefriends.com.tw,Naver

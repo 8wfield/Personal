@@ -4,10 +4,11 @@
 # 更新时间：2026-12-28 15:41:48
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/iTalkBB.list
 # LICENSE: 未声明许可证
-# 规则统计: 3
+# 规则统计: 4
 # DOMAIN-SUFFIX: 3
 # PROCESS-NAME: 1
 
 DOMAIN-SUFFIX,api.tv.colnv.com
 DOMAIN-SUFFIX,italkbb.com
 DOMAIN-SUFFIX,italkbbtv.com
+PROCESS-NAME,com.italkbbtv.phone

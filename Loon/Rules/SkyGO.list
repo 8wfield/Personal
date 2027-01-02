@@ -4,14 +4,13 @@
 # 更新时间：2026-12-28 15:41:48
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/SkyGO.list
 # LICENSE: 未声明许可证
-# 规则统计: 17
-# DOMAIN: 4
+# 规则统计: 16
+# DOMAIN: 3
 # DOMAIN-SUFFIX: 10
 # DOMAIN-KEYWORD: 3
 
 DOMAIN,7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com
 DOMAIN,clientstream.launchdarkly.com
-DOMAIN,sky.com
 DOMAIN,sky.com.ssl.d1.sc.omtrdc.net
 DOMAIN-KEYWORD,bskyb
 DOMAIN-KEYWORD,skygo

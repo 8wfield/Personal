@@ -6,14 +6,8 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Kuaishou.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/KuaiShou.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 694
-# DOMAIN: 3
-# DOMAIN-SUFFIX: 691
-
-domain_set:
-  - apilog-web.acfun.cn
-  - log-sdk.gifshow.com
-  - wlog.kuaishou.com
+# 规则统计: 689
+# DOMAIN-SUFFIX: 689
 
 domain_suffix_set:
   - 00y9334535.com
@@ -205,8 +199,6 @@ domain_suffix_set:
   - diyiyt.com
   - doutianshequ.com
   - dqf14u8573.com
-  - e.kuaishou.cn
-  - e.kuaishou.com
   - e1evh0lp4n.com
   - e84p8174c7.com
   - e9x51y8t91.com

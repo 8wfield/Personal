@@ -1,12 +1,12 @@
 # 规则名称: Azure
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 154
+# 规则统计: 153
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 152
+# DOMAIN-SUFFIX: 151
 
 HOST,azure.microsoft.com,Azure
 HOST,azuremarketplace.microsoft.com,Azure
@@ -17,7 +17,6 @@ HOST-SUFFIX,aadrm.cn,Azure
 HOST-SUFFIX,aadrm.com,Azure
 HOST-SUFFIX,aggresmart.com,Azure
 HOST-SUFFIX,apihub-internal.cn,Azure
-HOST-SUFFIX,applicationinsights.azure.com,Azure
 HOST-SUFFIX,appserviceenvironment.cn,Azure
 HOST-SUFFIX,azchcdna.com,Azure
 HOST-SUFFIX,azchcdnb.com,Azure

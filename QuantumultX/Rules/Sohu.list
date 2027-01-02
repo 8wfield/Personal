@@ -5,8 +5,8 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Sohu.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 83
-# DOMAIN-SUFFIX: 83
+# 规则统计: 67
+# DOMAIN-SUFFIX: 67
 
 HOST-SUFFIX,17173.com,Sohu
 HOST-SUFFIX,17173cdn.com,Sohu
@@ -15,13 +15,7 @@ HOST-SUFFIX,1ycdn.com,Sohu
 HOST-SUFFIX,56.com,Sohu
 HOST-SUFFIX,56img.com,Sohu
 HOST-SUFFIX,acoloo.com,Sohu
-HOST-SUFFIX,adnet.sohu.com,Sohu
-HOST-SUFFIX,ads.sohu.com,Sohu
-HOST-SUFFIX,adv-sv-show.focus.cn,Sohu
-HOST-SUFFIX,adv-sv-stat.focus.cn,Sohu
-HOST-SUFFIX,assp.sohu.com,Sohu
 HOST-SUFFIX,baokang.com,Sohu
-HOST-SUFFIX,bdu.focus.cn,Sohu
 HOST-SUFFIX,changyou.com,Sohu
 HOST-SUFFIX,cy.com,Sohu
 HOST-SUFFIX,didipai.com,Sohu
@@ -30,7 +24,6 @@ HOST-SUFFIX,domeos.cn,Sohu
 HOST-SUFFIX,domeos.com.cn,Sohu
 HOST-SUFFIX,focus-img.cn,Sohu
 HOST-SUFFIX,focus.cn,Sohu
-HOST-SUFFIX,fpb.sohu.com,Sohu
 HOST-SUFFIX,gfeel.com.cn,Sohu
 HOST-SUFFIX,ggoplay.com,Sohu
 HOST-SUFFIX,ggowan.com,Sohu
@@ -38,22 +31,14 @@ HOST-SUFFIX,go2map.com,Sohu
 HOST-SUFFIX,goodfeel.cn,Sohu
 HOST-SUFFIX,hixiaoe.com,Sohu
 HOST-SUFFIX,imancheng.cn,Sohu
-HOST-SUFFIX,imp.go.sohu.com,Sohu
 HOST-SUFFIX,itc.cn,Sohu
 HOST-SUFFIX,itc.com.cn,Sohu
 HOST-SUFFIX,k.sohu,Sohu
 HOST-SUFFIX,kuaizhan.com,Sohu
-HOST-SUFFIX,m.aty.sohu.com,Sohu
 HOST-SUFFIX,m.sohu,Sohu
-HOST-SUFFIX,p.aty.sohu.com,Sohu
 HOST-SUFFIX,pinyin.cn,Sohu
 HOST-SUFFIX,playcool.com,Sohu
-HOST-SUFFIX,pv.hd.sohu.com,Sohu
-HOST-SUFFIX,pv.sohu.com,Sohu
 HOST-SUFFIX,qd.ink,Sohu
-HOST-SUFFIX,qpb.sohu.com,Sohu
-HOST-SUFFIX,qpb1.sohu.com,Sohu
-HOST-SUFFIX,reke.at.sohu.com,Sohu
 HOST-SUFFIX,sg.cn,Sohu
 HOST-SUFFIX,sgyeyou.com,Sohu
 HOST-SUFFIX,sgyouxi.com,Sohu
@@ -81,7 +66,6 @@ HOST-SUFFIX,soso.com.cn,Sohu
 HOST-SUFFIX,sososnap.com,Sohu
 HOST-SUFFIX,t.sohu,Sohu
 HOST-SUFFIX,teemo.cn,Sohu
-HOST-SUFFIX,track.sohu.com,Sohu
 HOST-SUFFIX,tv.sohu,Sohu
 HOST-SUFFIX,v.sohu,Sohu
 HOST-SUFFIX,wowenwen.com,Sohu

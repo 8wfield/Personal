@@ -5,17 +5,15 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/tugepaopao/Image-Storage/master/rule/QuantumultX/pikpak.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 23
+# 规则统计: 14
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 21
+# DOMAIN-SUFFIX: 12
 # DOMAIN-KEYWORD: 1
 
 domain_set:
   - o4504926511693824.ingest.sentry.io
 
 domain_suffix_set:
-  - api-drive.mypikpak.com
-  - config.mypikpak.com
   - dlandroid.rcv.sandai.net
   - hub5idx.v6.shub.sandai.net
   - hub5pn.wap.sandai.net
@@ -28,13 +26,6 @@ domain_suffix_set:
   - pikpak.io
   - pikpak.me
   - pikpakdrive.com
-  - static.mypikpak.com
-  - user.mypikpak.com
-  - vod0049-aliyun18-vip-lixian.mypikpak.com
-  - vod0050-aliyun18-vip-lixian.mypikpak.com
-  - vod0051-aliyun18-vip-lixian.mypikpak.com
-  - vod0393-aliyun18-vip-lixian.mypikpak.com
-  - vod0395-aliyun18-vip-lixian.mypikpak.com
 
 domain_keyword_set:
   - mypikpak

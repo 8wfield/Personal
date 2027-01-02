@@ -1,16 +1,15 @@
 # 规则名称: ESET
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 9
+# 规则统计: 8
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 7
+# DOMAIN-SUFFIX: 6
 
 HOST,epc-de-agent-proxy.germanywestcentral.cloudapp.azure.com,ESET
 HOST,eset-prod-ca48648d0ce7cadf.elb.eu-central-1.amazonaws.com,ESET
-HOST-SUFFIX,cn.eset.com,ESET
 HOST-SUFFIX,e5.sk,ESET
 HOST-SUFFIX,eset.com,ESET
 HOST-SUFFIX,eset.eu,ESET

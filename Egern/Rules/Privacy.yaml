@@ -6,9 +6,9 @@
 # 上游: https://ruleset.skk.moe/List/non_ip/reject-drop.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf
 # LICENSE: CC BY-SA 4.0; AGPL-3.0
-# 规则统计: 40427
-# DOMAIN: 13
-# DOMAIN-SUFFIX: 40395
+# 规则统计: 40419
+# DOMAIN: 10
+# DOMAIN-SUFFIX: 40390
 # DOMAIN-KEYWORD: 2
 # DOMAIN-WILDCARD: 8
 # IP-CIDR: 9
@@ -16,14 +16,11 @@
 no_resolve: true
 
 domain_set:
-  - aepxlg.adobe.com
   - api.segment.io
-  - data.bilibili.com
   - dataflow.biliapi.com
   - livewebbs2pcdn.msstatic.com
   - nom.telemetrydeck.com
   - qn-cdnfile1pcdn.msstatic.com
-  - stat.youpin.mi.com
   - stats.grafana.org
   - stun.douyucdn.cn
   - stun1.douyucdn.cn
@@ -2897,7 +2894,6 @@ domain_suffix_set:
   - a8.tour-sys.com
   - a8.tour.jtrip.co.jp
   - a8.toyoumo.jp
-  - a8.track.entry.dokoyorimo.com
   - a8.triple-m.jp
   - a8.tscubic.com
   - a8.uchi-iwai.net
@@ -12230,8 +12226,6 @@ domain_suffix_set:
   - etx.indiatimes.com
   - etznkn.ec-store.net
   - eu-1-id5-sync.com
-  - eu-mobile.events.data.microsoft.com
-  - eu-office.events.data.microsoft.com
   - eu.business.samsung.com
   - eu.cignaglobalhealth.com
   - eu.gldn.io
@@ -22268,7 +22262,6 @@ domain_suffix_set:
   - mit.dws.de
   - mit.postbank.de
   - mit.researchlog.db.com
-  - mit.researchlog.dbresearch.com
   - mit.researchlog.dbresearch.de
   - mit3app.3.dk
   - mitour.de
@@ -23038,7 +23031,7 @@ domain_suffix_set:
   - nu.esri.nl
   - nucgsx.indestructibleshoes.com
   - nukktn.dorko.hu
-  - null
+  - 'null'
   - numbers.monthlyphotos.com
   - nums.upscale.app
   - nuquds.citizenwatch.com
@@ -38430,7 +38423,6 @@ domain_suffix_set:
   - vonvdn.garden.ne.jp
   - voqysr.afr-web.co.jp
   - voroud.wine.com.br
-  - vortex.data.microsoft.com
   - vortex.hulu.com
   - vote.speaqapp.com
   - votedotorg.outvote.io
@@ -40428,18 +40420,18 @@ domain_suffix_set:
   - zzsqqx.shopjapan.co.jp
 
 domain_keyword_set:
-  - -p2p-v2.pull.yximgs.com
-  - -p2p.pull.yximgs.com
+  - '-p2p-v2.pull.yximgs.com'
+  - '-p2p.pull.yximgs.com'
 
 domain_wildcard_set:
-  - dyp2p-*.douyucdn.cn
-  - f-log*.grammarly.io
-  - p2p*.qq.com
-  - p2p-*.douyucdn.cn
-  - p2pchunk-*.douyucdn.cn
-  - p2plive-*.douyucdn.cn
-  - stun*.douyucdn.cn
-  - upos-sz-302*.bilivideo.com
+  - 'dyp2p-*.douyucdn.cn'
+  - 'f-log*.grammarly.io'
+  - 'p2p*.qq.com'
+  - 'p2p-*.douyucdn.cn'
+  - 'p2pchunk-*.douyucdn.cn'
+  - 'p2plive-*.douyucdn.cn'
+  - 'stun*.douyucdn.cn'
+  - 'upos-sz-302*.bilivideo.com'
 
 ip_cidr_set:
   - 0.0.0.1/32

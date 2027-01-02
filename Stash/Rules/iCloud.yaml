@@ -6,8 +6,8 @@
 # 上游: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/icloud.txt
 # 上游: https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/icloud.txt
 # LICENSE: MIT; GPL-3.0
-# 规则统计: 56
-# DOMAIN-SUFFIX: 56
+# 规则统计: 53
+# DOMAIN-SUFFIX: 53
 
 payload:
 - 'DOMAIN-SUFFIX,apple-icloud.cn'
@@ -59,9 +59,6 @@ payload:
 - 'DOMAIN-SUFFIX,icloudsecure.net'
 - 'DOMAIN-SUFFIX,icloudsetup.com'
 - 'DOMAIN-SUFFIX,ios-icloud.com'
-- 'DOMAIN-SUFFIX,mask-api.icloud.com'
-- 'DOMAIN-SUFFIX,mask-h2.icloud.com'
-- 'DOMAIN-SUFFIX,mask.icloud.com'
 - 'DOMAIN-SUFFIX,me.com'
 - 'DOMAIN-SUFFIX,myicloud.net'
 - 'DOMAIN-SUFFIX,mylcloud.net'

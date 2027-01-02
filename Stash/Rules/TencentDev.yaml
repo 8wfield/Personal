@@ -1,14 +1,13 @@
 # 规则名称: TencentDev
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 16
-# DOMAIN-SUFFIX: 16
+# 规则统计: 15
+# DOMAIN-SUFFIX: 15
 
 payload:
-- 'DOMAIN-SUFFIX,badjs.weixinbridge.com'
 - 'DOMAIN-SUFFIX,cnb.cool'
 - 'DOMAIN-SUFFIX,cnb.space'
 - 'DOMAIN-SUFFIX,coding.me'

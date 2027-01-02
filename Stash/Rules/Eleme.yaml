@@ -5,11 +5,10 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Eleme.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 18
-# DOMAIN-SUFFIX: 18
+# 规则统计: 15
+# DOMAIN-SUFFIX: 15
 
 payload:
-- 'DOMAIN-SUFFIX,adashx.ut.ele.me'
 - 'DOMAIN-SUFFIX,doservice.com'
 - 'DOMAIN-SUFFIX,ele.me'
 - 'DOMAIN-SUFFIX,ele.to'
@@ -22,8 +21,6 @@ payload:
 - 'DOMAIN-SUFFIX,fengniaojipei.net'
 - 'DOMAIN-SUFFIX,fengniaopaotui.cn'
 - 'DOMAIN-SUFFIX,fengniaozhongbao.cn'
-- 'DOMAIN-SUFFIX,h-adashx.ut.ele.me'
-- 'DOMAIN-SUFFIX,v6-adashx.ut.ele.me'
 - 'DOMAIN-SUFFIX,xingxuanwaimai.com'
 - 'DOMAIN-SUFFIX,xyzele.com'
 - 'DOMAIN-SUFFIX,youcaishop.cn'

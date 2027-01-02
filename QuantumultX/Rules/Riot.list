@@ -5,11 +5,10 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Riot.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 77
-# DOMAIN: 2
+# 规则统计: 76
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 75
 
-HOST,lolstatic-a.akamaihd.net,Riot
 HOST,riotgamespatcher-a.akamaihd.net,Riot
 HOST-SUFFIX,arcane.com,Riot
 HOST-SUFFIX,bandletale.com,Riot

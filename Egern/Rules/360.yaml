@@ -2,12 +2,11 @@
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
 # 更新时间：2026-12-28 15:41:48
-# 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/360.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/360.list
-# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 288
-# DOMAIN-SUFFIX: 288
+# LICENSE: CC BY-SA 4.0; 未声明许可证
+# 规则统计: 279
+# DOMAIN-SUFFIX: 279
 
 domain_suffix_set:
   - 0360.cn
@@ -122,7 +121,6 @@ domain_suffix_set:
   - bogg4.cn
   - brmnq.com
   - by0pq.cn
-  - c.sayhi.360.cn
   - c30tu.cn
   - c4vxy.cn
   - c8bjj.cn
@@ -160,8 +158,6 @@ domain_suffix_set:
   - f1bbu.cn
   - f3n0k.cn
   - fc7eh.cn
-  - fenxi.360.cn
-  - fenxi.com
   - fie1i.cn
   - fihlx.cn
   - fm18l.cn
@@ -188,13 +184,10 @@ domain_suffix_set:
   - kouxin.cn
   - kouxin.com
   - kouxin.net
-  - lianmeng.360.cn
   - ludashi.com
   - luyou360.cn
-  - mediav.com
   - mgamer.cn
   - monidata.com
-  - mvad.com
   - n.cn
   - namiso.com
   - ncfimg.com
@@ -250,9 +243,6 @@ domain_suffix_set:
   - qiyuns3.cn
   - qiyuns3.com
   - qss-lb.com
-  - s.360.cn
-  - s.so.360.cn
-  - s.union.360.cn
   - safe-lb.com
   - securityinsight.com
   - securityinsight.com.cn

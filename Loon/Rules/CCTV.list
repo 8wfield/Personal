@@ -6,10 +6,9 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/CCTV.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/CCTV.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 52
-# DOMAIN-SUFFIX: 52
+# 规则统计: 51
+# DOMAIN-SUFFIX: 51
 
-DOMAIN-SUFFIX,ad.cctv.com
 DOMAIN-SUFFIX,cctv.cn
 DOMAIN-SUFFIX,cctv.com
 DOMAIN-SUFFIX,cctv.com.cn

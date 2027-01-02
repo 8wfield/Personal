@@ -5,8 +5,8 @@
 # 上游: https://ruleset.skk.moe/List/domainset/reject.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/reject.conf
 # LICENSE: AGPL-3.0
-# 规则统计: 157178
-# DOMAIN: 1152
+# 规则统计: 157174
+# DOMAIN: 1148
 # DOMAIN-SUFFIX: 155806
 # DOMAIN-KEYWORD: 151
 # DOMAIN-WILDCARD: 15
@@ -452,7 +452,6 @@ domain_set:
   - doh.ptqy.gitv.tv
   - doh.zjurl.cn
   - donate.wikimedia.org
-  - dotserver.douyucdn.cn
   - download.wan.sohu.com
   - dp.im.weibo.cn
   - dp3.qq.com
@@ -575,8 +574,6 @@ domain_set:
   - httpdns.baidu.com
   - httpdns.baidubce.com
   - httpdns.bcelive.com
-  - httpdns.bilivideo.com
-  - httpdns.browser.miui.com
   - httpdns.c.cdnhwc2.com
   - httpdns.calorietech.com
   - httpdns.cctv.com
@@ -940,7 +937,6 @@ domain_set:
   - sdkinit.taobao.com
   - sentry.d.mi.com
   - sentry.netease.com
-  - serveraddr.service.kugou.com
   - sf0.market.xiaomi.com
   - shoes.app-xae.xiaomi.com
   - short-video.kakamobi.cn
@@ -156979,39 +156975,39 @@ domain_suffix_set:
   - zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
 
 domain_keyword_set:
-  - -ad.a.yximgs.com
-  - -ad.ixigua.com
-  - -ad.sm.cn
-  - -ad.video.yximgs.com
-  - -ad.wtzw.com
-  - -adnow.com
-  - -adrevenue.appsflyersdk.com
-  - -ads.realmemobile.com
-  - -analytics-events.apple.com
-  - -attr.appsflyersdk.com
-  - -be-pack-sign.pglstatp-toutiao.com
-  - -be-pack.pglstatp-toutiao.com
-  - -business.vodafone.com
-  - -fin.meituan.com
-  - -go.experian.com
-  - -launches.appsflyersdk.com
-  - -logging.nextmedia.com
-  - -logsdk.kwai-pro.com
-  - -mktg.vodafone.com
-  - -normal.zijieapi.com
-  - -pia.appsflyersdk.com
-  - -rtb.gravite.net
-  - -s2s.sensic.net
-  - -skadsdkless.appsflyersdk.com
-  - -spiky.clevertap-prod.com
-  - -ss.checkoutera.com
-  - -tracker.biliapi.net
-  - -txtagstore
-  - -ulog.ksapisrv.com
-  - -ulog.kwai-pro.com
-  - -ulog.region.kwai-pro.com
-  - -ulogl2.kwai-pro.com
-  - -ulogl2.kwaipros.com
+  - '-ad.a.yximgs.com'
+  - '-ad.ixigua.com'
+  - '-ad.sm.cn'
+  - '-ad.video.yximgs.com'
+  - '-ad.wtzw.com'
+  - '-adnow.com'
+  - '-adrevenue.appsflyersdk.com'
+  - '-ads.realmemobile.com'
+  - '-analytics-events.apple.com'
+  - '-attr.appsflyersdk.com'
+  - '-be-pack-sign.pglstatp-toutiao.com'
+  - '-be-pack.pglstatp-toutiao.com'
+  - '-business.vodafone.com'
+  - '-fin.meituan.com'
+  - '-go.experian.com'
+  - '-launches.appsflyersdk.com'
+  - '-logging.nextmedia.com'
+  - '-logsdk.kwai-pro.com'
+  - '-mktg.vodafone.com'
+  - '-normal.zijieapi.com'
+  - '-pia.appsflyersdk.com'
+  - '-rtb.gravite.net'
+  - '-s2s.sensic.net'
+  - '-skadsdkless.appsflyersdk.com'
+  - '-spiky.clevertap-prod.com'
+  - '-ss.checkoutera.com'
+  - '-tracker.biliapi.net'
+  - '-txtagstore'
+  - '-ulog.ksapisrv.com'
+  - '-ulog.kwai-pro.com'
+  - '-ulog.region.kwai-pro.com'
+  - '-ulogl2.kwai-pro.com'
+  - '-ulogl2.kwaipros.com'
   - .bitiba.
   - .estream.
   - .footlocker.
@@ -157132,21 +157128,21 @@ domain_keyword_set:
   - zymerget
 
 domain_wildcard_set:
-  - *-pcdn-*.biliapi.net
-  - *.ad.*.prod.hosts.ooklaserver.net
-  - *.tracking.*.miui.com
-  - ads-*.tiktok.com
-  - ads-*.xhscdn.com
-  - adv0*.msa.cdn.mediaset.net
-  - analytics-*.aasaam.com
-  - beacons*.gvt?.com
-  - f-log*.grammarly.io
-  - info.*.aleragroup.com
-  - log*-normal-*.tiktokv.com
-  - mon-*.byteoversea.com
-  - pixel*.adswizz.com
-  - tracking.*.miui.com
-  - v*.thenewstack.io
+  - '*-pcdn-*.biliapi.net'
+  - '*.ad.*.prod.hosts.ooklaserver.net'
+  - '*.tracking.*.miui.com'
+  - 'ads-*.tiktok.com'
+  - 'ads-*.xhscdn.com'
+  - 'adv0*.msa.cdn.mediaset.net'
+  - 'analytics-*.aasaam.com'
+  - 'beacons*.gvt?.com'
+  - 'f-log*.grammarly.io'
+  - 'info.*.aleragroup.com'
+  - 'log*-normal-*.tiktokv.com'
+  - 'mon-*.byteoversea.com'
+  - 'pixel*.adswizz.com'
+  - 'tracking.*.miui.com'
+  - 'v*.thenewstack.io'
 
 ip_cidr_set:
   - 101.124.19.122/32
@@ -157198,10 +157194,10 @@ ip_cidr_set:
   - 59.82.99.47/32
 
 ip_cidr6_set:
-  - 2402:4e00:1200:ed00::9089:6dac:96b6/128
-  - 2402:4e00:1900:1700::9554:1ad9:c3a/128
-  - 2402:db40:5100:1011::5/128
-  - 240e:928:1400:10::25/128
+  - '2402:4e00:1200:ed00:0:9089:6dac:96b6/128'
+  - '2402:4e00:1900:1700:0:9554:1ad9:c3a/128'
+  - '2402:db40:5100:1011::5/128'
+  - '240e:928:1400:10::25/128'
 
 url_regex_set:
   - '/\d+/resolve'

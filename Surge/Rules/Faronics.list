@@ -6,11 +6,9 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Faronics.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Faronics.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 19
-# DOMAIN: 1
+# 规则统计: 18
 # DOMAIN-SUFFIX: 18
 
-DOMAIN,faronics.kayako.com
 DOMAIN-SUFFIX,clickedu.co.uk
 DOMAIN-SUFFIX,deepfreeze.co.uk
 DOMAIN-SUFFIX,deepfreeze.com

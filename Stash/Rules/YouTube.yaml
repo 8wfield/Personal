@@ -8,9 +8,9 @@
 # 上游: https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/YouTube.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/YouTube.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 212
-# DOMAIN: 8
-# DOMAIN-SUFFIX: 195
+# 规则统计: 205
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 193
 # DOMAIN-KEYWORD: 1
 # DOMAIN-WILDCARD: 3
 # USER-AGENT: 2
@@ -20,14 +20,8 @@
 payload:
 - 'DOMAIN,jnn-pa.googleapis.com'
 - 'DOMAIN,wide-youtube.l.google.com'
-- 'DOMAIN,youtube-ui.l.google.com'
-- 'DOMAIN,youtube.googleapis.com'
-- 'DOMAIN,youtubeembeddedplayer.googleapis.com'
-- 'DOMAIN,youtubei.googleapis.com'
-- 'DOMAIN,yt3.ggpht.com'
 - 'DOMAIN,yt3.googleusercontent.com'
 - 'DOMAIN-KEYWORD,youtube'
-- 'DOMAIN-SUFFIX,ads.youtube.com'
 - 'DOMAIN-SUFFIX,ggpht.cn'
 - 'DOMAIN-SUFFIX,ggpht.com'
 - 'DOMAIN-SUFFIX,googlevideo.com'
@@ -220,13 +214,12 @@ payload:
 - 'DOMAIN-SUFFIX,youtubemusic.com'
 - 'DOMAIN-SUFFIX,youtubetv.com'
 - 'DOMAIN-SUFFIX,yt.be'
-- 'DOMAIN-SUFFIX,yt3.ggpht.com'
 - 'DOMAIN-SUFFIX,ytimg.com'
 - 'DOMAIN-WILDCARD,youtube.*'
 - 'DOMAIN-WILDCARD,youtube.*.*'
 - 'DOMAIN-WILDCARD,youtube.com.*'
-- 'IP-CIDR,172.110.32.0/21'
-- 'IP-CIDR,216.73.80.0/20'
-- 'IP-CIDR6,2620:120:e000::/40'
+- 'IP-CIDR,172.110.32.0/21,no-resolve'
+- 'IP-CIDR,216.73.80.0/20,no-resolve'
+- 'IP-CIDR6,2620:120:e000::/40,no-resolve'
 - 'USER-AGENT,*youtube*'
 - 'USER-AGENT,YouTube*'

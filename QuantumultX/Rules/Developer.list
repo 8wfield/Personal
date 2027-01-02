@@ -6,9 +6,9 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Developer.yaml
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Developer.list
 # LICENSE: MIT; CC BY-SA 4.0
-# 规则统计: 742
-# DOMAIN: 78
-# DOMAIN-SUFFIX: 662
+# 规则统计: 702
+# DOMAIN: 55
+# DOMAIN-SUFFIX: 647
 # DOMAIN-REGEX: 2
 
 HOST,amp.akamaized.net,Developer
@@ -18,25 +18,9 @@ HOST,appleworldwidedeveloper.sc.omtrdc.net,Developer
 HOST,az764295.vo.msecnd.net,Developer
 HOST,bingsettingssearch.trafficmanager.net,Developer
 HOST,builds.dotnet.microsoft.com,Developer
-HOST,cdn-cn.apple-mapkit.com,Developer
-HOST,cdn-cn1.apple-mapkit.com,Developer
-HOST,cdn-cn2.apple-mapkit.com,Developer
-HOST,cdn-cn3.apple-mapkit.com,Developer
-HOST,cdn-cn4.apple-mapkit.com,Developer
-HOST,cdn.ampproject.org,Developer
-HOST,cdn.apple-mapkit.com,Developer
-HOST,cdn1.apple-mapkit.com,Developer
-HOST,cdn2.apple-mapkit.com,Developer
-HOST,cdn3.apple-mapkit.com,Developer
-HOST,cdn4.apple-mapkit.com,Developer
-HOST,copilot-proxy.githubusercontent.com,Developer
-HOST,copilot-telemetry-service.githubusercontent.com,Developer
-HOST,copilot-telemetry.githubusercontent.com,Developer
-HOST,copilot-workspace.githubnext.com,Developer
 HOST,copilotprodattachments.blob.core.windows.net,Developer
 HOST,crashlyticsreports-pa.googleapis.com,Developer
 HOST,d29vzk4ow07wi7.cloudfront.net,Developer
-HOST,dc.services.visualstudio.com,Developer
 HOST,default.exp-tas.com,Developer
 HOST,developer.microsoft.com,Developer
 HOST,developers.facebook.com,Developer
@@ -45,7 +29,6 @@ HOST,docker-pinata-support.s3.amazonaws.com,Developer
 HOST,dotnetcli.trafficmanager.net,Developer
 HOST,download.visualstudio.microsoft.com,Developer
 HOST,dtlgalleryint.cloudapp.net,Developer
-HOST,firebase-settings.crashlytics.com,Developer
 HOST,firebase.googleapis.com,Developer
 HOST,firebaseappcheck.googleapis.com,Developer
 HOST,firebaseappdistribution.googleapis.com,Developer
@@ -67,8 +50,6 @@ HOST,github-production-repository-image-32fea6.s3.amazonaws.com,Developer
 HOST,github-production-upload-manifest-file-7fdce7.s3.amazonaws.com,Developer
 HOST,github-production-user-asset-6210df.s3.amazonaws.com,Developer
 HOST,gitlab-assets.oss-cn-hongkong.aliyuncs.com,Developer
-HOST,homebrew.bintray.com,Developer
-HOST,nix-community.github.io,Developer
 HOST,notary-submissions-prod.s3-accelerate.amazonaws.com,Developer
 HOST,notary-submissions-prod.s3.us-west-2.amazonaws.com,Developer
 HOST,p-events-delivery.akamaized.net,Developer
@@ -78,19 +59,13 @@ HOST,production-copilot-host-westus.webpubsub.azure.com,Developer
 HOST,psg-int-centralus.cloudapp.net,Developer
 HOST,psg-int-eastus.cloudapp.net,Developer
 HOST,rink.hockeyapp.net,Developer
-HOST,rt.services.visualstudio.com,Developer
-HOST,stats.wordpress.com,Developer
-HOST,stats.wp.com,Developer
 HOST,sundry-star-net-geo.trafficmanager.net,Developer
-HOST,update.crashlytics.com,Developer
 HOST,vscode-sync-insiders.trafficmanager.net,Developer
 HOST,vscode-sync.trafficmanager.net,Developer
 HOST,vscode.blob.core.windows.net,Developer
 HOST,vscode.download.prss.microsoft.com,Developer
 HOST,vscode.search.windows.net,Developer
 HOST,vsmarketplacebadge.apphb.com,Developer
-DOMAIN-REGEX,.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com$,Developer
-DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$,Developer
 HOST-SUFFIX,01.org,Developer
 HOST-SUFFIX,accountkit.com,Developer
 HOST-SUFFIX,acpica.com,Developer
@@ -106,7 +81,6 @@ HOST-SUFFIX,ampproject.org,Developer
 HOST-SUFFIX,anaconda.cloud,Developer
 HOST-SUFFIX,anaconda.com,Developer
 HOST-SUFFIX,anaconda.org,Developer
-HOST-SUFFIX,analytics.cloud.unity3d.com,Developer
 HOST-SUFFIX,android,Developer
 HOST-SUFFIX,android.com,Developer
 HOST-SUFFIX,androidify.com,Developer
@@ -147,12 +121,9 @@ HOST-SUFFIX,bugsnag.com,Developer
 HOST-SUFFIX,builtwithnix.org,Developer
 HOST-SUFFIX,busybox.net,Developer
 HOST-SUFFIX,cachix.org,Developer
-HOST-SUFFIX,cafe.github.com,Developer
 HOST-SUFFIX,calendarserver.org,Developer
 HOST-SUFFIX,canonical.com,Developer
 HOST-SUFFIX,carekit.org,Developer
-HOST-SUFFIX,cdn.jetbrains.com,Developer
-HOST-SUFFIX,cdp.cloud.unity3d.com,Developer
 HOST-SUFFIX,centos.org,Developer
 HOST-SUFFIX,chocolatey.org,Developer
 HOST-SUFFIX,clearlinux.org,Developer
@@ -164,12 +135,10 @@ HOST-SUFFIX,codeberg.page,Developer
 HOST-SUFFIX,codebuff.com,Developer
 HOST-SUFFIX,codeforaliving.io,Developer
 HOST-SUFFIX,codethemicrobit.com,Developer
-HOST-SUFFIX,collector.github.com,Developer
 HOST-SUFFIX,compass.is,Developer
 HOST-SUFFIX,componentkit.org,Developer
 HOST-SUFFIX,compose-spec.io,Developer
 HOST-SUFFIX,conda.io,Developer
-HOST-SUFFIX,config.uca.cloud.unity3d.com,Developer
 HOST-SUFFIX,consul.io,Developer
 HOST-SUFFIX,cpan.org,Developer
 HOST-SUFFIX,crashlytics.com,Developer
@@ -328,7 +297,6 @@ HOST-SUFFIX,grafana.com,Developer
 HOST-SUFFIX,grafana.net,Developer
 HOST-SUFFIX,graphengine.io,Developer
 HOST-SUFFIX,grazie.ai,Developer
-HOST-SUFFIX,grazie.aws.intellij.net,Developer
 HOST-SUFFIX,greenend.org.uk,Developer
 HOST-SUFFIX,hacklang.org,Developer
 HOST-SUFFIX,hashicorp.com,Developer
@@ -340,7 +308,6 @@ HOST-SUFFIX,hhvm.com,Developer
 HOST-SUFFIX,hivepress.io,Developer
 HOST-SUFFIX,hyper.is,Developer
 HOST-SUFFIX,hyperscan.io,Developer
-HOST-SUFFIX,iads.unity3d.com,Developer
 HOST-SUFFIX,imageglass.org,Developer
 HOST-SUFFIX,insiderdevtour.com,Developer
 HOST-SUFFIX,intellij.com,Developer
@@ -502,9 +469,6 @@ HOST-SUFFIX,paint.net,Developer
 HOST-SUFFIX,parastorage.com,Developer
 HOST-SUFFIX,parse.com,Developer
 HOST-SUFFIX,pcre.org,Developer
-HOST-SUFFIX,perf-events.cloud.unity3d.com,Developer
-HOST-SUFFIX,perf.cloud.unity3d.com,Developer
-HOST-SUFFIX,perl.apache.org,Developer
 HOST-SUFFIX,perl.org,Developer
 HOST-SUFFIX,phantomjs.org,Developer
 HOST-SUFFIX,php.net,Developer
@@ -518,7 +482,6 @@ HOST-SUFFIX,polymerproject.org,Developer
 HOST-SUFFIX,poshtestgallery.com,Developer
 HOST-SUFFIX,postgresql.org,Developer
 HOST-SUFFIX,postman.com,Developer
-HOST-SUFFIX,prd-lender.cdp.internal.unity3d.com,Developer
 HOST-SUFFIX,protobuf.dev,Developer
 HOST-SUFFIX,pub.dev,Developer
 HOST-SUFFIX,putty.org,Developer
@@ -552,8 +515,6 @@ HOST-SUFFIX,redhat.org,Developer
 HOST-SUFFIX,redis.io,Developer
 HOST-SUFFIX,redislabs.com,Developer
 HOST-SUFFIX,regex101.com,Developer
-HOST-SUFFIX,registry.gitlab.com,Developer
-HOST-SUFFIX,registry.k8s.io,Developer
 HOST-SUFFIX,remirepo.net,Developer
 HOST-SUFFIX,renderingtoolkit.org,Developer
 HOST-SUFFIX,replit.com,Developer
@@ -662,7 +623,6 @@ HOST-SUFFIX,ubuntu.net,Developer
 HOST-SUFFIX,ubuntuforums.org,Developer
 HOST-SUFFIX,unity.com,Developer
 HOST-SUFFIX,unity3d.com,Developer
-HOST-SUFFIX,unityads.unity3d.com,Developer
 HOST-SUFFIX,universalscalablefirmware.org,Developer
 HOST-SUFFIX,unpkg.com,Developer
 HOST-SUFFIX,uwpcommunitytoolkit.com,Developer

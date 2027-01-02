@@ -6,51 +6,24 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Yandex.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Yandex.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 215
-# DOMAIN: 18
-# DOMAIN-SUFFIX: 140
+# 规则统计: 182
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 122
 # IP-CIDR: 41
 # IP-CIDR6: 16
 
-HOST,adfstat.yandex.ru,Yandex
-HOST,ads.yandex.com,Yandex
-HOST,ads.yango.com,Yandex
-HOST,adsdk.yandex.ru,Yandex
-HOST,amc.yandex.ru,Yandex
-HOST,analytics.mobile.yandex.net,Yandex
-HOST,clck.yandex.com,Yandex
-HOST,clck.yandex.net,Yandex
-HOST,clck.yango.com,Yandex
-HOST,informer.yandex.ru,Yandex
 HOST,kp-config-smart-tv.akamaized.net,Yandex
 HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,Yandex
-HOST,log.strm.yandex.ru,Yandex
-HOST,mc.yandex.com,Yandex
-HOST,mc.yandex.net,Yandex
-HOST,mc.yango.com,Yandex
-HOST,pixel.yandex.com,Yandex
 HOST,report.ap.yandex-net.ru,Yandex
 HOST-SUFFIX,adfox.ru,Yandex
-HOST-SUFFIX,adfox.yandex.ru,Yandex
 HOST-SUFFIX,admetrica.ru,Yandex
 HOST-SUFFIX,ads.yandex,Yandex
-HOST-SUFFIX,ads.yandex.ru,Yandex
-HOST-SUFFIX,adv.yandex.com,Yandex
-HOST-SUFFIX,adv.yandex.ru,Yandex
-HOST-SUFFIX,an.yandex.ru,Yandex
-HOST-SUFFIX,appmetrica.yandex.com,Yandex
-HOST-SUFFIX,appmetrica.yandex.net,Yandex
-HOST-SUFFIX,appmetrica.yandex.ru,Yandex
-HOST-SUFFIX,appmetrica.yango.com,Yandex
 HOST-SUFFIX,berizaryad.ru,Yandex
 HOST-SUFFIX,beru.ru,Yandex
 HOST-SUFFIX,bookmate.ru,Yandex
-HOST-SUFFIX,bs.yandex.ru,Yandex
 HOST-SUFFIX,cabconnect.org,Yandex
 HOST-SUFFIX,clck.ru,Yandex
-HOST-SUFFIX,clck.yandex.ru,Yandex
 HOST-SUFFIX,clstorage.net,Yandex
-HOST-SUFFIX,counter.yandex.ru,Yandex
 HOST-SUFFIX,delivery-club.ru,Yandex
 HOST-SUFFIX,driveawaytaxi.org,Yandex
 HOST-SUFFIX,edadeal.ru,Yandex
@@ -59,15 +32,9 @@ HOST-SUFFIX,foodfox.ru,Yandex
 HOST-SUFFIX,gogettaxi.org,Yandex
 HOST-SUFFIX,goup.ai,Yandex
 HOST-SUFFIX,hayya.ae,Yandex
-HOST-SUFFIX,kinopoisk-ru.clstorage.net,Yandex
 HOST-SUFFIX,kinopoisk.ru,Yandex
-HOST-SUFFIX,kp.yandex.net,Yandex
 HOST-SUFFIX,market.ru,Yandex
-HOST-SUFFIX,mc.yandex.ru,Yandex
 HOST-SUFFIX,meteum.ai,Yandex
-HOST-SUFFIX,metrika.yandex.com,Yandex
-HOST-SUFFIX,metrika.yandex.net,Yandex
-HOST-SUFFIX,metrika.yandex.ru,Yandex
 HOST-SUFFIX,my-manager-account.com,Yandex
 HOST-SUFFIX,naydex.net,Yandex
 HOST-SUFFIX,nic.yandex,Yandex

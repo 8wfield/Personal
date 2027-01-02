@@ -6,8 +6,8 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/MI.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Xiaomi.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 199
-# DOMAIN-SUFFIX: 184
+# 规则统计: 172
+# DOMAIN-SUFFIX: 157
 # IP-CIDR: 15
 # PROCESS-NAME: 2
 
@@ -17,17 +17,8 @@ domain_suffix_set:
   - 408399.com
   - 408399.net
   - 816798.net
-  - a.market.xiaomi.com
   - account-cn.huami.com
-  - account.xiaomi.com
-  - ad.intl.xiaomi.com
-  - ad.mi.com
-  - ad.xiaomi.com
-  - ad1.xiaomi.com
   - addatachain.cn
-  - admob.xiaomi.com
-  - adv.sec.intl.miui.com
-  - adv.sec.miui.com
   - airstar.com
   - airstarfinance.net
   - aleenote.cn
@@ -39,20 +30,12 @@ domain_suffix_set:
   - api-mifit-cn.huami.com
   - api-mifit.huami.com
   - app-analytics-cn.huami.com
-  - c.mi.com
-  - cn-ha.mqtt.io.mi.com
-  - data.mistat.india.xiaomi.com
-  - data.mistat.intl.xiaomi.com
-  - data.mistat.rus.xiaomi.com
-  - data.mistat.xiaomi.com
   - duokan.com
   - duokanbox.com
   - facephoto.com
   - fe-cdn.huami.com
   - fe-static.huami.com
-  - global.market.xiaomi.com
   - growth.ai.srv
-  - ha.api.io.mi.com
   - heihei.com
   - hongmi.cn
   - i3ciebwk6ixfb.com
@@ -63,7 +46,6 @@ domain_suffix_set:
   - kssm.kuaipandata.com
   - kssv-w-yz01.kuaipandata.com
   - leijun.com
-  - logupdate.avlyun.sec.miui.com
   - m3-cloud.com
   - mgslb.cn
   - mgslb.com
@@ -107,8 +89,6 @@ domain_suffix_set:
   - mikge.com
   - miliao.com
   - milliant.com
-  - mimo.mi.com
-  - mimo.xiaomi.com
   - mioffice.cn
   - mios.cn
   - mios.com.cn
@@ -118,7 +98,6 @@ domain_suffix_set:
   - mipush.com
   - miredian.com
   - miren.cn
-  - misc.in.duokanbox.com
   - misrm.cn
   - misrm.com
   - misrm.com.cn
@@ -139,12 +118,9 @@ domain_suffix_set:
   - qsb.browser.miui.srv
   - res.mi.baidu.com
   - restapi.amap.com
-  - sentry.d.mi.com
-  - sentry.d.xiaomi.net
   - shunwei.cn
   - singapore01.kuaipandata.com
   - sodajs.org
-  - stats.music.xiaomi.com
   - store-cdn.huami.com
   - thumb-yz01.kuaipandata.com
   - thumb-yz02.kuaipandata.com
@@ -153,9 +129,6 @@ domain_suffix_set:
   - timipc.com
   - tj1-miui-bn-stage01.kscn
   - tjqonline.cn
-  - tracker.ai.xiaomi.com
-  - tracker.xiaomixiaoai.com
-  - tracking.miui.com
   - wali.com
   - xiaoaiassist.com
   - xiaoaiscan.net

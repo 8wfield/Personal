@@ -7,8 +7,8 @@
 # 上游: https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml
 # 上游: https://ruleset.skk.moe/List/domainset/speedtest.conf
 # LICENSE: MIT; 未声明许可证; AGPL-3.0
-# 规则统计: 3644
-# DOMAIN: 3511
+# 规则统计: 3642
+# DOMAIN: 3509
 # DOMAIN-SUFFIX: 130
 # DOMAIN-KEYWORD: 1
 # DOMAIN-REGEX: 1
@@ -485,7 +485,6 @@ domain_set:
   - ookla-mrs.services.proxad.net
   - ookla-rm.tech.tiscali.it
   - ookla-server.vim.web.tr
-  - ookla-speedtest-central.hgconair.hgc.com.hk
   - ookla-speedtest.e-ports.eu
   - ookla-speedtest.hgconair.hgc.com.hk
   - ookla-speedtest.iu13.net
@@ -907,7 +906,6 @@ domain_set:
   - speed.ddbroadband.co.in
   - speed.de-west-02.wiit-cloud.io
   - speed.dedi.zone
-  - speed.dler.io
   - speed.econett.com.br
   - speed.farknet.net
   - speed.fgtelecom.com.br

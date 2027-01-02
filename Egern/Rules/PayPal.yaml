@@ -9,14 +9,10 @@
 # 上游: https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/PayPal.yaml
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Paypal.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 249
-# DOMAIN: 1
+# 规则统计: 248
 # DOMAIN-SUFFIX: 246
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 1
-
-domain_set:
-  - venmo.s3.amazonaws.com
 
 domain_suffix_set:
   - account-paypal.info

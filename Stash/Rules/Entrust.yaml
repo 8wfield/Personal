@@ -1,15 +1,13 @@
 # 规则名称: Entrust
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 10
-# DOMAIN: 1
+# 规则统计: 9
 # DOMAIN-SUFFIX: 9
 
 payload:
-- 'DOMAIN,www.entrust.cn'
 - 'DOMAIN-SUFFIX,affirmtrust.com'
 - 'DOMAIN-SUFFIX,atos.net'
 - 'DOMAIN-SUFFIX,certificat2.com'

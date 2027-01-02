@@ -8,8 +8,8 @@
 # 上游: https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/Spotify.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Spotify.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 39
-# DOMAIN: 10
+# 规则统计: 34
+# DOMAIN: 5
 # DOMAIN-SUFFIX: 23
 # DOMAIN-KEYWORD: 4
 # USER-AGENT: 1
@@ -19,14 +19,9 @@
 no_resolve: true
 
 domain_set:
-  - adeventtracker.spotify.com
-  - adstudio-assets.scdn.co
-  - audio-ak-spotify-com.akamaized.net
   - audio4-ak-spotify-com.akamaized.net
-  - bloodhound.spotify.com
   - cdn-spotify-experiments.conductrics.com
   - heads-ak-spotify-com.akamaized.net
-  - heads4-ak-spotify-com.akamaized.net
   - spotify.map.fastly.net
   - spotify.map.fastlylb.net
 
@@ -56,8 +51,8 @@ domain_suffix_set:
   - tospotify.com
 
 domain_keyword_set:
-  - -spotify-
-  - -spotify-com
+  - '-spotify-'
+  - '-spotify-com'
   - spotify
   - spotify.com
 

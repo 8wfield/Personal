@@ -5,38 +5,29 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Special/NTP-Service.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 198
-# DOMAIN: 74
-# DOMAIN-SUFFIX: 124
+# 规则统计: 166
+# DOMAIN: 57
+# DOMAIN-SUFFIX: 109
 
 domain_set:
   - izattime.qcomgeo2.com
-  - ntp.aliyun.com
-  - ntp.tencent.com
   - ntp.time.nl
   - ntp.ubuntu.com
   - ntp.ufe.cz
   - ntp0.ntp-servers.net
-  - ntp1.aliyun.com
   - ntp1.ntp-servers.net
   - ntp1.tencent.com
   - ntp1.time.nl
-  - ntp2.aliyun.com
   - ntp2.ntp-servers.net
   - ntp2.tencent.com
   - ntp2.time.nl
-  - ntp3.aliyun.com
   - ntp3.ntp-servers.net
   - ntp3.tencent.com
-  - ntp4.aliyun.com
   - ntp4.ntp-servers.net
   - ntp4.tencent.com
-  - ntp5.aliyun.com
   - ntp5.ntp-servers.net
   - ntp5.tencent.com
-  - ntp6.aliyun.com
   - ntp6.ntp-servers.net
-  - ntp7.aliyun.com
   - ntp7.ntp-servers.net
   - ntppool1.time.nl
   - ntppool2.time.nl
@@ -57,8 +48,6 @@ domain_set:
   - time-e-g.nist.gov
   - time-e-wwv.nist.gov
   - time.amazonaws.cn
-  - time.apple.com
-  - time.asia.apple.com
   - time.aws.com
   - time.chu.nrc.ca
   - time.cloudflare.com
@@ -67,39 +56,21 @@ domain_set:
   - time.google.com
   - time.hko.hk
   - time.izatcloud.net
-  - time.nist.gov
   - time.nrc.ca
   - time.smg.gov.mo
   - time.ufe.cz
-  - time.windows.com
   - time.xtracloud.net
   - time1.facebook.com
-  - time1.google.com
   - time2.facebook.com
-  - time2.google.com
   - time3.facebook.com
-  - time3.google.com
   - time4.facebook.com
-  - time4.google.com
   - time5.facebook.com
   - ut1-wwv.nist.gov
   - xtratime.qcomgeo2.com
 
 domain_suffix_set:
-  - 0.openwrt.pool.ntp.org
-  - 1.openwrt.pool.ntp.org
-  - 2.openwrt.pool.ntp.org
-  - 3.openwrt.pool.ntp.org
   - ats1.e-timing.ne.jp
   - clock.isc.org
-  - cn.ntp.org.cn
-  - cn.pool.ntp.org
-  - de.ntp.org.cn
-  - edu.ntp.org.cn
-  - hk.ntp.org.cn
-  - ina.ntp.org.cn
-  - jp.ntp.org.cn
-  - kr.ntp.org.cn
   - ntp-os01.ocn.ad.jp
   - ntp-tk01.ocn.ad.jp
   - ntp-tk02.ocn.ad.jp
@@ -174,7 +145,6 @@ domain_suffix_set:
   - s2h.time.edu.cn
   - s2k.time.edu.cn
   - s2m.time.edu.cn
-  - sgp.ntp.org.cn
   - time.apple.com
   - time.asia.apple.com
   - time.nist.gov
@@ -208,5 +178,3 @@ domain_suffix_set:
   - time6.apple.com
   - time7.aliyun.com
   - time7.apple.com
-  - tw.ntp.org.cn
-  - us.ntp.org.cn

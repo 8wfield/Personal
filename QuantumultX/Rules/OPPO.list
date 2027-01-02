@@ -5,11 +5,9 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/OPPO.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 73
-# DOMAIN: 1
+# 规则统计: 72
 # DOMAIN-SUFFIX: 72
 
-HOST,community.oneplus.com,OPPO
 HOST-SUFFIX,aibreeno.com,OPPO
 HOST-SUFFIX,allawnfs.com,OPPO
 HOST-SUFFIX,allawno.com,OPPO

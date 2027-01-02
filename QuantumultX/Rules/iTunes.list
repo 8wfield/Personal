@@ -1,62 +1,16 @@
 # 规则名称: iTunes
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 102
-# DOMAIN: 49
+# 规则统计: 56
+# DOMAIN: 3
 # DOMAIN-SUFFIX: 53
 
-HOST,amp-api-edge-lb-cn.itunes-apple.com.akadns.net,iTunes
-HOST,amp-api-edge-lb.itunes-apple.com.akadns.net,iTunes
-HOST,aod-ssl.itunes.apple.com,iTunes
-HOST,aod.itunes.apple.com,iTunes
-HOST,apptrailers.itunes.apple.com,iTunes
-HOST,bag-cdn.itunes-apple.com.akadns.net,iTunes
-HOST,bag.itunes.apple.com,iTunes
-HOST,bookkeeper.itunes.apple.com,iTunes
-HOST,client-api.itunes.apple.com,iTunes
-HOST,cma.itunes.apple.com,iTunes
-HOST,downloaddispatch.itunes.apple.com,iTunes
-HOST,entitlements-edge.itunes.apple.com,iTunes
-HOST,fpinit.itunes.apple.com,iTunes
-HOST,inappcheck-cn.itunes-apple.com.akadns.net,iTunes
-HOST,inappcheck-lb.itunes-apple.com.akadns.net,iTunes
-HOST,inappcheck.itunes.apple.com,iTunes
-HOST,init.itunes.apple.com,iTunes
-HOST,iosapps.itunes.apple.com,iTunes
 HOST,iosapps.itunes.g.aaplimg.com,iTunes
-HOST,is-ssl.mzstatic.com-cn-lb.itunes-apple.com.akadns.net,iTunes
-HOST,itunes-apple.com.akadns.net,iTunes
-HOST,itunes.apple.com,iTunes
 HOST,itunesconnect.apple.com,iTunes
-HOST,misc-assets.itunes.apple.com,iTunes
-HOST,musicstatus.itunes.apple.com,iTunes
-HOST,mvod.itunes.apple.com,iTunes
-HOST,myapp.itunes.apple.com,iTunes
-HOST,mzstorekit.itunes.apple.com,iTunes
-HOST,np-edge.itunes.apple.com,iTunes
-HOST,osxapps.itunes.apple.com,iTunes
 HOST,osxapps.itunes.g.aaplimg.com,iTunes
-HOST,pd-nk.itunes.apple.com,iTunes
-HOST,pd.itunes.apple.com,iTunes
-HOST,play-edge.itunes.apple.com,iTunes
-HOST,play.itunes.apple.com,iTunes
-HOST,podcasts.itunes.apple.com,iTunes
-HOST,radio.itunes.apple.com,iTunes
-HOST,sandbox.itunes.apple.com,iTunes
-HOST,se-edge.itunes.apple.com,iTunes
-HOST,se2.itunes.apple.com,iTunes
-HOST,search.itunes.apple.com,iTunes
-HOST,sf-api-token-service.itunes.apple.com,iTunes
-HOST,sp.itunes.apple.com,iTunes
-HOST,streamingaudio.itunes.apple.com,iTunes
-HOST,su.itunes.apple.com,iTunes
-HOST,sync.itunes.apple.com,iTunes
-HOST,tf-feedback.itunes.apple.com,iTunes
-HOST,universal-activity-service.itunes.apple.com,iTunes
-HOST,upp.itunes.apple.com,iTunes
 HOST-SUFFIX,12diasdepresentesdeitunes.com,iTunes
 HOST-SUFFIX,12diasderegalosdeitunes.cl,iTunes
 HOST-SUFFIX,12diasderegalosdeitunes.co,iTunes

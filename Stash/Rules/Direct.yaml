@@ -8,7 +8,7 @@
 # 上游: https://ruleset.skk.moe/List/non_ip/direct.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/microsoft_cdn.conf
 # LICENSE: CC BY-SA 4.0; AGPL-3.0
-# 规则统计: 268
+# 规则统计: 266
 # DOMAIN: 35
 # DOMAIN-SUFFIX: 221
 # DOMAIN-KEYWORD: 9
@@ -282,6 +282,4 @@ payload:
 - 'DOMAIN-SUFFIX,wiley.com'
 - 'DOMAIN-SUFFIX,windbg.download.prss.microsoft.com'
 - 'DOMAIN-SUFFIX,xunlei.com'
-- 'URL-REGEX,^http://www\.microsoft\.com/pki/'
-- 'URL-REGEX,^http://www\.microsoft\.com/pkiops/'
 - 'USER-AGENT,%E8%BF%85%E9%9B%B7'

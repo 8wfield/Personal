@@ -6,9 +6,9 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Dell.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Dell.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 314
+# 规则统计: 313
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 313
+# DOMAIN-SUFFIX: 312
 
 domain_set:
   - dell.my.site.com
@@ -266,7 +266,6 @@ domain_suffix_set:
   - latamvmwareforum.com
   - nyansa.com
   - pivotalinitiative.com
-  - platform.dell.com
   - shopalienware.com
   - snapvolumes.com
   - solutionstation.com

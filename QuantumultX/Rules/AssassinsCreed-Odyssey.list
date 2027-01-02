@@ -1,0 +1,24 @@
+# 规则名称: AssassinsCreed-Odyssey
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-01 17:36:09
+# 上游: https://raw.githubusercontent.com/FQrabbit/SSTap-Rule/master/rules/Assassin's-Creed-Odyssey.rules
+# LICENSE: Apache-2.0
+# 规则统计: 15
+# IP-CIDR: 15
+
+IP-CIDR,104.75.245.0/24,AssassinsCreed-Odyssey
+IP-CIDR,104.95.207.169/32,AssassinsCreed-Odyssey
+IP-CIDR,18.204.105.0/24,AssassinsCreed-Odyssey
+IP-CIDR,18.204.111.232/32,AssassinsCreed-Odyssey
+IP-CIDR,18.204.253.0/24,AssassinsCreed-Odyssey
+IP-CIDR,216.98.54.23/32,AssassinsCreed-Odyssey
+IP-CIDR,216.98.55.0/24,AssassinsCreed-Odyssey
+IP-CIDR,216.98.62.0/24,AssassinsCreed-Odyssey
+IP-CIDR,23.2.16.0/24,AssassinsCreed-Odyssey
+IP-CIDR,34.237.57.180/32,AssassinsCreed-Odyssey
+IP-CIDR,54.81.239.0/24,AssassinsCreed-Odyssey
+IP-CIDR,65.200.22.184/32,AssassinsCreed-Odyssey
+IP-CIDR,65.200.22.202/32,AssassinsCreed-Odyssey
+IP-CIDR,65.200.22.234/32,AssassinsCreed-Odyssey
+IP-CIDR,67.15.100.252/32,AssassinsCreed-Odyssey

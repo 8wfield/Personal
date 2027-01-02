@@ -6,51 +6,24 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Yandex.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Yandex.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 215
-# DOMAIN: 18
-# DOMAIN-SUFFIX: 140
+# 规则统计: 182
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 122
 # IP-CIDR: 41
 # IP-CIDR6: 16
 
-DOMAIN,adfstat.yandex.ru
-DOMAIN,ads.yandex.com
-DOMAIN,ads.yango.com
-DOMAIN,adsdk.yandex.ru
-DOMAIN,amc.yandex.ru
-DOMAIN,analytics.mobile.yandex.net
-DOMAIN,clck.yandex.com
-DOMAIN,clck.yandex.net
-DOMAIN,clck.yango.com
-DOMAIN,informer.yandex.ru
 DOMAIN,kp-config-smart-tv.akamaized.net
 DOMAIN,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
-DOMAIN,log.strm.yandex.ru
-DOMAIN,mc.yandex.com
-DOMAIN,mc.yandex.net
-DOMAIN,mc.yango.com
-DOMAIN,pixel.yandex.com
 DOMAIN,report.ap.yandex-net.ru
 DOMAIN-SUFFIX,adfox.ru
-DOMAIN-SUFFIX,adfox.yandex.ru
 DOMAIN-SUFFIX,admetrica.ru
 DOMAIN-SUFFIX,ads.yandex
-DOMAIN-SUFFIX,ads.yandex.ru
-DOMAIN-SUFFIX,adv.yandex.com
-DOMAIN-SUFFIX,adv.yandex.ru
-DOMAIN-SUFFIX,an.yandex.ru
-DOMAIN-SUFFIX,appmetrica.yandex.com
-DOMAIN-SUFFIX,appmetrica.yandex.net
-DOMAIN-SUFFIX,appmetrica.yandex.ru
-DOMAIN-SUFFIX,appmetrica.yango.com
 DOMAIN-SUFFIX,berizaryad.ru
 DOMAIN-SUFFIX,beru.ru
 DOMAIN-SUFFIX,bookmate.ru
-DOMAIN-SUFFIX,bs.yandex.ru
 DOMAIN-SUFFIX,cabconnect.org
 DOMAIN-SUFFIX,clck.ru
-DOMAIN-SUFFIX,clck.yandex.ru
 DOMAIN-SUFFIX,clstorage.net
-DOMAIN-SUFFIX,counter.yandex.ru
 DOMAIN-SUFFIX,delivery-club.ru
 DOMAIN-SUFFIX,driveawaytaxi.org
 DOMAIN-SUFFIX,edadeal.ru
@@ -59,15 +32,9 @@ DOMAIN-SUFFIX,foodfox.ru
 DOMAIN-SUFFIX,gogettaxi.org
 DOMAIN-SUFFIX,goup.ai
 DOMAIN-SUFFIX,hayya.ae
-DOMAIN-SUFFIX,kinopoisk-ru.clstorage.net
 DOMAIN-SUFFIX,kinopoisk.ru
-DOMAIN-SUFFIX,kp.yandex.net
 DOMAIN-SUFFIX,market.ru
-DOMAIN-SUFFIX,mc.yandex.ru
 DOMAIN-SUFFIX,meteum.ai
-DOMAIN-SUFFIX,metrika.yandex.com
-DOMAIN-SUFFIX,metrika.yandex.net
-DOMAIN-SUFFIX,metrika.yandex.ru
 DOMAIN-SUFFIX,my-manager-account.com
 DOMAIN-SUFFIX,naydex.net
 DOMAIN-SUFFIX,nic.yandex

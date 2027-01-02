@@ -7,8 +7,8 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Cloudflare.list
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Cloudflare.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 99
-# DOMAIN-SUFFIX: 77
+# 规则统计: 98
+# DOMAIN-SUFFIX: 76
 # IP-CIDR: 15
 # IP-CIDR6: 7
 
@@ -81,7 +81,6 @@ HOST-SUFFIX,foundationdns.org,Cloudflare
 HOST-SUFFIX,imagedelivery.net,Cloudflare
 HOST-SUFFIX,isbgpsafeyet.com,Cloudflare
 HOST-SUFFIX,one.one.one,Cloudflare
-HOST-SUFFIX,one.one.one.one,Cloudflare
 HOST-SUFFIX,pacloudflare.com,Cloudflare
 HOST-SUFFIX,pages.dev,Cloudflare
 HOST-SUFFIX,r2.dev,Cloudflare

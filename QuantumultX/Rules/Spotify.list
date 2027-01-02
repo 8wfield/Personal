@@ -8,22 +8,17 @@
 # 上游: https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/Spotify.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Spotify.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 39
-# DOMAIN: 10
+# 规则统计: 34
+# DOMAIN: 5
 # DOMAIN-SUFFIX: 23
 # DOMAIN-KEYWORD: 4
 # USER-AGENT: 1
 # IP-CIDR: 1
 # PROCESS-NAME: 1
 
-HOST,adeventtracker.spotify.com,Spotify
-HOST,adstudio-assets.scdn.co,Spotify
-HOST,audio-ak-spotify-com.akamaized.net,Spotify
 HOST,audio4-ak-spotify-com.akamaized.net,Spotify
-HOST,bloodhound.spotify.com,Spotify
 HOST,cdn-spotify-experiments.conductrics.com,Spotify
 HOST,heads-ak-spotify-com.akamaized.net,Spotify
-HOST,heads4-ak-spotify-com.akamaized.net,Spotify
 HOST,spotify.map.fastly.net,Spotify
 HOST,spotify.map.fastlylb.net,Spotify
 HOST-KEYWORD,-spotify-,Spotify

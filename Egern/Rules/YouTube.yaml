@@ -8,9 +8,9 @@
 # 上游: https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/YouTube.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/YouTube.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 212
-# DOMAIN: 8
-# DOMAIN-SUFFIX: 195
+# 规则统计: 205
+# DOMAIN: 3
+# DOMAIN-SUFFIX: 193
 # DOMAIN-KEYWORD: 1
 # DOMAIN-WILDCARD: 3
 # USER-AGENT: 2
@@ -22,15 +22,9 @@ no_resolve: true
 domain_set:
   - jnn-pa.googleapis.com
   - wide-youtube.l.google.com
-  - youtube-ui.l.google.com
-  - youtube.googleapis.com
-  - youtubeembeddedplayer.googleapis.com
-  - youtubei.googleapis.com
-  - yt3.ggpht.com
   - yt3.googleusercontent.com
 
 domain_suffix_set:
-  - ads.youtube.com
   - ggpht.cn
   - ggpht.com
   - googlevideo.com
@@ -223,23 +217,22 @@ domain_suffix_set:
   - youtubemusic.com
   - youtubetv.com
   - yt.be
-  - yt3.ggpht.com
   - ytimg.com
 
 domain_keyword_set:
   - youtube
 
 domain_wildcard_set:
-  - youtube.*
-  - youtube.*.*
-  - youtube.com.*
+  - 'youtube.*'
+  - 'youtube.*.*'
+  - 'youtube.com.*'
 
 ip_cidr_set:
   - 172.110.32.0/21
   - 216.73.80.0/20
 
 ip_cidr6_set:
-  - 2620:120:e000::/40
+  - '2620:120:e000::/40'
 
 user_agent_set:
   - '*youtube*'

@@ -6,8 +6,8 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/BMW.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/BMW.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 730
-# DOMAIN-SUFFIX: 730
+# 规则统计: 729
+# DOMAIN-SUFFIX: 729
 
 payload:
 - 'DOMAIN-SUFFIX,4myminicard.com'
@@ -739,4 +739,3 @@ payload:
 - 'DOMAIN-SUFFIX,troisrivieresmini.com'
 - 'DOMAIN-SUFFIX,vancouverbmwretailers.ca'
 - 'DOMAIN-SUFFIX,washingtondcbmw.com'
-- 'DOMAIN-SUFFIX,yours-customised.mini.com'

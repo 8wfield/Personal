@@ -6,21 +6,13 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Alibaba.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Alibaba.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 1631
-# DOMAIN: 5
-# DOMAIN-SUFFIX: 1478
+# 规则统计: 1498
+# DOMAIN-SUFFIX: 1350
 # IP-CIDR: 139
 # IP-CIDR6: 9
 # PROCESS-NAME: 1
 
 no_resolve: true
-
-domain_set:
-  - account-cn.alibabacloud.com
-  - api.alibabacloud.com
-  - cn.alibabacloud.com
-  - status.alibabacloud.com
-  - ykimg.alicdn.com
 
 domain_suffix_set:
   - 10029.com
@@ -42,36 +34,12 @@ domain_suffix_set:
   - a-map.co
   - a-map.link
   - a-map.vip
-  - a.alimama.cn
   - aa5d.com
-  - aaid.umeng.com
   - aamyoe.com
-  - acjs.aliyun.com
   - acloudbaas.com
   - acloudrender.com
-  - ad.api.3g.youku.com
-  - ad.api.mobile.youku.com
-  - ad.mobile.youku.com
-  - adash-c.m.taobao.com
-  - adash-c.ut.taobao.com
-  - adash-emas.cn-hangzhou.aliyuncs.com
-  - adash.m.taobao.com
-  - adash.man.aliyuncs.com
-  - adashbc.m.taobao.com
-  - adashbc.ut.taobao.com
-  - adashx.m.taobao.com
-  - adashx.ut.amap.com
-  - adashx.ut.ele.me
-  - adashx.ut.youku.com
-  - adashx4ae.ut.taobao.com
-  - adashx4yt.m.taobao.com
-  - adashxgc.ut.taobao.com
   - adhimalayandi.com
   - adigifactory.com
-  - ads.uc.cn
-  - adsh.m.taobao.com
-  - adslot.uc.cn
-  - adtrack.quark.cn
   - ae-rus.net
   - aedns.ru
   - aeplatform.ru
@@ -158,7 +126,6 @@ domain_suffix_set:
   - alikmd.com
   - alikunlun.com
   - alikunlun.net
-  - alimama.alicdn.com
   - alimama.cn
   - alimama.com
   - alimamaframe.com
@@ -320,10 +287,6 @@ domain_suffix_set:
   - aliyunwaf.com
   - alizhaopin.com
   - allinbots.com
-  - alog.umeng.com
-  - alog.umengcloud.com
-  - alogs.umeng.com
-  - alogus.umeng.com
   - alyms.cn
   - alyns.cn
   - alysm.cn
@@ -336,29 +299,21 @@ domain_suffix_set:
   - antfortune.com
   - antgroup-inc.cn
   - antgroup.com
-  - ap-southeast-1.aliyuncs.com
   - apass.com
   - aqviwv.com
-  - ar.umeng.com
   - asczwa.com
   - asczxcefsv.com
   - asdlkjf.com
   - ashgdf.com
   - asmlink.cn
-  - aspect-upush.umeng.com
-  - atanx.alicdn.com
-  - atanx2.alicdn.com
   - atatech.org
   - atb.so
-  - atm.youku.com
   - atpanel.com
-  - audid.umeng.com
   - autonavi.com
   - axhimalayancc.com
   - azetac.com
   - azhimalayanvh.com
   - b2byao.com
-  - baichuan-sdk.alicdn.com
   - ban-ma.cn
   - bazai.com
   - bcvbw.com
@@ -366,7 +321,6 @@ domain_suffix_set:
   - bkiije.com
   - bohu.co
   - bytianshankd.com
-  - c-adash.m.taobao.com
   - c1a0.com
   - c1a2.com
   - c1a3.com
@@ -375,7 +329,6 @@ domain_suffix_set:
   - cainiao.com
   - cainiao.com.cn
   - cainiaoyizhan.com
-  - ccs.umeng.com
   - cdngslb.com
   - ceeunion.com
   - cheng.xin
@@ -383,16 +336,7 @@ domain_suffix_set:
   - clhimalayanxx.com
   - cloudeagle.cn
   - cloudhost.link
-  - cn-beijing.aliyuncs.com
-  - cn-beijing.maas.aliyuncs.com
-  - cn-chengdu.aliyuncs.com
-  - cn-guangzhou.aliyuncs.com
-  - cn-hangzhou.aliyuncs.com
-  - cn-hongkong.aliyuncs.com
-  - cn-shanghai.aliyuncs.com
   - cnjsun.com
-  - cnlogs.umeng.com
-  - cnlogs.umengcloud.com
   - cnrdn.com
   - cnzz.com
   - cnzz.net
@@ -405,7 +349,6 @@ domain_suffix_set:
   - d22a.com
   - damai.cn
   - danniao.com
-  - dashscope.aliyuncs.com
   - dawnjs.com
   - dayu.com
   - dayu.work
@@ -435,10 +378,8 @@ domain_suffix_set:
   - dotwe.org
   - dpsoidf.com
   - dratio.com
-  - dualstack-logs.amap.com
   - duanqu.com
   - dvkors.com
-  - e.stat.ykimg.com
   - e22a.com
   - edcfda.com
   - effirst.com
@@ -453,7 +394,6 @@ domain_suffix_set:
   - elenet.me
   - elita.work
   - emas-poc.com
-  - ems.youku.com
   - erddv.com
   - ergcb.com
   - ergvx.com
@@ -476,13 +416,11 @@ domain_suffix_set:
   - flhimalayandn.com
   - fliggy.com
   - fliggy.hk
-  - fourier.taobao.com
   - freshhema.com
   - freshippo.com
   - fthimalayandb.com
   - fund123.cn
   - fusion.design
-  - g.click.taobao.com
   - gaode.com
   - gctianshanxh.com
   - gctwds.com
@@ -916,14 +854,9 @@ domain_suffix_set:
   - gtm-a6b3.com
   - gtm-a6b4.com
   - gts.work
-  - guanggaoad.youku.com
   - guoguo-app.com
   - gxic.club
   - gyhimalayanul.com
-  - h-adashx.ut.ele.me
-  - h-adashx.ut.taobao.com
-  - h-adashx.ut.youku.com
-  - h-adashx4yt.ut.taobao.com
   - h5util.com
   - h7fpuyk8.com
   - haibaoyl.com
@@ -936,7 +869,6 @@ domain_suffix_set:
   - hichina.com.cn
   - hichina.net
   - hmxs.cn
-  - hotfix-api.aliyuncs.com
   - hpearx.com
   - http.cn
   - htyssdf.com
@@ -1025,12 +957,8 @@ domain_suffix_set:
   - lingshoujia.com
   - lingxigames.com
   - linkdesign.tech
-  - log-global.aliyuncs.com
-  - log.umtrack.com
-  - logs.amap.com
   - longliugame.cn
   - lotianshangx.com
-  - lstat.youku.com
   - lwjhql.com
   - lwurl.to
   - lydaas.cn
@@ -1040,12 +968,10 @@ domain_suffix_set:
   - lydass.cn
   - lydass.com.cn
   - lydass.net
-  - m-adash.m.taobao.com
   - m-now.cn
   - magicw3.com
   - maitix.com
   - mappcloud.com
-  - marketing.alibaba.com
   - mashort.cn
   - mayibao.cn
   - mdeer.com
@@ -1066,11 +992,9 @@ domain_suffix_set:
   - mmcdn.cn
   - mmstat.com
   - mnbvtgv.com
-  - mobilemsg.youku.com
   - mobmore.com
   - mpcloudapp.com
   - mpserverless.com
-  - msg.youku.com
   - mshare.cc
   - mt3.com
   - mtmyg.com
@@ -1085,13 +1009,9 @@ domain_suffix_set:
   - myquark.cn
   - mznznj.com
   - natgmj.com
-  - nbsdk-baichuan.alicdn.com
-  - nbsdk-baichuan.taobao.com
   - ncyrqs.com
   - neffkb.com
   - netianshannu.com
-  - new-aaid.umeng.com
-  - new-aaid.umeng.com.gds.alibabadns.com
   - newstjk.com
   - nghmesc.com
   - nhcilab.com
@@ -1104,53 +1024,19 @@ domain_suffix_set:
   - nqiief.com
   - nqmoui.com
   - nxtianshangb.com
-  - oc.umeng.com
   - okhimalayanzi.com
   - oklpoi.com
   - open-uc.cn
-  - optimus-ads.amap.com
   - oshield.com
-  - oss-ap-northeast-1.aliyuncs.com
-  - oss-ap-northeast-2.aliyuncs.com
-  - oss-ap-south-1.aliyuncs.com
-  - oss-ap-southeast-1.aliyuncs.com
-  - oss-ap-southeast-2.aliyuncs.com
-  - oss-ap-southeast-3.aliyuncs.com
-  - oss-ap-southeast-5.aliyuncs.com
-  - oss-ap-southeast-6.aliyuncs.com
-  - oss-ap-southeast-7.aliyuncs.com
-  - oss-cn-beijing.aliyuncs.com
-  - oss-cn-chengdu.aliyuncs.com
-  - oss-cn-guangzhou.aliyuncs.com
-  - oss-cn-hangzhou.aliyuncs.com
-  - oss-cn-heyuan.aliyuncs.com
-  - oss-cn-hongkong.aliyuncs.com
-  - oss-cn-huhehaote.aliyuncs.com
-  - oss-cn-nanjing.aliyuncs.com
-  - oss-cn-qingdao.aliyuncs.com
-  - oss-cn-shanghai.aliyuncs.com
-  - oss-cn-shenzhen.aliyuncs.com
-  - oss-cn-wulanchabu.aliyuncs.com
-  - oss-cn-zhangjiakou.aliyuncs.com
-  - oss-enet.aliyuncs.com
-  - oss-eu-central-1.aliyuncs.com
-  - oss-eu-west-1.aliyuncs.com
-  - oss-me-east-1.aliyuncs.com
-  - oss-us-east-1.aliyuncs.com
-  - oss-us-west-1.aliyuncs.com
   - oyxdwx.com
-  - p-log.ykimg.com
   - pahhhf.com
   - pailitao.com
-  - passport-log.youku.com
   - pepsitmall.com
   - pftianshanno.com
   - philanthropy.xin
   - phpwind.com
   - phpwind.net
   - pickpikka.com
-  - pl.youku.com
-  - plbslog.umeng.com
   - poikm.com
   - polyinno.com
   - pp.cn
@@ -1171,15 +1057,11 @@ domain_suffix_set:
   - qwen.ai
   - qwqfzl.com
   - rdcnzz.com
-  - registry.aliyuncs.com
   - rergdfh.com
-  - resolve.umeng.com
-  - retcode.taobao.com
   - rexpos.cn
   - rocketmq.cloud
   - rosoyp.com
   - rtyhfg.com
-  - s-adashx.ut.youku.com
   - saee.org.cn
   - sbhimalayanml.com
   - scdn0077.com
@@ -1303,8 +1185,6 @@ domain_suffix_set:
   - sparenode.com
   - spdyidea.com
   - sqreader.com
-  - stat.youku.com
-  - statis.api.3g.youku.com
   - suopingbao.com
   - supet.com
   - sxhimalayanqd.com
@@ -1343,7 +1223,6 @@ domain_suffix_set:
   - tbsandbox.com
   - tbshare123.com
   - tburl.in
-  - tce.alicdn.com
   - tdd.la
   - teambition.com
   - teambition.net
@@ -1369,13 +1248,11 @@ domain_suffix_set:
   - tmqd.so
   - tmshare123.com
   - tmxz.me
-  - tns.simba.taobao.com
   - toaobg.com
   - tqiangg.cn
   - tqiangg.com
   - tqiangg.com.cn
   - tqiangg.net
-  - track.lc.quark.cn
   - trfgvb.com
   - tsm-yuntrust.com
   - ttpod.com
@@ -1391,23 +1268,15 @@ domain_suffix_set:
   - uetianshanyp.com
   - uhbthn.com
   - ujnfdfv.com
-  - ulogs.umeng.com
-  - ulogs.umengcloud.com
   - umeng.com
   - umengcloud.com
   - umsns.com
   - umtrack.com
   - urhimalayanak.com
   - url7.me
-  - utoken.umeng.com
   - uueasy.com
   - uuhimalayanqm.com
   - uyunad.com
-  - v6-adashx.ut.amap.com
-  - v6-adashx.ut.cainiao.com
-  - v6-adashx.ut.ele.me
-  - v6-adashx.ut.taobao.com
-  - v6-adashx.ut.youku.com
   - vctianshanvs.com
   - vds.com.cn
   - vghimalayandm.com
@@ -1416,7 +1285,6 @@ domain_suffix_set:
   - vhisxs.com
   - vshabo.com
   - vuxmpw.com
-  - w.cnzz.com
   - wan.wang
   - wandoujia.com
   - wanwang.com
@@ -1467,8 +1335,6 @@ domain_suffix_set:
   - ydvip00at.com
   - yisou.com
   - yitao.com
-  - yk-ssp.ad.youku.com
-  - ykad-data.youku.com
   - ykimg.com
   - youku.com
   - youku.tv
@@ -1482,12 +1348,10 @@ domain_suffix_set:
   - yundunwaf.com
   - yunos-inc.com
   - yunos.com
-  - yunpan.aliyun.com
   - yunqi.org
   - yushanfang.com
   - yzlngi.com
   - yzsnen.com
-  - z.gds.cnzz.com
   - zhinvnetwork.com
   - zhisheng.com
   - zimgs.cn
@@ -1644,12 +1508,12 @@ ip_cidr_set:
   - 8.208.0.0/12
 
 ip_cidr6_set:
-  - 2400:b200:1000::/36
-  - 2400:b200:2000::/36
-  - 2400:b200:3000::/36
-  - 2400:b200:4100::/48
-  - 2400:b200:4101::/48
-  - 2400:b200:4102::/48
-  - 2400:b200:4103::/48
-  - 2400:b200::/32
-  - 2400:b200::/36
+  - '2400:b200:1000::/36'
+  - '2400:b200:2000::/36'
+  - '2400:b200:3000::/36'
+  - '2400:b200:4100::/48'
+  - '2400:b200:4101::/48'
+  - '2400:b200:4102::/48'
+  - '2400:b200:4103::/48'
+  - '2400:b200::/32'
+  - '2400:b200::/36'

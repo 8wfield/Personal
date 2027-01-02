@@ -5,9 +5,9 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # LICENSE: MIT
-# 规则统计: 881
-# DOMAIN: 318
-# DOMAIN-SUFFIX: 550
+# 规则统计: 878
+# DOMAIN: 316
+# DOMAIN-SUFFIX: 549
 # DOMAIN-KEYWORD: 5
 # IP-CIDR: 4
 # IP-CIDR6: 2
@@ -27,7 +27,6 @@ HOST,aida.googleapis.com,Copilot
 HOST,aigc.s3.amazonaws.com,Copilot
 HOST,aip.baidubce.com,Copilot
 HOST,aisandbox-pa-webchannel.clients6.google.com,Copilot
-HOST,aisandbox-pa.googleapis.com,Copilot
 HOST,alkalicore-pa.clients.google.com,Copilot
 HOST,alkalicore-pa.clients6.google.com,Copilot
 HOST,alkalimakersuite-pa.clients.google.com,Copilot
@@ -154,7 +153,6 @@ HOST,integrate.api.nvidia.com,Copilot
 HOST,jetski-webchannel.googleapis.com,Copilot
 HOST,js.stripe.com,Copilot
 HOST,kieai.redpandaai.co,Copilot
-HOST,labs.google,Copilot
 HOST,labstailwind.pa.googleapis.com,Copilot
 HOST,lf3-lv-buz.vlabstatic.com,Copilot
 HOST,lh3.googleusercontent.com,Copilot
@@ -826,7 +824,6 @@ HOST-SUFFIX,tongyi.aliyun.com,Copilot
 HOST-SUFFIX,tongyi.com,Copilot
 HOST-SUFFIX,topview.ai,Copilot
 HOST-SUFFIX,topviewai.app,Copilot
-HOST-SUFFIX,trae-api-sg.mchost.guru,Copilot
 HOST-SUFFIX,trae.ai,Copilot
 HOST-SUFFIX,trae.cn,Copilot
 HOST-SUFFIX,trae.com.cn,Copilot

@@ -5,14 +5,11 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Kugou%26Kuwo.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 122
-# DOMAIN-SUFFIX: 31
+# 规则统计: 119
+# DOMAIN-SUFFIX: 28
 # IP-CIDR: 91
 
 HOST-SUFFIX,2496.cn,KugouKuwo
-HOST-SUFFIX,ads.service.kugou.com,KugouKuwo
-HOST-SUFFIX,adserviceretry.kglink.cn,KugouKuwo
-HOST-SUFFIX,adserviceretry.kugou.com,KugouKuwo
 HOST-SUFFIX,fanxingliveshow.com,KugouKuwo
 HOST-SUFFIX,gouwo.com,KugouKuwo
 HOST-SUFFIX,kgimg.com,KugouKuwo

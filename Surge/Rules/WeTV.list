@@ -4,7 +4,7 @@
 # 更新时间：2026-12-28 15:41:48
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/WeTV.list
 # LICENSE: 未声明许可证
-# 规则统计: 5
+# 规则统计: 7
 # DOMAIN-SUFFIX: 5
 # PROCESS-NAME: 2
 
@@ -13,3 +13,5 @@ DOMAIN-SUFFIX,iflix.com
 DOMAIN-SUFFIX,vv.video.qq.com
 DOMAIN-SUFFIX,wetv.vip
 DOMAIN-SUFFIX,wetvinfo.com
+PROCESS-NAME,com.tencent.qqlivei18n
+PROCESS-NAME,com.tencent.qqlivei18n.us

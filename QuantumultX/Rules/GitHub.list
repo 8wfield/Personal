@@ -7,19 +7,14 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Github.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Github.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 73
-# DOMAIN: 33
-# DOMAIN-SUFFIX: 38
+# 规则统计: 65
+# DOMAIN: 28
+# DOMAIN-SUFFIX: 36
 # DOMAIN-KEYWORD: 1
 # DOMAIN-REGEX: 1
 
-HOST,copilot-proxy.githubusercontent.com,GitHub
-HOST,copilot-telemetry-service.githubusercontent.com,GitHub
-HOST,copilot-telemetry.githubusercontent.com,GitHub
-HOST,copilot-workspace.githubnext.com,GitHub
 HOST,copilotprodattachments.blob.core.windows.net,GitHub
 HOST,github-api.arkoselabs.com,GitHub
-HOST,github-cloud.s3.amazonaws.com,GitHub
 HOST,github-production-release-asset-2e65be.s3.amazonaws.com,GitHub
 HOST,github-production-repository-file-5c1aeb.s3.amazonaws.com,GitHub
 HOST,github-production-repository-image-32fea6.s3.amazonaws.com,GitHub
@@ -47,10 +42,7 @@ HOST,productionresultssa7.blob.core.windows.net,GitHub
 HOST,productionresultssa8.blob.core.windows.net,GitHub
 HOST,productionresultssa9.blob.core.windows.net,GitHub
 HOST-KEYWORD,github,GitHub
-DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$,GitHub
 HOST-SUFFIX,atom.io,GitHub
-HOST-SUFFIX,cafe.github.com,GitHub
-HOST-SUFFIX,collector.github.com,GitHub
 HOST-SUFFIX,dependabot.com,GitHub
 HOST-SUFFIX,gh.io,GitHub
 HOST-SUFFIX,ghcr.io,GitHub

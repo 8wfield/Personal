@@ -5,12 +5,10 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Apple/Beats.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 717
-# DOMAIN: 1
+# 规则统计: 716
 # DOMAIN-SUFFIX: 716
 
 payload:
-- 'DOMAIN,beatselectronicsllc.tt.omtrdc.net'
 - 'DOMAIN-SUFFIX,100beatscheap.com'
 - 'DOMAIN-SUFFIX,1monsterbeatsbydreus.com'
 - 'DOMAIN-SUFFIX,2013beatsbydrdreonline.com'

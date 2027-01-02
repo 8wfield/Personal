@@ -5,8 +5,8 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Blued.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Blued.list
 # LICENSE: 未声明许可证
-# 规则统计: 32
-# DOMAIN-SUFFIX: 32
+# 规则统计: 31
+# DOMAIN-SUFFIX: 31
 
 DOMAIN-SUFFIX,bf99.com
 DOMAIN-SUFFIX,bldimg.com
@@ -14,7 +14,6 @@ DOMAIN-SUFFIX,bldlive.com
 DOMAIN-SUFFIX,blue-city.com
 DOMAIN-SUFFIX,blued.cn
 DOMAIN-SUFFIX,blued.com
-DOMAIN-SUFFIX,blued.irisdt.com
 DOMAIN-SUFFIX,bluedgames.cn
 DOMAIN-SUFFIX,bluedgames.com
 DOMAIN-SUFFIX,bluedimg.cn

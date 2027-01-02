@@ -4,16 +4,14 @@
 # 更新时间：2027-01-02 18:07:38
 # 上游: https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 # LICENSE: GPL-3.0
-# 规则统计: 213379
+# 规则统计: 213362
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 213377
+# DOMAIN-SUFFIX: 213360
 # DOMAIN-WILDCARD: 1
 
 payload:
 - 'DOMAIN,-tototix.gif'
 - 'DOMAIN-SUFFIX,*-datareceiver.aki-game.net'
-- 'DOMAIN-SUFFIX,*-default-cn.rum.aliyuncs.com'
-- 'DOMAIN-SUFFIX,*-sdk.rum.aliyuncs.com'
 - 'DOMAIN-SUFFIX,*.exaapi.com'
 - 'DOMAIN-SUFFIX,*adapt-beacon.awsprodops.movetv.com'
 - 'DOMAIN-SUFFIX,*cdn-settings.appsflyersdk.com'
@@ -3689,7 +3687,6 @@ payload:
 - 'DOMAIN-SUFFIX,9ywl0cwf7e37m5yi.tapin.gg'
 - 'DOMAIN-SUFFIX,9z6p1shhsh.top'
 - 'DOMAIN-SUFFIX,a*.chajiaotong.com'
-- 'DOMAIN-SUFFIX,a*.smlog.co.kr'
 - 'DOMAIN-SUFFIX,a-ads.com'
 - 'DOMAIN-SUFFIX,a-affiliate.net'
 - 'DOMAIN-SUFFIX,a-api.skz.dev'
@@ -7016,7 +7013,6 @@ payload:
 - 'DOMAIN-SUFFIX,ad-virtua.net'
 - 'DOMAIN-SUFFIX,ad-vortex.com'
 - 'DOMAIN-SUFFIX,ad-x.co.uk'
-- 'DOMAIN-SUFFIX,ad.*.doubleclick.net'
 - 'DOMAIN-SUFFIX,ad.001zb.com'
 - 'DOMAIN-SUFFIX,ad.1k3.com'
 - 'DOMAIN-SUFFIX,ad.22betpartners.com'
@@ -12418,7 +12414,6 @@ payload:
 - 'DOMAIN-SUFFIX,analytically.net'
 - 'DOMAIN-SUFFIX,analyticcdn.globalmailer.com'
 - 'DOMAIN-SUFFIX,analyticcdn.wlmediahub.com'
-- 'DOMAIN-SUFFIX,analytics*.carambo.la'
 - 'DOMAIN-SUFFIX,analytics*.clickdimensions.com'
 - 'DOMAIN-SUFFIX,analytics*.prezly.com'
 - 'DOMAIN-SUFFIX,analytics-*-nfl.yinzcam.com'
@@ -15453,7 +15448,6 @@ payload:
 - 'DOMAIN-SUFFIX,api*.amplitude.com'
 - 'DOMAIN-SUFFIX,api*.batmobi.net'
 - 'DOMAIN-SUFFIX,api*.batmobil.net'
-- 'DOMAIN-SUFFIX,api*.bidmachine.io'
 - 'DOMAIN-SUFFIX,api*.moengage.com'
 - 'DOMAIN-SUFFIX,api-*.hismarttv.com'
 - 'DOMAIN-SUFFIX,api-abtest-cdn.learnings.ai'
@@ -28097,7 +28091,6 @@ payload:
 - 'DOMAIN-SUFFIX,cdn-4k-webp.site'
 - 'DOMAIN-SUFFIX,cdn-a.raptor.digital'
 - 'DOMAIN-SUFFIX,cdn-ad.wtzw.com'
-- 'DOMAIN-SUFFIX,cdn-adn-*.rayjump.com'
 - 'DOMAIN-SUFFIX,cdn-ads.thesaigontimes.vn'
 - 'DOMAIN-SUFFIX,cdn-adtech.com'
 - 'DOMAIN-SUFFIX,cdn-adtrue.com'
@@ -33444,7 +33437,6 @@ payload:
 - 'DOMAIN-SUFFIX,countar.de'
 - 'DOMAIN-SUFFIX,countdown.emser.com'
 - 'DOMAIN-SUFFIX,counter*-yadro*-ru.unblocked.lol'
-- 'DOMAIN-SUFFIX,counter*.freecounter.ovh'
 - 'DOMAIN-SUFFIX,counter*.stat.ovh'
 - 'DOMAIN-SUFFIX,counter-go.de'
 - 'DOMAIN-SUFFIX,counter-gratis.com'
@@ -62287,7 +62279,6 @@ payload:
 - 'DOMAIN-SUFFIX,geoloc*.9cd47096ab1495d8d3b18667f6a52b9c.com'
 - 'DOMAIN-SUFFIX,geoloc*.geo20120530.com'
 - 'DOMAIN-SUFFIX,geoloc*.geostats.ovh'
-- 'DOMAIN-SUFFIX,geoloc*.geovisite.ovh'
 - 'DOMAIN-SUFFIX,geoloc.yospace.com'
 - 'DOMAIN-SUFFIX,geolocation.outreach.com'
 - 'DOMAIN-SUFFIX,geologypraised.com'
@@ -80626,7 +80617,6 @@ payload:
 - 'DOMAIN-SUFFIX,iqzjdpmkzglge.online'
 - 'DOMAIN-SUFFIX,iqzone.com'
 - 'DOMAIN-SUFFIX,iqzqagolxwjwj.website'
-- 'DOMAIN-SUFFIX,ir-new-cdn-eu-west-*-hb.rayjump.com'
 - 'DOMAIN-SUFFIX,ir-sdk.guardease.com'
 - 'DOMAIN-SUFFIX,ir.ecomatelas.fr'
 - 'DOMAIN-SUFFIX,ir.mihanstore.net'
@@ -88404,7 +88394,6 @@ payload:
 - 'DOMAIN-SUFFIX,letysheeps.ru'
 - 'DOMAIN-SUFFIX,leucoidstyed.com'
 - 'DOMAIN-SUFFIX,leudvisitor.qpon'
-- 'DOMAIN-SUFFIX,leue.stape.net'
 - 'DOMAIN-SUFFIX,leuhkoijpjwk.com'
 - 'DOMAIN-SUFFIX,leukomaplanishredroop.cfd'
 - 'DOMAIN-SUFFIX,leumia.io'
@@ -104289,7 +104278,6 @@ payload:
 - 'DOMAIN-SUFFIX,mcdmetric.aaa.com'
 - 'DOMAIN-SUFFIX,mcdmetrics.aaa.com'
 - 'DOMAIN-SUFFIX,mcdmetrics2.aaa.com'
-- 'DOMAIN-SUFFIX,mcdp-*.outbrain.com'
 - 'DOMAIN-SUFFIX,mcdrhiplbfxfk.website'
 - 'DOMAIN-SUFFIX,mcds.dalyfeds.com'
 - 'DOMAIN-SUFFIX,mcegpoujeecux.online'
@@ -109105,7 +109093,6 @@ payload:
 - 'DOMAIN-SUFFIX,mezkzq.dress-cons.com'
 - 'DOMAIN-SUFFIX,mezquitashery.com'
 - 'DOMAIN-SUFFIX,mezzobit.com'
-- 'DOMAIN-SUFFIX,mf*.advantage.as'
 - 'DOMAIN-SUFFIX,mf.edge44.testandtarget.omniture.com'
 - 'DOMAIN-SUFFIX,mf.militairefaction.com'
 - 'DOMAIN-SUFFIX,mf.uk38mhbj7hlehg2.cyou'
@@ -129580,7 +129567,6 @@ payload:
 - 'DOMAIN-SUFFIX,queqq.iumhealth.com'
 - 'DOMAIN-SUFFIX,queriesumm.cfd'
 - 'DOMAIN-SUFFIX,querngipsy.com'
-- 'DOMAIN-SUFFIX,query*.petametrics.com'
 - 'DOMAIN-SUFFIX,quesid.com'
 - 'DOMAIN-SUFFIX,quest.alis3.com.br'
 - 'DOMAIN-SUFFIX,questcorne.questcorn7538ercv.cc'
@@ -131907,7 +131893,6 @@ payload:
 - 'DOMAIN-SUFFIX,repnctirfhukm.online'
 - 'DOMAIN-SUFFIX,repo.rakanto.com'
 - 'DOMAIN-SUFFIX,reporo.net'
-- 'DOMAIN-SUFFIX,report*.appmetrica.webvisor.com'
 - 'DOMAIN-SUFFIX,report-edge.agora.io'
 - 'DOMAIN-SUFFIX,report-edge.rtesvc.com'
 - 'DOMAIN-SUFFIX,report-ps.meettech.net'
@@ -155714,7 +155699,6 @@ payload:
 - 'DOMAIN-SUFFIX,sonabudsshop-ss.checkoutera.com'
 - 'DOMAIN-SUFFIX,sonabudsshop-sst.shopboosta.com'
 - 'DOMAIN-SUFFIX,sonancejingals.qpon'
-- 'DOMAIN-SUFFIX,sonar*.xy.fbcdn.net'
 - 'DOMAIN-SUFFIX,sonar.ryanmoodyfishing.com'
 - 'DOMAIN-SUFFIX,sonarsurveyof.cfd'
 - 'DOMAIN-SUFFIX,sonchusbulimic.cyou'
@@ -190704,7 +190688,6 @@ payload:
 - 'DOMAIN-SUFFIX,trccvt.dhc.co.jp'
 - 'DOMAIN-SUFFIX,trck-connect.ais.arrow.com'
 - 'DOMAIN-SUFFIX,trck-connect.globalservices.arrow.com'
-- 'DOMAIN-SUFFIX,trck.*.prod-na.turntable.sonic.advertising.amazon.dev'
 - 'DOMAIN-SUFFIX,trck.academy.nuvia.media'
 - 'DOMAIN-SUFFIX,trck.acetrck.com'
 - 'DOMAIN-SUFFIX,trck.adamembersinsuranceplans.protective.com'

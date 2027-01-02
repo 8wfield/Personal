@@ -1,31 +1,19 @@
 # 规则名称: SocialMediaGlobal
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 631
-# DOMAIN: 17
-# DOMAIN-SUFFIX: 614
+# 规则统计: 610
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 605
 
 domain_set:
-  - adblogger.vk.com
-  - adblogger.vk.ru
-  - ads-api.twitter.com
-  - ads.vk.com
-  - ads.vk.ru
-  - adv.vk.ru
-  - advk.vk.ru
-  - analytics.vk.ru
   - e122475.dscg.akamaiedge.net
   - fbcdn-a.akamaihd.net
   - licdn.cn.cdn20.com
   - linkedin.sc.omtrdc.net
   - o30969.ingest.us.sentry.io
-  - st-ok-pts.cdn-vk.ru
-  - st-ok.cdn-vk.ru
-  - stats.vk-portal.net
-  - target.vk.com
 
 domain_suffix_set:
   - 9ineverse.com
@@ -38,11 +26,8 @@ domain_suffix_set:
   - acheterdesfollowersinstagram.com
   - acheterfollowersinstagram.com
   - ads-twitter.com
-  - adv.vk.com
   - advancediddetection.com
   - alive.bar
-  - analytics.facebook.com
-  - analytics.vk.com
   - apiok.ru
   - askfacebook.net
   - askfacebook.org
@@ -398,8 +383,6 @@ domain_suffix_set:
   - gacebook.com
   - gameroom.com
   - gfacecbook.com
-  - graph-fallback.instagram.com
-  - graph.instagram.com
   - groups.com
   - gyutte.site
   - hackerfacebook.com
@@ -518,8 +501,6 @@ domain_suffix_set:
   - mobilefacebook.com
   - mof.kemomi.me
   - moneywithfacebook.com
-  - ms.vk.com
-  - ms.vk.ru
   - msk.ilnk.info
   - msk.kitazawa.me
   - mvk.com
@@ -551,7 +532,6 @@ domain_suffix_set:
   - opencreate.org
   - pawoo.net
   - periscope.tv
-  - pixel.facebook.com
   - pscp.tv
   - reachtheworldonfacebook.com
   - redkix.com
@@ -562,7 +542,6 @@ domain_suffix_set:
   - supportfacebook.com
   - sushi.ski
   - t.co
-  - target.vk.ru
   - tellapart.com
   - terragraph.com
   - tfbnw.net

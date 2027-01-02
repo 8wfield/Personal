@@ -8,9 +8,9 @@
 # 上游: https://raw.githubusercontent.com/Mazetsz/ACL4SSR/master/Clash/NetEaseCloudMusic.list
 # 上游: https://ruleset.skk.moe/List/non_ip/neteasemusic.conf
 # LICENSE: CC BY-SA 4.0; 未声明许可证; AGPL-3.0
-# 规则统计: 52
+# 规则统计: 48
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 13
+# DOMAIN-SUFFIX: 9
 # USER-AGENT: 3
 # IP-CIDR: 35
 
@@ -22,11 +22,7 @@ domain_set:
 domain_suffix_set:
   - 163yun.com
   - api.iplay.163.com
-  - apm.music.163.com
-  - apm3.music.163.com
   - hz.netease.com
-  - interface.music.163.com
-  - interface3.music.163.com
   - mam.netease.com
   - music.126.com
   - music.126.net

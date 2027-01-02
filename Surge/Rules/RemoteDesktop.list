@@ -1,0 +1,18 @@
+# 规则名称: RemoteDesktop
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2026-12-27 11:50:41
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/RemoteDesktop.list
+# LICENSE: CC BY-SA 4.0
+# 规则统计: 9
+# PROCESS-NAME: 9
+
+PROCESS-NAME,CrashReport.exe
+PROCESS-NAME,DriverInstaller.exe
+PROCESS-NAME,SunloginClient.exe
+PROCESS-NAME,ToDesk.exe
+PROCESS-NAME,ToDesk_Service.exe
+PROCESS-NAME,ToDesk_Session.exe
+PROCESS-NAME,ToDesk_Setup.exe
+PROCESS-NAME,devcon.exe
+PROCESS-NAME,mstsc.exe

@@ -6,13 +6,9 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Gigabyte.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Gigabyte.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 10
-# DOMAIN: 3
+# 规则统计: 7
 # DOMAIN-SUFFIX: 7
 
-HOST,gigabyte2.azureedge.net,Gigabyte
-HOST,sa78gs.wpc.edgecastcdn.net,Gigabyte
-HOST,sni1dcb6gl.wpc.edgecastcdn.net,Gigabyte
 HOST-SUFFIX,aorus.com,Gigabyte
 HOST-SUFFIX,aoruszone.cn,Gigabyte
 HOST-SUFFIX,gigabyte.cn,Gigabyte

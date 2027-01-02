@@ -6,12 +6,10 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Zee.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Zee.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 23
-# DOMAIN: 1
+# 规则统计: 22
 # DOMAIN-SUFFIX: 22
 
 payload:
-- 'DOMAIN,zeenews-fonts.s3.amazonaws.com'
 - 'DOMAIN-SUFFIX,bgr.in'
 - 'DOMAIN-SUFFIX,bollywoodlife.com'
 - 'DOMAIN-SUFFIX,careerfundas.com'

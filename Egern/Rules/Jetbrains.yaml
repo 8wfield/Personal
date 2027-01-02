@@ -6,14 +6,12 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Jetbrains.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Jetbrains.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 26
-# DOMAIN-SUFFIX: 26
+# 规则统计: 24
+# DOMAIN-SUFFIX: 24
 
 domain_suffix_set:
-  - cdn.jetbrains.com
   - datalore.io
   - grazie.ai
-  - grazie.aws.intellij.net
   - intellij.com
   - intellij.net
   - intellij.org

@@ -5,8 +5,8 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/GaoDe.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 16
-# DOMAIN-SUFFIX: 16
+# 规则统计: 11
+# DOMAIN-SUFFIX: 11
 
 domain_suffix_set:
   - a-map.cn
@@ -14,14 +14,9 @@ domain_suffix_set:
   - a-map.link
   - a-map.vip
   - acloudrender.com
-  - adashx.ut.amap.com
   - amap.com
   - amap.net
   - amapauto.com
   - anav.com
   - autonavi.com
-  - dualstack-logs.amap.com
   - gaode.com
-  - logs.amap.com
-  - optimus-ads.amap.com
-  - v6-adashx.ut.amap.com

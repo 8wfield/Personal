@@ -2,12 +2,11 @@
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
 # 更新时间：2026-12-28 15:41:48
-# 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/360.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/360.list
-# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 288
-# DOMAIN-SUFFIX: 288
+# LICENSE: CC BY-SA 4.0; 未声明许可证
+# 规则统计: 279
+# DOMAIN-SUFFIX: 279
 
 DOMAIN-SUFFIX,0360.cn
 DOMAIN-SUFFIX,1360.cn
@@ -121,7 +120,6 @@ DOMAIN-SUFFIX,beifangsl.cn
 DOMAIN-SUFFIX,bogg4.cn
 DOMAIN-SUFFIX,brmnq.com
 DOMAIN-SUFFIX,by0pq.cn
-DOMAIN-SUFFIX,c.sayhi.360.cn
 DOMAIN-SUFFIX,c30tu.cn
 DOMAIN-SUFFIX,c4vxy.cn
 DOMAIN-SUFFIX,c8bjj.cn
@@ -159,8 +157,6 @@ DOMAIN-SUFFIX,ez4q2.cn
 DOMAIN-SUFFIX,f1bbu.cn
 DOMAIN-SUFFIX,f3n0k.cn
 DOMAIN-SUFFIX,fc7eh.cn
-DOMAIN-SUFFIX,fenxi.360.cn
-DOMAIN-SUFFIX,fenxi.com
 DOMAIN-SUFFIX,fie1i.cn
 DOMAIN-SUFFIX,fihlx.cn
 DOMAIN-SUFFIX,fm18l.cn
@@ -187,13 +183,10 @@ DOMAIN-SUFFIX,jrurl.cn
 DOMAIN-SUFFIX,kouxin.cn
 DOMAIN-SUFFIX,kouxin.com
 DOMAIN-SUFFIX,kouxin.net
-DOMAIN-SUFFIX,lianmeng.360.cn
 DOMAIN-SUFFIX,ludashi.com
 DOMAIN-SUFFIX,luyou360.cn
-DOMAIN-SUFFIX,mediav.com
 DOMAIN-SUFFIX,mgamer.cn
 DOMAIN-SUFFIX,monidata.com
-DOMAIN-SUFFIX,mvad.com
 DOMAIN-SUFFIX,n.cn
 DOMAIN-SUFFIX,namiso.com
 DOMAIN-SUFFIX,ncfimg.com
@@ -249,9 +242,6 @@ DOMAIN-SUFFIX,qikucdn.com
 DOMAIN-SUFFIX,qiyuns3.cn
 DOMAIN-SUFFIX,qiyuns3.com
 DOMAIN-SUFFIX,qss-lb.com
-DOMAIN-SUFFIX,s.360.cn
-DOMAIN-SUFFIX,s.so.360.cn
-DOMAIN-SUFFIX,s.union.360.cn
 DOMAIN-SUFFIX,safe-lb.com
 DOMAIN-SUFFIX,securityinsight.com
 DOMAIN-SUFFIX,securityinsight.com.cn

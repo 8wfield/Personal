@@ -6,9 +6,9 @@
 # 上游: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # 上游: https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
-# 规则统计: 918
-# DOMAIN: 338
-# DOMAIN-SUFFIX: 564
+# 规则统计: 894
+# DOMAIN: 317
+# DOMAIN-SUFFIX: 561
 # DOMAIN-KEYWORD: 6
 # DOMAIN-REGEX: 1
 # URL-REGEX: 1
@@ -23,7 +23,6 @@ domain_set:
   - agent.xfyun.cn
   - ai-gateway.vercel.sh
   - ai.developer.meta.com
-  - ai.google.dev
   - ai.youdao.com
   - ai.zhaomi.cn
   - aicloud-fe.ydstatic.com
@@ -34,7 +33,6 @@ domain_set:
   - aigc.s3.amazonaws.com
   - aip.baidubce.com
   - aisandbox-pa-webchannel.clients6.google.com
-  - aisandbox-pa.googleapis.com
   - alkalicore-pa.clients.google.com
   - alkalicore-pa.clients6.google.com
   - alkalimakersuite-pa.clients.google.com
@@ -46,8 +44,6 @@ domain_set:
   - anthropic.com.cdn.cloudflare.net
   - antigravity-cli-auto-updater-974169037036.us-central1.run.app
   - antigravity-pa.googleapis.com
-  - antigravity-unleash.goog
-  - antigravity.google
   - antigravity.googleapis.com
   - antigravity.static.usercontent.goog
   - api-dx.xf-yun.com
@@ -56,7 +52,6 @@ domain_set:
   - api.github.com
   - api.hunyuan.cloud.tencent.com
   - api.inferera.com
-  - api.jetbrains.ai
   - api.modelarts-maas.com
   - api.msn.com
   - api.statsig.com
@@ -82,7 +77,6 @@ domain_set:
   - bailian.console.aliyun.com
   - bing-shopping.microsoft-falcon.io
   - biz.peiyinapp.com
-  - bridge.claudeusercontent.com
   - browser-intake-datadoghq.com
   - build.nvidia.com
   - cbm01.cn-huabei-1.xf-yun.com
@@ -95,13 +89,10 @@ domain_set:
   - challenges.cloudflare.com
   - chatterfly.gtimg.com
   - chatterfly.tencent.com
-  - claude.site
   - clawhub.com
   - client-api.arkoselabs.com
   - client-telemetry.us-east-1.amazonaws.com
-  - cloud.zed.dev
   - cloudaicompanion.googleapis.com
-  - cloudcode-pa.googleapis.com
   - cn-hongkong.dashscope.aliyuncs.com
   - cn-huabei-1.xf-yun.com
   - codewhisperer.us-east-1.amazonaws.com
@@ -153,13 +144,10 @@ domain_set:
   - frontend-apps-multi-region.workos.com
   - frontier-sg.capcut.com
   - frontier.jianying.com
-  - gateway.ai.cloudflare.com
   - gateway.bingviz.microsoft.net
   - gateway.bingviz.microsoftapp.net
-  - geller-pa.googleapis.com
   - geminiweb-pa.clients.google.com
   - geminiweb-pa.clients6.google.com
-  - generativelanguage.googleapis.com
   - http-intake.logs.us5.datadoghq.com
   - hunyuan.tencentcloudapi.com
   - idetoolkits-hostedfiles.amazonaws.com
@@ -171,9 +159,7 @@ domain_set:
   - integrate.api.nvidia.com
   - jetski-webchannel.googleapis.com
   - js.stripe.com
-  - jules.google.com
   - kieai.redpandaai.co
-  - labs.google
   - labstailwind.pa.googleapis.com
   - lf3-lv-buz.vlabstatic.com
   - lh3.googleusercontent.com
@@ -205,13 +191,10 @@ domain_set:
   - odc.officeapps.live.com
   - openai-api.arkoselabs.com
   - openai.qualtrics.com
-  - openaiapi-site.azureedge.net
   - openaiassets.blob.core.windows.net
   - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
-  - openaicom.imgix.net
   - openaicomproductionae4b.blob.core.windows.net
   - openapi.youdao.com
-  - openrouter.ai
   - openspeech.bytedance.com
   - openstorage.xfyousheng.com
   - opentrain.xfyousheng.com
@@ -233,7 +216,6 @@ domain_set:
   - peiyinshenqi-1254161078.file.myqcloud.com
   - ppl-ai-file-upload.s3.amazonaws.com
   - pplx-res.cloudinary.com
-  - proactivebackend-pa.googleapis.com
   - production-copilot-host-austriaeast.webpubsub.azure.com
   - production-copilot-host-centralus-02.webpubsub.azure.com
   - production-copilot-host-centralus.webpubsub.azure.com
@@ -242,7 +224,6 @@ domain_set:
   - production-copilot-host-westus3.webpubsub.azure.com
   - production-copilot-host.webpubsub.azure.com
   - production-openaicom-storage.azureedge.net
-  - prompt-to-audio.lovable.app
   - q-developer-integration.us-east-1.api.aws
   - qanything.ai
   - qanything.youdao.com
@@ -261,8 +242,6 @@ domain_set:
   - seko-resource.sensetime.com
   - senseavatar.sensetime.com
   - servd-anthropic-website.b-cdn.net
-  - server.codeium.com
-  - server.self-serve.windsurf.com
   - setup.workos.com
   - sf16-web-login-neutral.capcutstatic.com
   - sf16-web-tos-buz.capcutstatic.com
@@ -565,7 +544,6 @@ domain_suffix_set:
   - flowmusic.app
   - g.ai
   - gamma.app
-  - gateway.ai.cloudflare.com
   - geller-pa.googleapis.com
   - gemini.google
   - gemini.google.com
@@ -596,7 +574,6 @@ domain_suffix_set:
   - happywan.cn
   - happywan.com
   - hedra.com
-  - hermes-agent.nousresearch.com
   - heygen.ai
   - heygen.com
   - hf.co
@@ -863,7 +840,6 @@ domain_suffix_set:
   - tongyi.com
   - topview.ai
   - topviewai.app
-  - trae-api-sg.mchost.guru
   - trae.ai
   - trae.cn
   - trae.com.cn
@@ -943,8 +919,8 @@ ip_cidr_set:
   - 64.23.132.171/32
 
 ip_cidr6_set:
-  - 2604:f20::/32
-  - 2607:6bc0::/32
+  - '2604:f20::/32'
+  - '2607:6bc0::/32'
 
 url_regex_set:
   - 'https://www\.google\.com/.*continue=https://gemini\.google\.com.+'

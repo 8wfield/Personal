@@ -6,8 +6,8 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Rakuten.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Rakuten.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 37
-# DOMAIN-SUFFIX: 37
+# 规则统计: 36
+# DOMAIN-SUFFIX: 36
 
 HOST-SUFFIX,bfads.net,Rakuten
 HOST-SUFFIX,buyservices.com,Rakuten
@@ -37,7 +37,6 @@ HOST-SUFFIX,rakutengiftcards.ca,Rakuten
 HOST-SUFFIX,rclon.com,Rakuten
 HOST-SUFFIX,rebates.jp,Rakuten
 HOST-SUFFIX,rrcbsn.com,Rakuten
-HOST-SUFFIX,s-bid.rmp.rakuten.com,Rakuten
 HOST-SUFFIX,showtime.co.jp,Rakuten
 HOST-SUFFIX,vbcdn.com,Rakuten
 HOST-SUFFIX,vbcdn.net,Rakuten

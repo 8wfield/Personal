@@ -6,13 +6,12 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Globalsign.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Globalsign.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 21
-# DOMAIN: 2
+# 规则统计: 20
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 19
 
 domain_set:
   - cdn.globalsigncdn.com.cdn.cloudflare.net
-  - crl.globalsign.net
 
 domain_suffix_set:
   - alphassl.com

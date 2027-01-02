@@ -8,8 +8,8 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Twitter.list
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Twitter.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 38
-# DOMAIN: 2
+# 规则统计: 37
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 27
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 8
@@ -17,7 +17,6 @@
 no_resolve: true
 
 domain_set:
-  - ads-api.twitter.com
   - o30969.ingest.us.sentry.io
 
 domain_suffix_set:
@@ -53,7 +52,7 @@ domain_keyword_set:
   - twitter
 
 ip_cidr_set:
-  - 104.244.42.0/21
+  - 104.244.40.0/21
   - 192.133.76.0/22
   - 199.16.156.0/22
   - 199.59.148.0/22

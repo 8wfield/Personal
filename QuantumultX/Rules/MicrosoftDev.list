@@ -1,17 +1,16 @@
 # 规则名称: MicrosoftDev
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 80
-# DOMAIN: 22
+# 规则统计: 78
+# DOMAIN: 20
 # DOMAIN-SUFFIX: 58
 
 HOST,az764295.vo.msecnd.net,MicrosoftDev
 HOST,bingsettingssearch.trafficmanager.net,MicrosoftDev
 HOST,builds.dotnet.microsoft.com,MicrosoftDev
-HOST,dc.services.visualstudio.com,MicrosoftDev
 HOST,default.exp-tas.com,MicrosoftDev
 HOST,developer.microsoft.com,MicrosoftDev
 HOST,dotnetcli.trafficmanager.net,MicrosoftDev
@@ -22,7 +21,6 @@ HOST,poshtestgallery.cloudapp.net,MicrosoftDev
 HOST,psg-int-centralus.cloudapp.net,MicrosoftDev
 HOST,psg-int-eastus.cloudapp.net,MicrosoftDev
 HOST,rink.hockeyapp.net,MicrosoftDev
-HOST,rt.services.visualstudio.com,MicrosoftDev
 HOST,sundry-star-net-geo.trafficmanager.net,MicrosoftDev
 HOST,vscode-sync-insiders.trafficmanager.net,MicrosoftDev
 HOST,vscode-sync.trafficmanager.net,MicrosoftDev

@@ -6,21 +6,18 @@
 # 上游: https://ruleset.skk.moe/List/non_ip/reject-drop.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf
 # LICENSE: CC BY-SA 4.0; AGPL-3.0
-# 规则统计: 40427
-# DOMAIN: 13
-# DOMAIN-SUFFIX: 40395
+# 规则统计: 40419
+# DOMAIN: 10
+# DOMAIN-SUFFIX: 40390
 # DOMAIN-KEYWORD: 2
 # DOMAIN-WILDCARD: 8
 # IP-CIDR: 9
 
-HOST,aepxlg.adobe.com,Privacy
 HOST,api.segment.io,Privacy
-HOST,data.bilibili.com,Privacy
 HOST,dataflow.biliapi.com,Privacy
 HOST,livewebbs2pcdn.msstatic.com,Privacy
 HOST,nom.telemetrydeck.com,Privacy
 HOST,qn-cdnfile1pcdn.msstatic.com,Privacy
-HOST,stat.youpin.mi.com,Privacy
 HOST,stats.grafana.org,Privacy
 HOST,stun.douyucdn.cn,Privacy
 HOST,stun1.douyucdn.cn,Privacy
@@ -2894,7 +2891,6 @@ HOST-SUFFIX,a8.toraiz.jp,Privacy
 HOST-SUFFIX,a8.tour-sys.com,Privacy
 HOST-SUFFIX,a8.tour.jtrip.co.jp,Privacy
 HOST-SUFFIX,a8.toyoumo.jp,Privacy
-HOST-SUFFIX,a8.track.entry.dokoyorimo.com,Privacy
 HOST-SUFFIX,a8.triple-m.jp,Privacy
 HOST-SUFFIX,a8.tscubic.com,Privacy
 HOST-SUFFIX,a8.uchi-iwai.net,Privacy
@@ -12227,8 +12223,6 @@ HOST-SUFFIX,etwovr.underarmour.eu,Privacy
 HOST-SUFFIX,etx.indiatimes.com,Privacy
 HOST-SUFFIX,etznkn.ec-store.net,Privacy
 HOST-SUFFIX,eu-1-id5-sync.com,Privacy
-HOST-SUFFIX,eu-mobile.events.data.microsoft.com,Privacy
-HOST-SUFFIX,eu-office.events.data.microsoft.com,Privacy
 HOST-SUFFIX,eu.business.samsung.com,Privacy
 HOST-SUFFIX,eu.cignaglobalhealth.com,Privacy
 HOST-SUFFIX,eu.gldn.io,Privacy
@@ -22265,7 +22259,6 @@ HOST-SUFFIX,mit.dws.com,Privacy
 HOST-SUFFIX,mit.dws.de,Privacy
 HOST-SUFFIX,mit.postbank.de,Privacy
 HOST-SUFFIX,mit.researchlog.db.com,Privacy
-HOST-SUFFIX,mit.researchlog.dbresearch.com,Privacy
 HOST-SUFFIX,mit.researchlog.dbresearch.de,Privacy
 HOST-SUFFIX,mit3app.3.dk,Privacy
 HOST-SUFFIX,mitour.de,Privacy
@@ -38427,7 +38420,6 @@ HOST-SUFFIX,vonazon.actonservice.com,Privacy
 HOST-SUFFIX,vonvdn.garden.ne.jp,Privacy
 HOST-SUFFIX,voqysr.afr-web.co.jp,Privacy
 HOST-SUFFIX,voroud.wine.com.br,Privacy
-HOST-SUFFIX,vortex.data.microsoft.com,Privacy
 HOST-SUFFIX,vortex.hulu.com,Privacy
 HOST-SUFFIX,vote.speaqapp.com,Privacy
 HOST-SUFFIX,votedotorg.outvote.io,Privacy

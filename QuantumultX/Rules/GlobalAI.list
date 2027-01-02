@@ -6,9 +6,9 @@
 # 上游: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # 上游: https://ruleset.skk.moe/List/non_ip/ai.conf
 # LICENSE: MIT; AGPL-3.0
-# 规则统计: 918
-# DOMAIN: 338
-# DOMAIN-SUFFIX: 564
+# 规则统计: 892
+# DOMAIN: 317
+# DOMAIN-SUFFIX: 561
 # DOMAIN-KEYWORD: 6
 # DOMAIN-REGEX: 1
 # URL-REGEX: 1
@@ -20,7 +20,6 @@
 HOST,agent.xfyun.cn,GlobalAI
 HOST,ai-gateway.vercel.sh,GlobalAI
 HOST,ai.developer.meta.com,GlobalAI
-HOST,ai.google.dev,GlobalAI
 HOST,ai.youdao.com,GlobalAI
 HOST,ai.zhaomi.cn,GlobalAI
 HOST,aicloud-fe.ydstatic.com,GlobalAI
@@ -31,7 +30,6 @@ HOST,aida.googleapis.com,GlobalAI
 HOST,aigc.s3.amazonaws.com,GlobalAI
 HOST,aip.baidubce.com,GlobalAI
 HOST,aisandbox-pa-webchannel.clients6.google.com,GlobalAI
-HOST,aisandbox-pa.googleapis.com,GlobalAI
 HOST,alkalicore-pa.clients.google.com,GlobalAI
 HOST,alkalicore-pa.clients6.google.com,GlobalAI
 HOST,alkalimakersuite-pa.clients.google.com,GlobalAI
@@ -43,8 +41,6 @@ HOST,anthropic.auth0.com,GlobalAI
 HOST,anthropic.com.cdn.cloudflare.net,GlobalAI
 HOST,antigravity-cli-auto-updater-974169037036.us-central1.run.app,GlobalAI
 HOST,antigravity-pa.googleapis.com,GlobalAI
-HOST,antigravity-unleash.goog,GlobalAI
-HOST,antigravity.google,GlobalAI
 HOST,antigravity.googleapis.com,GlobalAI
 HOST,antigravity.static.usercontent.goog,GlobalAI
 HOST,api-dx.xf-yun.com,GlobalAI
@@ -53,7 +49,6 @@ HOST,api.cloudflare.com,GlobalAI
 HOST,api.github.com,GlobalAI
 HOST,api.hunyuan.cloud.tencent.com,GlobalAI
 HOST,api.inferera.com,GlobalAI
-HOST,api.jetbrains.ai,GlobalAI
 HOST,api.modelarts-maas.com,GlobalAI
 HOST,api.msn.com,GlobalAI
 HOST,api.statsig.com,GlobalAI
@@ -79,7 +74,6 @@ HOST,aws-toolkit-language-servers.amazonaws.com,GlobalAI
 HOST,bailian.console.aliyun.com,GlobalAI
 HOST,bing-shopping.microsoft-falcon.io,GlobalAI
 HOST,biz.peiyinapp.com,GlobalAI
-HOST,bridge.claudeusercontent.com,GlobalAI
 HOST,browser-intake-datadoghq.com,GlobalAI
 HOST,build.nvidia.com,GlobalAI
 HOST,cbm01.cn-huabei-1.xf-yun.com,GlobalAI
@@ -92,13 +86,10 @@ HOST,cdn.workos.com,GlobalAI
 HOST,challenges.cloudflare.com,GlobalAI
 HOST,chatterfly.gtimg.com,GlobalAI
 HOST,chatterfly.tencent.com,GlobalAI
-HOST,claude.site,GlobalAI
 HOST,clawhub.com,GlobalAI
 HOST,client-api.arkoselabs.com,GlobalAI
 HOST,client-telemetry.us-east-1.amazonaws.com,GlobalAI
-HOST,cloud.zed.dev,GlobalAI
 HOST,cloudaicompanion.googleapis.com,GlobalAI
-HOST,cloudcode-pa.googleapis.com,GlobalAI
 HOST,cn-hongkong.dashscope.aliyuncs.com,GlobalAI
 HOST,cn-huabei-1.xf-yun.com,GlobalAI
 HOST,codewhisperer.us-east-1.amazonaws.com,GlobalAI
@@ -150,13 +141,10 @@ HOST,forwarder.workos.com,GlobalAI
 HOST,frontend-apps-multi-region.workos.com,GlobalAI
 HOST,frontier-sg.capcut.com,GlobalAI
 HOST,frontier.jianying.com,GlobalAI
-HOST,gateway.ai.cloudflare.com,GlobalAI
 HOST,gateway.bingviz.microsoft.net,GlobalAI
 HOST,gateway.bingviz.microsoftapp.net,GlobalAI
-HOST,geller-pa.googleapis.com,GlobalAI
 HOST,geminiweb-pa.clients.google.com,GlobalAI
 HOST,geminiweb-pa.clients6.google.com,GlobalAI
-HOST,generativelanguage.googleapis.com,GlobalAI
 HOST,http-intake.logs.us5.datadoghq.com,GlobalAI
 HOST,hunyuan.tencentcloudapi.com,GlobalAI
 HOST,idetoolkits-hostedfiles.amazonaws.com,GlobalAI
@@ -168,9 +156,7 @@ HOST,img-1336283408.cos.accelerate.myqcloud.com,GlobalAI
 HOST,integrate.api.nvidia.com,GlobalAI
 HOST,jetski-webchannel.googleapis.com,GlobalAI
 HOST,js.stripe.com,GlobalAI
-HOST,jules.google.com,GlobalAI
 HOST,kieai.redpandaai.co,GlobalAI
-HOST,labs.google,GlobalAI
 HOST,labstailwind.pa.googleapis.com,GlobalAI
 HOST,lf3-lv-buz.vlabstatic.com,GlobalAI
 HOST,lh3.googleusercontent.com,GlobalAI
@@ -202,13 +188,10 @@ HOST,o33249.ingest.us.sentry.io,GlobalAI
 HOST,odc.officeapps.live.com,GlobalAI
 HOST,openai-api.arkoselabs.com,GlobalAI
 HOST,openai.qualtrics.com,GlobalAI
-HOST,openaiapi-site.azureedge.net,GlobalAI
 HOST,openaiassets.blob.core.windows.net,GlobalAI
 HOST,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,GlobalAI
-HOST,openaicom.imgix.net,GlobalAI
 HOST,openaicomproductionae4b.blob.core.windows.net,GlobalAI
 HOST,openapi.youdao.com,GlobalAI
-HOST,openrouter.ai,GlobalAI
 HOST,openspeech.bytedance.com,GlobalAI
 HOST,openstorage.xfyousheng.com,GlobalAI
 HOST,opentrain.xfyousheng.com,GlobalAI
@@ -230,7 +213,6 @@ HOST,peiyin.xunfei.cn,GlobalAI
 HOST,peiyinshenqi-1254161078.file.myqcloud.com,GlobalAI
 HOST,ppl-ai-file-upload.s3.amazonaws.com,GlobalAI
 HOST,pplx-res.cloudinary.com,GlobalAI
-HOST,proactivebackend-pa.googleapis.com,GlobalAI
 HOST,production-copilot-host-austriaeast.webpubsub.azure.com,GlobalAI
 HOST,production-copilot-host-centralus-02.webpubsub.azure.com,GlobalAI
 HOST,production-copilot-host-centralus.webpubsub.azure.com,GlobalAI
@@ -239,7 +221,6 @@ HOST,production-copilot-host-westus.webpubsub.azure.com,GlobalAI
 HOST,production-copilot-host-westus3.webpubsub.azure.com,GlobalAI
 HOST,production-copilot-host.webpubsub.azure.com,GlobalAI
 HOST,production-openaicom-storage.azureedge.net,GlobalAI
-HOST,prompt-to-audio.lovable.app,GlobalAI
 HOST,q-developer-integration.us-east-1.api.aws,GlobalAI
 HOST,qanything.ai,GlobalAI
 HOST,qanything.youdao.com,GlobalAI
@@ -258,8 +239,6 @@ HOST,runway-static-assets.s3.amazonaws.com,GlobalAI
 HOST,seko-resource.sensetime.com,GlobalAI
 HOST,senseavatar.sensetime.com,GlobalAI
 HOST,servd-anthropic-website.b-cdn.net,GlobalAI
-HOST,server.codeium.com,GlobalAI
-HOST,server.self-serve.windsurf.com,GlobalAI
 HOST,setup.workos.com,GlobalAI
 HOST,sf16-web-login-neutral.capcutstatic.com,GlobalAI
 HOST,sf16-web-tos-buz.capcutstatic.com,GlobalAI
@@ -361,7 +340,6 @@ HOST-KEYWORD,datadog,GlobalAI
 HOST-KEYWORD,openai,GlobalAI
 HOST-KEYWORD,sentry,GlobalAI
 HOST-KEYWORD,sift,GlobalAI
-DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$,GlobalAI
 HOST-SUFFIX,302.ai,GlobalAI
 HOST-SUFFIX,abtestvm-sg.bytedance.com,GlobalAI
 HOST-SUFFIX,acestudio.ai,GlobalAI
@@ -567,7 +545,6 @@ HOST-SUFFIX,flow.google.com,GlobalAI
 HOST-SUFFIX,flowmusic.app,GlobalAI
 HOST-SUFFIX,g.ai,GlobalAI
 HOST-SUFFIX,gamma.app,GlobalAI
-HOST-SUFFIX,gateway.ai.cloudflare.com,GlobalAI
 HOST-SUFFIX,geller-pa.googleapis.com,GlobalAI
 HOST-SUFFIX,gemini.google,GlobalAI
 HOST-SUFFIX,gemini.google.com,GlobalAI
@@ -598,7 +575,6 @@ HOST-SUFFIX,happyshrimp.cn,GlobalAI
 HOST-SUFFIX,happywan.cn,GlobalAI
 HOST-SUFFIX,happywan.com,GlobalAI
 HOST-SUFFIX,hedra.com,GlobalAI
-HOST-SUFFIX,hermes-agent.nousresearch.com,GlobalAI
 HOST-SUFFIX,heygen.ai,GlobalAI
 HOST-SUFFIX,heygen.com,GlobalAI
 HOST-SUFFIX,hf.co,GlobalAI
@@ -865,7 +841,6 @@ HOST-SUFFIX,tongyi.aliyun.com,GlobalAI
 HOST-SUFFIX,tongyi.com,GlobalAI
 HOST-SUFFIX,topview.ai,GlobalAI
 HOST-SUFFIX,topviewai.app,GlobalAI
-HOST-SUFFIX,trae-api-sg.mchost.guru,GlobalAI
 HOST-SUFFIX,trae.ai,GlobalAI
 HOST-SUFFIX,trae.cn,GlobalAI
 HOST-SUFFIX,trae.com.cn,GlobalAI
@@ -934,4 +909,3 @@ IP-CIDR,24.199.123.28/32,GlobalAI
 IP-CIDR,64.23.132.171/32,GlobalAI
 IP6-CIDR,2604:f20::/32,GlobalAI
 IP6-CIDR,2607:6bc0::/32,GlobalAI
-URL-REGEX,https://www\.google\.com/.*continue=https://gemini\.google\.com.+,GlobalAI

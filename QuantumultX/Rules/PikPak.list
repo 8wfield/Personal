@@ -5,15 +5,13 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/tugepaopao/Image-Storage/master/rule/QuantumultX/pikpak.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 23
+# 规则统计: 14
 # DOMAIN: 1
-# DOMAIN-SUFFIX: 21
+# DOMAIN-SUFFIX: 12
 # DOMAIN-KEYWORD: 1
 
 HOST,o4504926511693824.ingest.sentry.io,PikPak
 HOST-KEYWORD,mypikpak,PikPak
-HOST-SUFFIX,api-drive.mypikpak.com,PikPak
-HOST-SUFFIX,config.mypikpak.com,PikPak
 HOST-SUFFIX,dlandroid.rcv.sandai.net,PikPak
 HOST-SUFFIX,hub5idx.v6.shub.sandai.net,PikPak
 HOST-SUFFIX,hub5pn.wap.sandai.net,PikPak
@@ -26,10 +24,3 @@ HOST-SUFFIX,pickpackapp.com,PikPak
 HOST-SUFFIX,pikpak.io,PikPak
 HOST-SUFFIX,pikpak.me,PikPak
 HOST-SUFFIX,pikpakdrive.com,PikPak
-HOST-SUFFIX,static.mypikpak.com,PikPak
-HOST-SUFFIX,user.mypikpak.com,PikPak
-HOST-SUFFIX,vod0049-aliyun18-vip-lixian.mypikpak.com,PikPak
-HOST-SUFFIX,vod0050-aliyun18-vip-lixian.mypikpak.com,PikPak
-HOST-SUFFIX,vod0051-aliyun18-vip-lixian.mypikpak.com,PikPak
-HOST-SUFFIX,vod0393-aliyun18-vip-lixian.mypikpak.com,PikPak
-HOST-SUFFIX,vod0395-aliyun18-vip-lixian.mypikpak.com,PikPak

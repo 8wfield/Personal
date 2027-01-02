@@ -1,14 +1,12 @@
 # 规则名称: Aliyun
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 92
-# DOMAIN-SUFFIX: 92
+# 规则统计: 84
+# DOMAIN-SUFFIX: 84
 
-HOST-SUFFIX,acjs.aliyun.com,Aliyun
-HOST-SUFFIX,adash-emas.cn-hangzhou.aliyuncs.com,Aliyun
 HOST-SUFFIX,adash.man.aliyuncs.com,Aliyun
 HOST-SUFFIX,alibabadns.com,Aliyun
 HOST-SUFFIX,alicdn.com,Aliyun
@@ -19,7 +17,6 @@ HOST-SUFFIX,alidns.com,Aliyun
 HOST-SUFFIX,aligfwaf.com,Aliyun
 HOST-SUFFIX,alikunlun.com,Aliyun
 HOST-SUFFIX,alikunlun.net,Aliyun
-HOST-SUFFIX,alimama.alicdn.com,Aliyun
 HOST-SUFFIX,aliyun-inc.com,Aliyun
 HOST-SUFFIX,aliyun-iot-share.com,Aliyun
 HOST-SUFFIX,aliyun.com,Aliyun
@@ -29,9 +26,6 @@ HOST-SUFFIX,aliyunfile.com,Aliyun
 HOST-SUFFIX,aliyunidaas.com,Aliyun
 HOST-SUFFIX,aliyunpds.com,Aliyun
 HOST-SUFFIX,ap-southeast-1.aliyuncs.com,Aliyun
-HOST-SUFFIX,atanx.alicdn.com,Aliyun
-HOST-SUFFIX,atanx2.alicdn.com,Aliyun
-HOST-SUFFIX,baichuan-sdk.alicdn.com,Aliyun
 HOST-SUFFIX,cdngslb.com,Aliyun
 HOST-SUFFIX,cn-beijing.aliyuncs.com,Aliyun
 HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,Aliyun
@@ -68,7 +62,6 @@ HOST-SUFFIX,kunlunwe.com,Aliyun
 HOST-SUFFIX,log-global.aliyuncs.com,Aliyun
 HOST-SUFFIX,mxhichina.com,Aliyun
 HOST-SUFFIX,myalicdn.com,Aliyun
-HOST-SUFFIX,nbsdk-baichuan.alicdn.com,Aliyun
 HOST-SUFFIX,oss-ap-northeast-1.aliyuncs.com,Aliyun
 HOST-SUFFIX,oss-ap-northeast-2.aliyuncs.com,Aliyun
 HOST-SUFFIX,oss-ap-south-1.aliyuncs.com,Aliyun
@@ -98,4 +91,3 @@ HOST-SUFFIX,oss-me-east-1.aliyuncs.com,Aliyun
 HOST-SUFFIX,oss-us-east-1.aliyuncs.com,Aliyun
 HOST-SUFFIX,oss-us-west-1.aliyuncs.com,Aliyun
 HOST-SUFFIX,registry.aliyuncs.com,Aliyun
-HOST-SUFFIX,tce.alicdn.com,Aliyun

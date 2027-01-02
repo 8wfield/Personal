@@ -7,15 +7,12 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Garena.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Garena.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 19
-# DOMAIN: 4
+# 规则统计: 16
+# DOMAIN: 1
 # DOMAIN-SUFFIX: 15
 
 domain_set:
-  - avatargarenanow-a.akamaihd.net
-  - cdngarenanow-a.akamaihd.net
   - dlgarenanow-a.akamaihd.net
-  - dlmobilegarena-a.akamaihd.net
 
 domain_suffix_set:
   - avatargarenanow-a.akamaihd.net

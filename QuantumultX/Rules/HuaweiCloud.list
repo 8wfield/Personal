@@ -5,8 +5,8 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/CCC-CN/HuaweiCCC.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 393
-# DOMAIN-SUFFIX: 291
+# 规则统计: 351
+# DOMAIN-SUFFIX: 249
 # IP-CIDR: 99
 # IP-CIDR6: 3
 
@@ -23,29 +23,10 @@ HOST-SUFFIX,9coof.cn,HuaweiCloud
 HOST-SUFFIX,aadcloud.cn,HuaweiCloud
 HOST-SUFFIX,aadcloud.com,HuaweiCloud
 HOST-SUFFIX,acgab.cn,HuaweiCloud
-HOST-SUFFIX,ae-ad-1.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,af-east-201.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,af-north-1.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,af-south-1.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,af-west-202.myhuaweicloud.com,HuaweiCloud
 HOST-SUFFIX,ami-alliance.org.cn,HuaweiCloud
-HOST-SUFFIX,ap-northeast-201.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,ap-southeast-1.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,ap-southeast-2.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,ap-southeast-201.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,ap-southeast-202.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,ap-southeast-203.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,ap-southeast-3.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,ap-southeast-4.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,ap-southeast-5.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,as-south-0.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,as-south-201.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,as-south-205.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,as-south-207.myhuaweicloud.com,HuaweiCloud
 HOST-SUFFIX,azkr2.cn,HuaweiCloud
 HOST-SUFFIX,b2bgo.com,HuaweiCloud
 HOST-SUFFIX,buf35.cn,HuaweiCloud
-HOST-SUFFIX,ca-east-201.myhuaweicloud.com,HuaweiCloud
 HOST-SUFFIX,cdnhwc1.cn,HuaweiCloud
 HOST-SUFFIX,cdnhwc1.com,HuaweiCloud
 HOST-SUFFIX,cdnhwc10.cn,HuaweiCloud
@@ -164,13 +145,6 @@ HOST-SUFFIX,cdnhwcztu09.com,HuaweiCloud
 HOST-SUFFIX,cdnhwczxh101.com,HuaweiCloud
 HOST-SUFFIX,cza84.cn,HuaweiCloud
 HOST-SUFFIX,eduapaashwc.com,HuaweiCloud
-HOST-SUFFIX,eu-central-201.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,eu-central-202.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,eu-north-201.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,eu-west-0.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,eu-west-1.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,eu-west-101.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,eu-west-201.myhuaweicloud.com,HuaweiCloud
 HOST-SUFFIX,fpxyo.cn,HuaweiCloud
 HOST-SUFFIX,functiongraph.run,HuaweiCloud
 HOST-SUFFIX,hc-cdn.cn,HuaweiCloud
@@ -245,23 +219,15 @@ HOST-SUFFIX,kmcb-cn-east-3.cn,HuaweiCloud
 HOST-SUFFIX,kmcb-cn-north-4.cn,HuaweiCloud
 HOST-SUFFIX,kmop-cn-east-3.cn,HuaweiCloud
 HOST-SUFFIX,kmop-cn-north-4.cn,HuaweiCloud
-HOST-SUFFIX,la-north-2.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,la-north-205.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,la-south-2.myhuaweicloud.com,HuaweiCloud
 HOST-SUFFIX,le5vb.cn,HuaweiCloud
 HOST-SUFFIX,livehwc3.cn,HuaweiCloud
 HOST-SUFFIX,lu1da.cn,HuaweiCloud
-HOST-SUFFIX,me-east-1.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,me-east-205.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,me-east-208.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,me-east-209.myhuaweicloud.com,HuaweiCloud
 HOST-SUFFIX,mle5p.cn,HuaweiCloud
 HOST-SUFFIX,modelarts-infer.cn,HuaweiCloud
 HOST-SUFFIX,modelarts-infer.com,HuaweiCloud
 HOST-SUFFIX,modelarts-maas.cn,HuaweiCloud
 HOST-SUFFIX,modelarts-maas.com,HuaweiCloud
 HOST-SUFFIX,ms2tg.cn,HuaweiCloud
-HOST-SUFFIX,my-kualalumpur-1.myhuaweicloud.com,HuaweiCloud
 HOST-SUFFIX,myhuaweicloud-custom.cn,HuaweiCloud
 HOST-SUFFIX,myhuaweicloud-custom.com,HuaweiCloud
 HOST-SUFFIX,myhuaweicloud-koodrive.cn,HuaweiCloud
@@ -277,24 +243,16 @@ HOST-SUFFIX,myhwclouds.cn,HuaweiCloud
 HOST-SUFFIX,myhwclouds.com,HuaweiCloud
 HOST-SUFFIX,myhwclouds.com.cn,HuaweiCloud
 HOST-SUFFIX,myhwclouds.net,HuaweiCloud
-HOST-SUFFIX,na-east-0.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,na-mexico-1.myhuaweicloud.com,HuaweiCloud
 HOST-SUFFIX,ns95c.cn,HuaweiCloud
 HOST-SUFFIX,o7mu8.cn,HuaweiCloud
 HOST-SUFFIX,pagescube.cn,HuaweiCloud
 HOST-SUFFIX,pagescube.com,HuaweiCloud
 HOST-SUFFIX,powerapp.io,HuaweiCloud
 HOST-SUFFIX,r8zc9.cn,HuaweiCloud
-HOST-SUFFIX,ru-moscow-1.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,ru-northwest-2.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,ru-northwest-201.myhuaweicloud.com,HuaweiCloud
-HOST-SUFFIX,sa-brazil-1.myhuaweicloud.com,HuaweiCloud
 HOST-SUFFIX,tc3bl.cn,HuaweiCloud
 HOST-SUFFIX,tm2a8.cn,HuaweiCloud
 HOST-SUFFIX,tm7sg.cn,HuaweiCloud
-HOST-SUFFIX,tr-west-1.myhuaweicloud.com,HuaweiCloud
 HOST-SUFFIX,tzygd.cn,HuaweiCloud
-HOST-SUFFIX,us-east-1.myhuaweicloud.com,HuaweiCloud
 HOST-SUFFIX,uwtmy.cn,HuaweiCloud
 HOST-SUFFIX,vm45e.cn,HuaweiCloud
 HOST-SUFFIX,vo6z2.cn,HuaweiCloud

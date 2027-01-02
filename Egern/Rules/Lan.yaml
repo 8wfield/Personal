@@ -11,16 +11,15 @@
 # 上游: https://ruleset.skk.moe/List/ip/lan.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/lan.conf
 # LICENSE: CC BY-SA 4.0; 未声明许可证; GPL-3.0; AGPL-3.0
-# 规则统计: 172
-# DOMAIN: 22
+# 规则统计: 184
+# DOMAIN: 15
 # DOMAIN-SUFFIX: 136
-# IP-CIDR: 10
-# IP-CIDR6: 4
+# IP-CIDR: 19
+# IP-CIDR6: 14
 
 no_resolve: true
 
 domain_set:
-  - asusrouter.com
   - aterm.me
   - console.gl-inet.com
   - homerouter.cpe
@@ -28,20 +27,14 @@ domain_set:
   - local.adguard.org
   - localhost.weixin.qq.com
   - localhost.work.weixin.qq.com
-  - miwifi.com
   - mobile.hotspot
   - ntt.setup
   - oasisauth.h3c.com
   - pi.hole
   - repeater.asus.com
   - router.asus.com
-  - routerlogin.com
   - setmeup.arubanetworks.com
-  - tplogin.cn
   - unifi
-  - www.asusrouter.com
-  - www.miwifi.com
-  - www.routerlogin.com
 
 domain_suffix_set:
   - 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
@@ -189,12 +182,31 @@ ip_cidr_set:
   - 169.254.0.0/16
   - 17.0.0.0/8
   - 172.16.0.0/12
+  - 192.0.0.0/24
+  - 192.0.2.0/24
   - 192.168.0.0/16
+  - 192.31.196.0/24
+  - 192.52.193.0/24
+  - 192.88.99.0/24
+  - 198.18.0.0/15
   - 198.18.0.0/16
+  - 198.51.100.0/24
+  - 203.0.113.0/24
+  - 224.0.0.0/3
   - 224.0.0.0/4
 
 ip_cidr6_set:
-  - ::1/128
-  - fc00::/7
-  - fd00::/8
-  - fe80::/10
+  - '100::/64'
+  - '2001::/23'
+  - '2001:db8::/32'
+  - '2620:4f:8000::/48'
+  - '3fff::/20'
+  - '5f00::/16'
+  - '64:ff9b:1::/48'
+  - '64:ff9b::/96'
+  - '::/127'
+  - '::1/128'
+  - 'fc00::/7'
+  - 'fd00::/8'
+  - 'fe80::/10'
+  - 'ff00::/8'

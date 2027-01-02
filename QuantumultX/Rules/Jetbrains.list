@@ -6,13 +6,11 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Jetbrains.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Jetbrains.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 26
-# DOMAIN-SUFFIX: 26
+# 规则统计: 24
+# DOMAIN-SUFFIX: 24
 
-HOST-SUFFIX,cdn.jetbrains.com,Jetbrains
 HOST-SUFFIX,datalore.io,Jetbrains
 HOST-SUFFIX,grazie.ai,Jetbrains
-HOST-SUFFIX,grazie.aws.intellij.net,Jetbrains
 HOST-SUFFIX,intellij.com,Jetbrains
 HOST-SUFFIX,intellij.net,Jetbrains
 HOST-SUFFIX,intellij.org,Jetbrains

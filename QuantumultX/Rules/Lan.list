@@ -11,13 +11,12 @@
 # 上游: https://ruleset.skk.moe/List/ip/lan.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/lan.conf
 # LICENSE: CC BY-SA 4.0; 未声明许可证; GPL-3.0; AGPL-3.0
-# 规则统计: 172
-# DOMAIN: 22
+# 规则统计: 184
+# DOMAIN: 15
 # DOMAIN-SUFFIX: 136
-# IP-CIDR: 10
-# IP-CIDR6: 4
+# IP-CIDR: 19
+# IP-CIDR6: 14
 
-HOST,asusrouter.com,Lan
 HOST,aterm.me,Lan
 HOST,console.gl-inet.com,Lan
 HOST,homerouter.cpe,Lan
@@ -25,20 +24,14 @@ HOST,instant.arubanetworks.com,Lan
 HOST,local.adguard.org,Lan
 HOST,localhost.weixin.qq.com,Lan
 HOST,localhost.work.weixin.qq.com,Lan
-HOST,miwifi.com,Lan
 HOST,mobile.hotspot,Lan
 HOST,ntt.setup,Lan
 HOST,oasisauth.h3c.com,Lan
 HOST,pi.hole,Lan
 HOST,repeater.asus.com,Lan
 HOST,router.asus.com,Lan
-HOST,routerlogin.com,Lan
 HOST,setmeup.arubanetworks.com,Lan
-HOST,tplogin.cn,Lan
 HOST,unifi,Lan
-HOST,www.asusrouter.com,Lan
-HOST,www.miwifi.com,Lan
-HOST,www.routerlogin.com,Lan
 HOST-SUFFIX,1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa,Lan
 HOST-SUFFIX,10.in-addr.arpa,Lan
 HOST-SUFFIX,100.100.in-addr.arpa,Lan
@@ -182,10 +175,29 @@ IP-CIDR,127.0.0.0/8,Lan
 IP-CIDR,169.254.0.0/16,Lan
 IP-CIDR,17.0.0.0/8,Lan
 IP-CIDR,172.16.0.0/12,Lan
+IP-CIDR,192.0.0.0/24,Lan
+IP-CIDR,192.0.2.0/24,Lan
 IP-CIDR,192.168.0.0/16,Lan
+IP-CIDR,192.31.196.0/24,Lan
+IP-CIDR,192.52.193.0/24,Lan
+IP-CIDR,192.88.99.0/24,Lan
+IP-CIDR,198.18.0.0/15,Lan
 IP-CIDR,198.18.0.0/16,Lan
+IP-CIDR,198.51.100.0/24,Lan
+IP-CIDR,203.0.113.0/24,Lan
+IP-CIDR,224.0.0.0/3,Lan
 IP-CIDR,224.0.0.0/4,Lan
+IP6-CIDR,100::/64,Lan
+IP6-CIDR,2001::/23,Lan
+IP6-CIDR,2001:db8::/32,Lan
+IP6-CIDR,2620:4f:8000::/48,Lan
+IP6-CIDR,3fff::/20,Lan
+IP6-CIDR,5f00::/16,Lan
+IP6-CIDR,64:ff9b:1::/48,Lan
+IP6-CIDR,64:ff9b::/96,Lan
+IP6-CIDR,::/127,Lan
 IP6-CIDR,::1/128,Lan
 IP6-CIDR,fc00::/7,Lan
 IP6-CIDR,fd00::/8,Lan
 IP6-CIDR,fe80::/10,Lan
+IP6-CIDR,ff00::/8,Lan

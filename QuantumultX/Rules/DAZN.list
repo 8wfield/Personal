@@ -6,14 +6,11 @@
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/DAZN.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/DAZN.list
 # LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
-# 规则统计: 27
-# DOMAIN: 2
-# DOMAIN-SUFFIX: 23
+# 规则统计: 22
+# DOMAIN-SUFFIX: 20
 # DOMAIN-KEYWORD: 1
 # USER-AGENT: 1
 
-HOST,d151l6v8er5bdm.cloudfront.net,DAZN
-HOST,d1sgwhnao7452x.cloudfront.net,DAZN
 HOST-KEYWORD,voddazn,DAZN
 HOST-SUFFIX,control.kochava.com,DAZN
 HOST-SUFFIX,d151l6v8er5bdm.cloudfront.net,DAZN
@@ -33,9 +30,6 @@ HOST-SUFFIX,indazn.com,DAZN
 HOST-SUFFIX,indaznlab.com,DAZN
 HOST-SUFFIX,intercom.io,DAZN
 HOST-SUFFIX,logx.optimizely.com,DAZN
-HOST-SUFFIX,onboarding.indazn.com,DAZN
-HOST-SUFFIX,pubby.indazn.com,DAZN
-HOST-SUFFIX,rail.discovery.indazn.com,DAZN
 HOST-SUFFIX,s.yimg.jp,DAZN
 HOST-SUFFIX,sentry.io,DAZN
 USER-AGENT,DAZN*,DAZN

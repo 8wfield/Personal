@@ -5,37 +5,28 @@
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Special/NTP-Service.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 198
-# DOMAIN: 74
-# DOMAIN-SUFFIX: 124
+# 规则统计: 166
+# DOMAIN: 57
+# DOMAIN-SUFFIX: 109
 
 HOST,izattime.qcomgeo2.com,NTPService
-HOST,ntp.aliyun.com,NTPService
-HOST,ntp.tencent.com,NTPService
 HOST,ntp.time.nl,NTPService
 HOST,ntp.ubuntu.com,NTPService
 HOST,ntp.ufe.cz,NTPService
 HOST,ntp0.ntp-servers.net,NTPService
-HOST,ntp1.aliyun.com,NTPService
 HOST,ntp1.ntp-servers.net,NTPService
 HOST,ntp1.tencent.com,NTPService
 HOST,ntp1.time.nl,NTPService
-HOST,ntp2.aliyun.com,NTPService
 HOST,ntp2.ntp-servers.net,NTPService
 HOST,ntp2.tencent.com,NTPService
 HOST,ntp2.time.nl,NTPService
-HOST,ntp3.aliyun.com,NTPService
 HOST,ntp3.ntp-servers.net,NTPService
 HOST,ntp3.tencent.com,NTPService
-HOST,ntp4.aliyun.com,NTPService
 HOST,ntp4.ntp-servers.net,NTPService
 HOST,ntp4.tencent.com,NTPService
-HOST,ntp5.aliyun.com,NTPService
 HOST,ntp5.ntp-servers.net,NTPService
 HOST,ntp5.tencent.com,NTPService
-HOST,ntp6.aliyun.com,NTPService
 HOST,ntp6.ntp-servers.net,NTPService
-HOST,ntp7.aliyun.com,NTPService
 HOST,ntp7.ntp-servers.net,NTPService
 HOST,ntppool1.time.nl,NTPService
 HOST,ntppool2.time.nl,NTPService
@@ -56,8 +47,6 @@ HOST,time-e-b.nist.gov,NTPService
 HOST,time-e-g.nist.gov,NTPService
 HOST,time-e-wwv.nist.gov,NTPService
 HOST,time.amazonaws.cn,NTPService
-HOST,time.apple.com,NTPService
-HOST,time.asia.apple.com,NTPService
 HOST,time.aws.com,NTPService
 HOST,time.chu.nrc.ca,NTPService
 HOST,time.cloudflare.com,NTPService
@@ -66,37 +55,19 @@ HOST,time.facebook.com,NTPService
 HOST,time.google.com,NTPService
 HOST,time.hko.hk,NTPService
 HOST,time.izatcloud.net,NTPService
-HOST,time.nist.gov,NTPService
 HOST,time.nrc.ca,NTPService
 HOST,time.smg.gov.mo,NTPService
 HOST,time.ufe.cz,NTPService
-HOST,time.windows.com,NTPService
 HOST,time.xtracloud.net,NTPService
 HOST,time1.facebook.com,NTPService
-HOST,time1.google.com,NTPService
 HOST,time2.facebook.com,NTPService
-HOST,time2.google.com,NTPService
 HOST,time3.facebook.com,NTPService
-HOST,time3.google.com,NTPService
 HOST,time4.facebook.com,NTPService
-HOST,time4.google.com,NTPService
 HOST,time5.facebook.com,NTPService
 HOST,ut1-wwv.nist.gov,NTPService
 HOST,xtratime.qcomgeo2.com,NTPService
-HOST-SUFFIX,0.openwrt.pool.ntp.org,NTPService
-HOST-SUFFIX,1.openwrt.pool.ntp.org,NTPService
-HOST-SUFFIX,2.openwrt.pool.ntp.org,NTPService
-HOST-SUFFIX,3.openwrt.pool.ntp.org,NTPService
 HOST-SUFFIX,ats1.e-timing.ne.jp,NTPService
 HOST-SUFFIX,clock.isc.org,NTPService
-HOST-SUFFIX,cn.ntp.org.cn,NTPService
-HOST-SUFFIX,cn.pool.ntp.org,NTPService
-HOST-SUFFIX,de.ntp.org.cn,NTPService
-HOST-SUFFIX,edu.ntp.org.cn,NTPService
-HOST-SUFFIX,hk.ntp.org.cn,NTPService
-HOST-SUFFIX,ina.ntp.org.cn,NTPService
-HOST-SUFFIX,jp.ntp.org.cn,NTPService
-HOST-SUFFIX,kr.ntp.org.cn,NTPService
 HOST-SUFFIX,ntp-os01.ocn.ad.jp,NTPService
 HOST-SUFFIX,ntp-tk01.ocn.ad.jp,NTPService
 HOST-SUFFIX,ntp-tk02.ocn.ad.jp,NTPService
@@ -171,7 +142,6 @@ HOST-SUFFIX,s2g.time.edu.cn,NTPService
 HOST-SUFFIX,s2h.time.edu.cn,NTPService
 HOST-SUFFIX,s2k.time.edu.cn,NTPService
 HOST-SUFFIX,s2m.time.edu.cn,NTPService
-HOST-SUFFIX,sgp.ntp.org.cn,NTPService
 HOST-SUFFIX,time.apple.com,NTPService
 HOST-SUFFIX,time.asia.apple.com,NTPService
 HOST-SUFFIX,time.nist.gov,NTPService
@@ -205,5 +175,3 @@ HOST-SUFFIX,time6.aliyun.com,NTPService
 HOST-SUFFIX,time6.apple.com,NTPService
 HOST-SUFFIX,time7.aliyun.com,NTPService
 HOST-SUFFIX,time7.apple.com,NTPService
-HOST-SUFFIX,tw.ntp.org.cn,NTPService
-HOST-SUFFIX,us.ntp.org.cn,NTPService

@@ -1,13 +1,12 @@
 # 规则名称: Sky
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 13
-# DOMAIN-SUFFIX: 13
+# 规则统计: 12
+# DOMAIN-SUFFIX: 12
 
-HOST-SUFFIX,cn-cdn1.skymansion.net,Sky
 HOST-SUFFIX,sky,Sky
 HOST-SUFFIX,sky.com,Sky
 HOST-SUFFIX,skyassets.com,Sky

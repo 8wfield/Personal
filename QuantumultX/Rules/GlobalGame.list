@@ -1,17 +1,16 @@
 # 规则名称: GlobalGame
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 914
-# DOMAIN: 98
-# DOMAIN-SUFFIX: 813
+# 规则统计: 903
+# DOMAIN: 95
+# DOMAIN-SUFFIX: 808
 # DOMAIN-REGEX: 3
 
 HOST,a.ppy.sh,GlobalGame
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,GlobalGame
-HOST,alibaba.cdn.steampipe.steamcontent.com,GlobalGame
 HOST,assets.ppy.sh,GlobalGame
 HOST,avatargarenanow-a.akamaihd.net,GlobalGame
 HOST,blizzard.nefficient.co.kr,GlobalGame
@@ -57,10 +56,8 @@ HOST,riotgamespatcher-a.akamaihd.net,GlobalGame
 HOST,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com,GlobalGame
 HOST,roblox-poc.global.ssl.fastly.net,GlobalGame
 HOST,robloxcorp.s.llnwi.net,GlobalGame
-HOST,rtm.tnt-ea.com,GlobalGame
 HOST,sentry.ppy.sh,GlobalGame
 HOST,spectator.ppy.sh,GlobalGame
-HOST,ssl-lvlt.cdn.ea.com,GlobalGame
 HOST,steambroadcast.akamaized.net,GlobalGame
 HOST,steamcdn-a.akamaihd.net,GlobalGame
 HOST,steamcloudsweden.blob.core.windows.net,GlobalGame
@@ -107,9 +104,6 @@ HOST,ubistatic9-a.akamaihd.net,GlobalGame
 HOST,videos-rockstargames-com.akamaized.net,GlobalGame
 HOST,wb-agora-hydra-file-storage-k1.s3.amazonaws.com,GlobalGame
 HOST,xz.pphimalayanrt.com,GlobalGame
-DOMAIN-REGEX,^cdn\d-epicgames-\d+\.file\.myqcloud\.com$,GlobalGame
-DOMAIN-REGEX,^epicgames-download\d-\d+\.file\.myqcloud\.com$,GlobalGame
-DOMAIN-REGEX,^epicgames-download\d\.akamaized\.net$,GlobalGame
 HOST-SUFFIX,100classicbooks.com,GlobalGame
 HOST-SUFFIX,2k.com,GlobalGame
 HOST-SUFFIX,2kcoretech.online,GlobalGame
@@ -130,7 +124,6 @@ HOST-SUFFIX,amiibo.com,GlobalGame
 HOST-SUFFIX,anthemgame.com,GlobalGame
 HOST-SUFFIX,anthemthegame.com,GlobalGame
 HOST-SUFFIX,apexlegends.com,GlobalGame
-HOST-SUFFIX,api-priconne-redive.cygames.jp,GlobalGame
 HOST-SUFFIX,arcane.com,GlobalGame
 HOST-SUFFIX,arcraiders.com,GlobalGame
 HOST-SUFFIX,arma3.com,GlobalGame
@@ -170,7 +163,6 @@ HOST-SUFFIX,blizzardgearstore.com,GlobalGame
 HOST-SUFFIX,blox.com,GlobalGame
 HOST-SUFFIX,bluearchive-cn.com,GlobalGame
 HOST-SUFFIX,bluearchive.jp,GlobalGame
-HOST-SUFFIX,bluearchive.nexon.com,GlobalGame
 HOST-SUFFIX,blz-contentstack.com,GlobalGame
 HOST-SUFFIX,blzstatic.com,GlobalGame
 HOST-SUFFIX,bohemia.net,GlobalGame
@@ -374,7 +366,6 @@ HOST-SUFFIX,hutpromos.com,GlobalGame
 HOST-SUFFIX,hyprsense.com,GlobalGame
 HOST-SUFFIX,industrialtoys.com,GlobalGame
 HOST-SUFFIX,infinityward.com,GlobalGame
-HOST-SUFFIX,insights-collector.gog.com,GlobalGame
 HOST-SUFFIX,instituteofwar.org,GlobalGame
 HOST-SUFFIX,itch.io,GlobalGame
 HOST-SUFFIX,itch.zone,GlobalGame
@@ -419,7 +410,6 @@ HOST-SUFFIX,legendofzelda.com.cn,GlobalGame
 HOST-SUFFIX,limbuscompany.global,GlobalGame
 HOST-SUFFIX,limbuscompanyapi.com,GlobalGame
 HOST-SUFFIX,limbuscompanycdn.org,GlobalGame
-HOST-SUFFIX,log-upload-os.hoyoverse.com,GlobalGame
 HOST-SUFFIX,lol-europe.com,GlobalGame
 HOST-SUFFIX,lolclub.org,GlobalGame
 HOST-SUFFIX,lolespor.com,GlobalGame
@@ -552,7 +542,6 @@ HOST-SUFFIX,nintendowii.com,GlobalGame
 HOST-SUFFIX,noxygames.com,GlobalGame
 HOST-SUFFIX,offworldindustries.com,GlobalGame
 HOST-SUFFIX,offworldindustries.net,GlobalGame
-HOST-SUFFIX,omotenashi.cygames.jp,GlobalGame
 HOST-SUFFIX,op.gg,GlobalGame
 HOST-SUFFIX,optifine.net,GlobalGame
 HOST-SUFFIX,origin.com,GlobalGame

@@ -6,16 +6,11 @@
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Mozilla.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Mozilla.list
 # LICENSE: MIT; 未声明许可证
-# 规则统计: 88
-# DOMAIN: 7
-# DOMAIN-SUFFIX: 81
+# 规则统计: 74
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 72
 
 domain_set:
-  - ads-img.mozilla.org
-  - ads.mozilla.org
-  - incoming-telemetry.thunderbird.net
-  - incoming.telemetry.mozilla.org
-  - mdn.mozillademos.org
   - mozilla-ohttp.fastly-edge.com
   - mozilla.map.fastly.net
 
@@ -25,8 +20,6 @@ domain_suffix_set:
   - bugzilla.org
   - crates.io
   - detodosparatodos.org
-  - developer.allizom.org
-  - developer.mozilla.org
   - discovershiretoko.org
   - docs.rs
   - ecmascript.org
@@ -44,20 +37,14 @@ domain_suffix_set:
   - getpersonas.com
   - getpocket.com
   - hackasaurus.org
-  - interactive-examples.mdn.mozilla.net
   - interforest.org
   - itisatrap.org
   - learningfreedomandtheweb.org
   - lizardwrangler.com
-  - mdn.allizom.net
   - mdn.dev
-  - mdn.mozilla.net
-  - mdn.mozillademos.org
-  - mdn.mozit.cloud
   - mdnplay.dev
   - mdnyalp.dev
   - mecha-mozilla.org
-  - media.prod.mdn.mozit.cloud
   - mofoprod.net
   - mozaws.net
   - mozgcp.net
@@ -96,7 +83,6 @@ domain_suffix_set:
   - rust-lang.org
   - rustup.rs
   - seamonkey-project.org
-  - sentry.prod.mozaws.net
   - tb.pro
   - thunderbird.net
   - thundermail.com

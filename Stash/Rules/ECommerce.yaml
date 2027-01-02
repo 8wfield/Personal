@@ -1,60 +1,24 @@
 # 规则名称: ECommerce
 # AUTHOR: 8wfield
 # REPO: https://github.com/8wfield/Personal
-# 更新时间：2027-01-02 18:15:27
+# 更新时间：2027-01-02 18:24:31
 # 上游: https://github.com/v2fly/domain-list-community
 # LICENSE: MIT
-# 规则统计: 1333
-# DOMAIN: 39
-# DOMAIN-SUFFIX: 1294
+# 规则统计: 1296
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 1292
 
 payload:
-- 'DOMAIN,ad.ozone.ru'
-- 'DOMAIN,ads-gate.wildberries.ru'
-- 'DOMAIN,ads-media.wildberries.ru'
-- 'DOMAIN,ads.wildberries.ru'
-- 'DOMAIN,adv.ozon.ru'
-- 'DOMAIN,advert-api-sandbox.wb.ru'
-- 'DOMAIN,advert-api-sandbox.wildberries.ru'
-- 'DOMAIN,advert-api.wb.ru'
-- 'DOMAIN,advert-api.wildberries.ru'
-- 'DOMAIN,advert-media-api.wb.ru'
-- 'DOMAIN,advert-media-api.wildberries.ru'
-- 'DOMAIN,agency-adv.ozon.ru'
-- 'DOMAIN,analytics-adv.ozon.ru'
-- 'DOMAIN,analytics-stage.wildberries.ru'
-- 'DOMAIN,analytics.wildberries.ru'
 - 'DOMAIN,api-p.videomarket.jp'
-- 'DOMAIN,beginners-adv.ozon.ru'
 - 'DOMAIN,ebay-25-assets.s3-us-west-1.amazonaws.com'
 - 'DOMAIN,ecapi-pchome.cdn.hinet.net'
 - 'DOMAIN,funko.my.site.com'
-- 'DOMAIN,google-analytics-suite.ozon.ru'
-- 'DOMAIN,loyalnost-adv.ozon.ru'
-- 'DOMAIN,marketing-info.wildberries.ru'
-- 'DOMAIN,marketplace-sentry.wb.ru'
-- 'DOMAIN,new-adv.ozon.ru'
-- 'DOMAIN,pchomeonline.com.tw'
-- 'DOMAIN,prodvizhenie-adv.ozon.ru'
-- 'DOMAIN,questions-adv.ozon.ru'
-- 'DOMAIN,sentry.ozon.ru'
-- 'DOMAIN,sentry.wb.ru'
-- 'DOMAIN,stats.avito.ru'
-- 'DOMAIN,web-analytics.wildberries.ru'
-- 'DOMAIN,xapi.ozon.by'
-- 'DOMAIN,xapi.ozon.com'
-- 'DOMAIN,xapi.ozon.com.by'
-- 'DOMAIN,xapi.ozon.com.kz'
-- 'DOMAIN,xapi.ozon.kz'
-- 'DOMAIN,xapi.ozon.ru'
-- 'DOMAIN,xapi.ozonru.me'
 - 'DOMAIN-SUFFIX,21centuryaccess.com'
 - 'DOMAIN-SUFFIX,24.place'
 - 'DOMAIN-SUFFIX,4ebaytraders.com'
 - 'DOMAIN-SUFFIX,abb.travel'
 - 'DOMAIN-SUFFIX,accomable.com'
 - 'DOMAIN-SUFFIX,achievementanalytics.com'
-- 'DOMAIN-SUFFIX,ad.games.dmm.com'
 - 'DOMAIN-SUFFIX,adcommerce.cn'
 - 'DOMAIN-SUFFIX,adcommerce.tv'
 - 'DOMAIN-SUFFIX,adidas-archive.org'
@@ -1117,7 +1081,6 @@ payload:
 - 'DOMAIN-SUFFIX,rwbautomation.ru'
 - 'DOMAIN-SUFFIX,rwbautomation.tech'
 - 'DOMAIN-SUFFIX,rwbgeo.ru'
-- 'DOMAIN-SUFFIX,s-bid.rmp.rakuten.com'
 - 'DOMAIN-SUFFIX,sale-nikeshoes.com'
 - 'DOMAIN-SUFFIX,sfunpay.com'
 - 'DOMAIN-SUFFIX,shop.app'
