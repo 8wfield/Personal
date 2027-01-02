@@ -1,7 +1,12 @@
 # 规则名称: Migu
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Migu.list
-# 规则统计: 15
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Migu.list
+# LICENSE: 未声明许可证
+# 规则统计: 15
+# DOMAIN-SUFFIX: 13
+# USER-AGENT: 2
 
 payload:
 - 'DOMAIN-SUFFIX,12530.com'

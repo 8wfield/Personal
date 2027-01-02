@@ -1,4 +1,7 @@
 # 规则名称: Telegram
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://core.telegram.org/resources/cidr.txt
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Telegram.yaml
@@ -14,8 +17,14 @@
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Telegram.list
 # 上游: https://ruleset.skk.moe/List/ip/telegram.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/telegram.conf
+# LICENSE: 非代码数据（未附许可证声明）; MIT; CC BY-SA 4.0; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; AGPL-3.0
 # 规则统计: 64
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN-SUFFIX: 26
+# DOMAIN-KEYWORD: 1
+# IP-CIDR: 25
+# IP-CIDR6: 7
+# IP-ASN: 5
+# PROCESS-NAME: 6
 
 HOST-KEYWORD,telegram,Telegram
 HOST-SUFFIX,cdn-telegram.org,Telegram

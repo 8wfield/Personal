@@ -1,8 +1,14 @@
 # 规则名称: LastPass
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/App/tools/LastPass.list
+# LICENSE: MIT; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）
 # 规则统计: 4
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN-SUFFIX: 3
+# USER-AGENT: 1
+# PROCESS-NAME: 1
 
 domain_suffix_set:
   - lastpass.com

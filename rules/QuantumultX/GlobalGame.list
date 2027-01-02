@@ -1,7 +1,13 @@
 # 规则名称: GlobalGame
-# 上游: https://github.com/v2fly/domain-list-community
-# 规则统计: 914
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 914
+# DOMAIN: 98
+# DOMAIN-SUFFIX: 813
+# DOMAIN-REGEX: 3
 
 HOST,a.ppy.sh,GlobalGame
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,GlobalGame

@@ -1,4 +1,7 @@
 # 规则名称: Advertising
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyList.list
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyListChina.list
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list
@@ -16,8 +19,17 @@
 # 上游: https://ruleset.skk.moe/List/non_ip/reject-drop.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/reject.conf
+# LICENSE: CC BY-SA 4.0; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; GPL-3.0; 未声明许可证; MIT; AGPL-3.0
 # 规则统计: 249402
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 1602
+# DOMAIN-SUFFIX: 246449
+# DOMAIN-KEYWORD: 229
+# DOMAIN-WILDCARD: 22
+# USER-AGENT: 1
+# URL-REGEX: 16
+# IP-CIDR: 1061
+# IP-CIDR6: 7
+# IP-ASN: 15
 
 HOST,118.89.204.198,Advertising
 HOST,1500020991.vodplayer.wxamedia.com,Advertising

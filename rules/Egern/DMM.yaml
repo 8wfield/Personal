@@ -1,9 +1,13 @@
 # 规则名称: DMM
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Dmm.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/DMM.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/DMM.list
+# LICENSE: CC BY-SA 4.0; 未声明许可证
 # 规则统计: 24
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN-SUFFIX: 24
 
 domain_suffix_set:
   - akabeesoft2.com

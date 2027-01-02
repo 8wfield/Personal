@@ -1,8 +1,15 @@
 # 规则名称: TeamViewer
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TeamViewer.list
+# LICENSE: MIT; CC BY-SA 4.0
 # 规则统计: 13
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
+# IP-CIDR: 4
+# IP-CIDR6: 4
 
 DOMAIN,client-teamviewer-com.trafficmanager.net
 DOMAIN,teamviewer.com.cdn.cloudflare.net

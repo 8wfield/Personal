@@ -1,7 +1,12 @@
 # 规则名称: HBOUSA
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://raw.githubusercontent.com/luuanng/surge/main/HBOUSA.list
 # 规则统计: 14
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 12
+# USER-AGENT: 1
 
 payload:
 - 'DOMAIN,wmff.warnermediacdn.com'

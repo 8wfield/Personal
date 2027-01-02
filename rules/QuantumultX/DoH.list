@@ -1,7 +1,12 @@
 # 规则名称: DoH
-# 上游: https://github.com/v2fly/domain-list-community
-# 规则统计: 127
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 127
+# DOMAIN: 124
+# DOMAIN-SUFFIX: 3
 
 HOST,5u35p8m9i7.cloudflare-gateway.com,DoH
 HOST,ada.openbld.net,DoH

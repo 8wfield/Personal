@@ -1,9 +1,16 @@
 # 规则名称: Yandex
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Yandex.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Yandex.list
+# LICENSE: MIT; 未声明许可证
 # 规则统计: 215
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 18
+# DOMAIN-SUFFIX: 140
+# IP-CIDR: 41
+# IP-CIDR6: 16
 
 payload:
 - 'DOMAIN,adfstat.yandex.ru'

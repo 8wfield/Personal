@@ -1,7 +1,11 @@
 # 规则名称: CNN
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/CNN.list
-# 规则统计: 9
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/CNN.list
+# LICENSE: 未声明许可证
+# 规则统计: 9
+# DOMAIN-SUFFIX: 9
 
 DOMAIN-SUFFIX,cnn.com
 DOMAIN-SUFFIX,cnn.io

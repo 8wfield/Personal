@@ -1,8 +1,18 @@
 # 规则名称: Copilot
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
+# LICENSE: MIT
 # 规则统计: 881
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 318
+# DOMAIN-SUFFIX: 550
+# DOMAIN-KEYWORD: 5
+# IP-CIDR: 4
+# IP-CIDR6: 2
+# IP-ASN: 2
+# PROCESS-NAME: 25
 
 no_resolve: true
 

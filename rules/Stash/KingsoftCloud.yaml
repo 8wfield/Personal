@@ -1,7 +1,12 @@
 # 规则名称: KingsoftCloud
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/CCC-CN/KingsoftCCC.list
-# 规则统计: 53
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/CCC-CN/KingsoftCCC.list
+# LICENSE: 未声明许可证
+# 规则统计: 53
+# IP-CIDR: 34
+# IP-CIDR6: 19
 
 payload:
 - 'IP-CIDR,103.26.66.0/23'

@@ -1,7 +1,13 @@
 # 规则名称: Alphabet
-# 上游: https://github.com/v2fly/domain-list-community
-# 规则统计: 1169
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 1169
+# DOMAIN: 261
+# DOMAIN-SUFFIX: 906
+# DOMAIN-REGEX: 2
 
 HOST,2mdn-cn.net,Alphabet
 HOST,2mdn.net,Alphabet

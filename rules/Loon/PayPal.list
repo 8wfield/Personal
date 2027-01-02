@@ -1,12 +1,19 @@
 # 规则名称: PayPal
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/PayPal.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/PayPal.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/PayPal.list
 # 上游: https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/PayPal.yaml
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Paypal.list
+# LICENSE: MIT; 未声明许可证
 # 规则统计: 249
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 246
+# DOMAIN-KEYWORD: 1
+# USER-AGENT: 1
 
 DOMAIN,venmo.s3.amazonaws.com
 DOMAIN-KEYWORD,paypal

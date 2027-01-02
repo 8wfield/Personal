@@ -1,7 +1,12 @@
 # 规则名称: Perplexity
-# 上游: https://github.com/v2fly/domain-list-community
-# 规则统计: 5
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 5
+# DOMAIN: 2
+# DOMAIN-SUFFIX: 3
 
 payload:
 - 'DOMAIN,ppl-ai-file-upload.s3.amazonaws.com'

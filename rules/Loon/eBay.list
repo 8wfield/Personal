@@ -1,9 +1,14 @@
 # 规则名称: eBay
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/eBay.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/eBay.list
+# LICENSE: MIT; 未声明许可证
 # 规则统计: 370
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 369
 
 DOMAIN,ebay-25-assets.s3-us-west-1.amazonaws.com
 DOMAIN-SUFFIX,21centuryaccess.com

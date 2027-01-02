@@ -1,12 +1,24 @@
 # 规则名称: Amazon
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Amazon.yaml
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Amazon.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Amazon.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Amazon.list
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Amazon.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # 规则统计: 299
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 21
+# DOMAIN-SUFFIX: 249
+# DOMAIN-KEYWORD: 1
+# DOMAIN-WILDCARD: 5
+# DOMAIN-REGEX: 3
+# USER-AGENT: 2
+# URL-REGEX: 1
+# IP-CIDR: 17
+# PROCESS-NAME: 1
 
 HOST,atv-ps.amazon.com,Amazon
 HOST,avodmp4s3ww-a.akamaihd.net,Amazon

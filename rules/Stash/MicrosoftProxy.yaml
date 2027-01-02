@@ -1,7 +1,12 @@
 # 规则名称: MicrosoftProxy
-# 上游: https://ruleset.skk.moe/List/non_ip/microsoft.conf
-# 规则统计: 83
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://ruleset.skk.moe/List/non_ip/microsoft.conf
+# LICENSE: AGPL-3.0
+# 规则统计: 83
+# DOMAIN-SUFFIX: 80
+# DOMAIN-KEYWORD: 3
 
 payload:
 - 'DOMAIN-KEYWORD,1drv'

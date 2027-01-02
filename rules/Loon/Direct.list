@@ -1,11 +1,20 @@
 # 规则名称: Direct
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/PublicDirectCDN.list
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/UnBan.list
 # 上游: https://ruleset.skk.moe/List/non_ip/apple_cdn.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/direct.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/microsoft_cdn.conf
+# LICENSE: CC BY-SA 4.0; AGPL-3.0
 # 规则统计: 268
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 35
+# DOMAIN-SUFFIX: 221
+# DOMAIN-KEYWORD: 9
+# USER-AGENT: 1
+# URL-REGEX: 2
+# PROCESS-NAME: 36
 
 DOMAIN,127.skk.moe
 DOMAIN,app.adjust.com

@@ -1,9 +1,14 @@
 # 规则名称: VK
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/VK.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/VK.list
+# LICENSE: MIT; 未声明许可证
 # 规则统计: 52
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 43
 
 domain_set:
   - adblogger.vk.com

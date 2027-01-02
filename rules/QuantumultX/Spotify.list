@@ -1,11 +1,20 @@
 # 规则名称: Spotify
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Spotify.yaml
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Spotify.list
 # 上游: https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/Spotify.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Spotify.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # 规则统计: 39
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 10
+# DOMAIN-SUFFIX: 23
+# DOMAIN-KEYWORD: 4
+# USER-AGENT: 1
+# IP-CIDR: 1
+# PROCESS-NAME: 1
 
 HOST,adeventtracker.spotify.com,Spotify
 HOST,adstudio-assets.scdn.co,Spotify

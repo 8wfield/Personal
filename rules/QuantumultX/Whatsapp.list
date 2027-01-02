@@ -1,9 +1,16 @@
 # 规则名称: Whatsapp
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Whatsapp.list
 # 上游: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/App/social/WhatsApp.list
+# LICENSE: MIT; CC BY-SA 4.0; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）
 # 规则统计: 30
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 13
+# DOMAIN-KEYWORD: 1
+# IP-CIDR: 15
 
 HOST,graph.facebook.com,Whatsapp
 HOST-KEYWORD,whatsapp,Whatsapp

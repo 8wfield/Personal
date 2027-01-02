@@ -1,9 +1,18 @@
 # 规则名称: AppleProxy
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://raw.githubusercontent.com/Elysian-Realme/FuGfConfig/refs/heads/main/ConfigFile/Loon/Apple/no-cn-cdn-domain.list
 # 上游: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/Apple-proxy.list
 # 上游: https://ruleset.skk.moe/List/non_ip/apple_services.conf
+# LICENSE: MIT; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 # 规则统计: 64
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 29
+# DOMAIN-SUFFIX: 25
+# USER-AGENT: 5
+# IP-CIDR: 1
+# IP-CIDR6: 4
+# PROCESS-NAME: 8
 
 DOMAIN,apple-relay.apple.com
 DOMAIN,apple-relay.fastly-edge.com

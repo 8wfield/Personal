@@ -1,7 +1,11 @@
 # 规则名称: 6JianFang
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/6JianFang.list
-# 规则统计: 19
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/6JianFang.list
+# LICENSE: 未声明许可证
+# 规则统计: 19
+# DOMAIN-SUFFIX: 19
 
 HOST-SUFFIX,6.cn,6JianFang
 HOST-SUFFIX,6.com.cn,6JianFang

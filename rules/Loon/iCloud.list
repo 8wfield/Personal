@@ -1,9 +1,13 @@
 # 规则名称: iCloud
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/icloud.txt
 # 上游: https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/icloud.txt
+# LICENSE: MIT; GPL-3.0
 # 规则统计: 56
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN-SUFFIX: 56
 
 DOMAIN-SUFFIX,apple-icloud.cn
 DOMAIN-SUFFIX,appleicloud.cn

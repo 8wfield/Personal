@@ -1,9 +1,14 @@
 # 规则名称: Mozilla
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Mozilla.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Mozilla.list
+# LICENSE: MIT; 未声明许可证
 # 规则统计: 88
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 7
+# DOMAIN-SUFFIX: 81
 
 HOST,ads-img.mozilla.org,Mozilla
 HOST,ads.mozilla.org,Mozilla

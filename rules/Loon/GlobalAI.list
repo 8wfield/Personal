@@ -1,9 +1,21 @@
 # 规则名称: GlobalAI
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/all.list
 # 上游: https://ruleset.skk.moe/List/non_ip/ai.conf
+# LICENSE: MIT; AGPL-3.0
 # 规则统计: 918
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 338
+# DOMAIN-SUFFIX: 564
+# DOMAIN-KEYWORD: 6
+# DOMAIN-REGEX: 1
+# URL-REGEX: 1
+# IP-CIDR: 4
+# IP-CIDR6: 2
+# IP-ASN: 2
+# PROCESS-NAME: 25
 
 DOMAIN,agent.xfyun.cn
 DOMAIN,ai-gateway.vercel.sh

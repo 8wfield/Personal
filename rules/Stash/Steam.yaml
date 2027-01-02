@@ -1,11 +1,18 @@
 # 规则名称: Steam
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Steam.yaml
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Steam.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Game/Steam.list
 # 上游: https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Steam.yaml
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # 规则统计: 98
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 19
+# DOMAIN-SUFFIX: 64
+# DOMAIN-KEYWORD: 3
+# IP-CIDR: 12
 
 payload:
 - 'DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net'

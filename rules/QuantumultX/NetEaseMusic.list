@@ -1,11 +1,18 @@
 # 规则名称: NetEaseMusic
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/NetEaseMusic.yaml
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/NetEaseMusic.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/NeteaseMusic.list
 # 上游: https://raw.githubusercontent.com/Mazetsz/ACL4SSR/master/Clash/NetEaseCloudMusic.list
 # 上游: https://ruleset.skk.moe/List/non_ip/neteasemusic.conf
+# LICENSE: CC BY-SA 4.0; 未声明许可证; AGPL-3.0
 # 规则统计: 52
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 13
+# USER-AGENT: 3
+# IP-CIDR: 35
 
 HOST,netease.ugcvideoss.ourdvs.com,NetEaseMusic
 HOST-SUFFIX,163yun.com,NetEaseMusic

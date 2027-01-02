@@ -1,7 +1,12 @@
 # 规则名称: DNS
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Special/DNS.list
-# 规则统计: 121
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Special/DNS.list
+# LICENSE: 未声明许可证
+# 规则统计: 121
+# DOMAIN: 93
+# IP-CIDR: 28
 
 DOMAIN,1dot1dot1dot1.cloudflare-dns.com
 DOMAIN,8888.google

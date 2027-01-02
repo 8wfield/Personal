@@ -1,8 +1,18 @@
 # 规则名称: AdvertisingLite
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://ruleset.skk.moe/List/domainset/reject.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/reject.conf
+# LICENSE: AGPL-3.0
 # 规则统计: 157178
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 1152
+# DOMAIN-SUFFIX: 155806
+# DOMAIN-KEYWORD: 151
+# DOMAIN-WILDCARD: 15
+# URL-REGEX: 3
+# IP-CIDR: 47
+# IP-CIDR6: 4
 
 no_resolve: true
 

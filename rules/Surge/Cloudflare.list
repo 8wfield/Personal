@@ -1,10 +1,16 @@
 # 规则名称: Cloudflare
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Cloudflare.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Cloudflare.list
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Cloudflare.list
+# LICENSE: MIT; 未声明许可证
 # 规则统计: 99
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN-SUFFIX: 77
+# IP-CIDR: 15
+# IP-CIDR6: 7
 
 DOMAIN-SUFFIX,argotunnel.com
 DOMAIN-SUFFIX,browser.run

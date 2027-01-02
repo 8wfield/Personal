@@ -1,9 +1,16 @@
 # 规则名称: Youku
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Youku.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Youku%26Tudou.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # 规则统计: 62
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 58
+# USER-AGENT: 2
+# IP-CIDR: 1
 
 DOMAIN,ykimg.alicdn.com
 DOMAIN-SUFFIX,0co3geye.cn

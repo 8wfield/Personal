@@ -1,7 +1,12 @@
 # 规则名称: WeTV
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/WeTV.list
-# 规则统计: 5
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/WeTV.list
+# LICENSE: 未声明许可证
+# 规则统计: 5
+# DOMAIN-SUFFIX: 5
+# PROCESS-NAME: 2
 
 DOMAIN-SUFFIX,iflix-images.akamaized.net
 DOMAIN-SUFFIX,iflix.com

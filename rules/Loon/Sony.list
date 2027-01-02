@@ -1,12 +1,17 @@
 # 规则名称: Sony
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Sony.yaml
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Sony.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Sony.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Sony.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Sony.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # 规则统计: 128
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 127
 
 DOMAIN,sonyliveevents-nonssai.akamaized.net
 DOMAIN-SUFFIX,cn-playnow.com.cn

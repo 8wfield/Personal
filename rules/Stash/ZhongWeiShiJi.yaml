@@ -1,7 +1,11 @@
 # 规则名称: ZhongWeiShiJi
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ZhongWeiShiJi.list
-# 规则统计: 17
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ZhongWeiShiJi.list
+# LICENSE: 未声明许可证
+# 规则统计: 17
+# DOMAIN-SUFFIX: 17
 
 payload:
 - 'DOMAIN-SUFFIX,afdvr.cc'

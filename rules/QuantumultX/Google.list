@@ -1,4 +1,7 @@
 # 规则名称: Google
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Google.yaml
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list
@@ -7,8 +10,15 @@
 # 上游: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt
 # 上游: https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/google.txt
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Google.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证; GPL-3.0
 # 规则统计: 1507
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 263
+# DOMAIN-SUFFIX: 1230
+# DOMAIN-KEYWORD: 7
+# DOMAIN-REGEX: 2
+# IP-CIDR: 4
+# IP-CIDR6: 1
+# PROCESS-NAME: 7
 
 HOST,2mdn-cn.net,Google
 HOST,2mdn.net,Google

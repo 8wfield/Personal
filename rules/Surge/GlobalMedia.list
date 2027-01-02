@@ -1,9 +1,21 @@
 # 规则名称: GlobalMedia
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/ProxyMedia.list
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Media/ForeignMedia.list
 # 上游: https://ruleset.skk.moe/List/ip/stream.conf
+# LICENSE: CC BY-SA 4.0; MIT; AGPL-3.0
 # 规则统计: 1683
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 76
+# DOMAIN-SUFFIX: 1089
+# DOMAIN-KEYWORD: 25
+# DOMAIN-WILDCARD: 7
+# USER-AGENT: 19
+# URL-REGEX: 1
+# IP-CIDR: 266
+# IP-CIDR6: 200
+# PROCESS-NAME: 3
 
 DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
 DOMAIN,aod-dash-uk-live.akamaized.net

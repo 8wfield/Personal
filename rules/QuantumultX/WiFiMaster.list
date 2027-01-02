@@ -1,7 +1,11 @@
 # 规则名称: WiFiMaster
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/WiFiMaster.list
-# 规则统计: 62
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/WiFiMaster.list
+# LICENSE: 未声明许可证
+# 规则统计: 62
+# DOMAIN-SUFFIX: 62
 
 HOST-SUFFIX,51huitu.cn,WiFiMaster
 HOST-SUFFIX,51lstt.com,WiFiMaster

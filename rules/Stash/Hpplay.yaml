@@ -1,7 +1,11 @@
 # 规则名称: Hpplay
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/hpplay.list
-# 规则统计: 6
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/hpplay.list
+# LICENSE: 未声明许可证
+# 规则统计: 6
+# DOMAIN-SUFFIX: 6
 
 payload:
 - 'DOMAIN-SUFFIX,hpplay.cn'

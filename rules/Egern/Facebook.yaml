@@ -1,12 +1,20 @@
 # 规则名称: Facebook
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Facebook.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Facebook.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Facebook.list
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Facebook.list
 # 上游: https://raw.githubusercontent.com/tkzc11/QX-Rules/main/Meta.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # 规则统计: 592
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 552
+# DOMAIN-KEYWORD: 2
+# IP-CIDR: 36
+# IP-ASN: 1
 
 no_resolve: true
 

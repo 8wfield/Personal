@@ -1,7 +1,11 @@
 # 规则名称: AliPay
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/AliPay.list
-# 规则统计: 21
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/AliPay.list
+# LICENSE: 未声明许可证
+# 规则统计: 21
+# DOMAIN-SUFFIX: 21
 
 HOST-SUFFIX,alipay,AliPay
 HOST-SUFFIX,alipay-corp.com,AliPay

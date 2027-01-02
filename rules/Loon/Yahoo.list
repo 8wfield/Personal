@@ -1,7 +1,12 @@
 # 规则名称: Yahoo
-# 上游: https://github.com/v2fly/domain-list-community
-# 规则统计: 178
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 178
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 177
 
 DOMAIN,cdn.js7k.com
 DOMAIN-SUFFIX,ads.yahoo.com

@@ -1,8 +1,14 @@
 # 规则名称: PikPak
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/tugepaopao/Image-Storage/master/rule/QuantumultX/pikpak.list
+# LICENSE: MIT; 未声明许可证
 # 规则统计: 23
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 21
+# DOMAIN-KEYWORD: 1
 
 HOST,o4504926511693824.ingest.sentry.io,PikPak
 HOST-KEYWORD,mypikpak,PikPak

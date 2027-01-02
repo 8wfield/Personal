@@ -1,7 +1,11 @@
 # 规则名称: ZhangYue
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ZhangYue.list
-# 规则统计: 26
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ZhangYue.list
+# LICENSE: 未声明许可证
+# 规则统计: 26
+# DOMAIN-SUFFIX: 26
 
 payload:
 - 'DOMAIN-SUFFIX,corp3g.cn'

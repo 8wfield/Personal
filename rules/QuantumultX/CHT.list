@@ -1,8 +1,13 @@
 # 规则名称: CHT
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/CHT.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/CHT.list
+# LICENSE: 未声明许可证
 # 规则统计: 15
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 14
 
 HOST,litvfreemobile-hichannel.cdn.hinet.net,CHT
 HOST-SUFFIX,apl-hamivideo.cdn.hinet.net,CHT

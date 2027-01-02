@@ -1,7 +1,13 @@
 # 规则名称: AppleCDN
-# 上游: https://raw.githubusercontent.com/Elysian-Realme/FuGfConfig/refs/heads/main/ConfigFile/Loon/Apple/cdn-domain.list
-# 规则统计: 36
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/Elysian-Realme/FuGfConfig/refs/heads/main/ConfigFile/Loon/Apple/cdn-domain.list
+# LICENSE: MIT
+# 规则统计: 36
+# DOMAIN: 20
+# DOMAIN-SUFFIX: 15
+# USER-AGENT: 1
 
 HOST,aod.itunes.apple.com,AppleCDN
 HOST,app-site-association.cdn-apple.com,AppleCDN

@@ -1,7 +1,13 @@
 # 规则名称: GlobalCloud
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/CCC-Global.list
-# 规则统计: 7694
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/CCC-Global.list
+# LICENSE: 未声明许可证
+# 规则统计: 7694
+# DOMAIN-SUFFIX: 59
+# IP-CIDR: 5258
+# IP-CIDR6: 2377
 
 payload:
 - 'DOMAIN-SUFFIX,1fhjlv1.oloadcdn.net'

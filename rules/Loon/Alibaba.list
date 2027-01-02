@@ -1,9 +1,17 @@
 # 规则名称: Alibaba
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Alibaba.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Alibaba.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # 规则统计: 1631
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 1478
+# IP-CIDR: 139
+# IP-CIDR6: 9
+# PROCESS-NAME: 1
 
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,api.alibabacloud.com

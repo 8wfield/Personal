@@ -1,7 +1,14 @@
 # 规则名称: AmazonPrimeVideo
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/AmazonPrimeVideo.list
-# 规则统计: 31
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/AmazonPrimeVideo.list
+# LICENSE: 未声明许可证
+# 规则统计: 31
+# DOMAIN: 11
+# DOMAIN-SUFFIX: 18
+# USER-AGENT: 2
+# PROCESS-NAME: 1
 
 DOMAIN,d1v5ir2lpwr8os.cloudfront.net
 DOMAIN,d22qjgkvxw22r6.cloudfront.net

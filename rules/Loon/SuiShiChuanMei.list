@@ -1,7 +1,11 @@
 # 规则名称: SuiShiChuanMei
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/SuiShiChuanMei.list
-# 规则统计: 14
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/SuiShiChuanMei.list
+# LICENSE: 未声明许可证
+# 规则统计: 14
+# DOMAIN-SUFFIX: 14
 
 DOMAIN-SUFFIX,91friend.com
 DOMAIN-SUFFIX,adsit.cn

@@ -1,8 +1,12 @@
 # 规则名称: DtDNS
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/DtDNS.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/DtDNS.list
+# LICENSE: 未声明许可证
 # 规则统计: 17
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN-SUFFIX: 17
 
 payload:
 - 'DOMAIN-SUFFIX,3d-game.com'

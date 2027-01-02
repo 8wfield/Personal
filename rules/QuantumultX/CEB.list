@@ -1,7 +1,11 @@
 # 规则名称: CEB
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/CEB.list
-# 规则统计: 15
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/CEB.list
+# LICENSE: 未声明许可证
+# 规则统计: 15
+# DOMAIN-SUFFIX: 15
 
 HOST-SUFFIX,cebbank.com,CEB
 HOST-SUFFIX,ceblease.com,CEB

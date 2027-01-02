@@ -1,7 +1,12 @@
 # 规则名称: BaiduCloud
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/CCC-CN/BaiduCCC.list
-# 规则统计: 141
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/CCC-CN/BaiduCCC.list
+# LICENSE: 未声明许可证
+# 规则统计: 141
+# IP-CIDR: 131
+# IP-CIDR6: 10
 
 IP-CIDR,104.193.88.0/24,no-resolve
 IP-CIDR,104.193.89.0/24,no-resolve

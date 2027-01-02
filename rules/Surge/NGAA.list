@@ -1,7 +1,11 @@
 # 规则名称: NGAA
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/NGAA.list
-# 规则统计: 29
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/NGAA.list
+# LICENSE: 未声明许可证
+# 规则统计: 29
+# DOMAIN-SUFFIX: 29
 
 DOMAIN-SUFFIX,chinagslb.cn
 DOMAIN-SUFFIX,chinagslb.com

@@ -1,4 +1,7 @@
 # 规则名称: China
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Mainland.list
 # 上游: https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/CN.list
@@ -7,8 +10,17 @@
 # 上游: https://ruleset.skk.moe/List/ip/china_ip.conf
 # 上游: https://ruleset.skk.moe/List/ip/domestic.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/domestic.conf
+# LICENSE: MIT; 未声明许可证; AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）; AGPL-3.0
 # 规则统计: 13632
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 115
+# DOMAIN-SUFFIX: 9599
+# DOMAIN-KEYWORD: 10
+# DOMAIN-WILDCARD: 2
+# DOMAIN-REGEX: 3
+# USER-AGENT: 31
+# IP-CIDR: 3867
+# IP-CIDR6: 4
+# GEOIP: 1
 
 no_resolve: true
 

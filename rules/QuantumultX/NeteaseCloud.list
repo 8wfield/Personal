@@ -1,7 +1,11 @@
 # 规则名称: NeteaseCloud
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/CCC-CN/NeteaseCCC.list
-# 规则统计: 106
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/CCC-CN/NeteaseCCC.list
+# LICENSE: 未声明许可证
+# 规则统计: 106
+# IP-CIDR: 106
 
 IP-CIDR,103.196.64.0/22,NeteaseCloud
 IP-CIDR,103.71.120.0/21,NeteaseCloud

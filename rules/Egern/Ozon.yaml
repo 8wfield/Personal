@@ -1,7 +1,12 @@
 # 规则名称: Ozon
-# 上游: https://github.com/v2fly/domain-list-community
-# 规则统计: 63
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 63
+# DOMAIN: 18
+# DOMAIN-SUFFIX: 45
 
 domain_set:
   - ad.ozone.ru

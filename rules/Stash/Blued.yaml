@@ -1,8 +1,12 @@
 # 规则名称: Blued
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Blued.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Blued.list
+# LICENSE: 未声明许可证
 # 规则统计: 32
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN-SUFFIX: 32
 
 payload:
 - 'DOMAIN-SUFFIX,bf99.com'

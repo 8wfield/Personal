@@ -1,8 +1,14 @@
 # 规则名称: AppleDirect
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Apple.list
 # 上游: https://ruleset.skk.moe/List/non_ip/apple_cn.conf
+# LICENSE: CC BY-SA 4.0; AGPL-3.0
 # 规则统计: 36
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 22
+# IP-CIDR: 10
 
 no_resolve: true
 

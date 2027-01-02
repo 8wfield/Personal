@@ -1,7 +1,11 @@
 # 规则名称: ChinaASN
-# 上游: https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list
-# 规则统计: 5076
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list
+# LICENSE: GPL-3.0
+# 规则统计: 5076
+# IP-ASN: 5076
 
 payload:
 - 'IP-ASN,10111 // Zeofast Network （现上海吉实信息技术有限公司）'

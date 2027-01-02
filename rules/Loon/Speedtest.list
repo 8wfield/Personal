@@ -1,10 +1,18 @@
 # 规则名称: Speedtest
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Speedtest.list
 # 上游: https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Speedtest.yaml
 # 上游: https://ruleset.skk.moe/List/domainset/speedtest.conf
+# LICENSE: MIT; 未声明许可证; AGPL-3.0
 # 规则统计: 3644
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 3511
+# DOMAIN-SUFFIX: 130
+# DOMAIN-KEYWORD: 1
+# DOMAIN-REGEX: 1
+# USER-AGENT: 1
 
 DOMAIN,1010.hkspeedtest.com
 DOMAIN,172673828273027382738738.de

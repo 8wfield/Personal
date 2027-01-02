@@ -1,7 +1,12 @@
 # 规则名称: MicrosoftDev
-# 上游: https://github.com/v2fly/domain-list-community
-# 规则统计: 80
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 80
+# DOMAIN: 22
+# DOMAIN-SUFFIX: 58
 
 payload:
 - 'DOMAIN,az764295.vo.msecnd.net'

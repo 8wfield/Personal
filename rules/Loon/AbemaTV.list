@@ -1,9 +1,15 @@
 # 规则名称: AbemaTV
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/AbemaTV.yaml
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AbemaTV.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/AbemaTV.list
+# LICENSE: CC BY-SA 4.0; 未声明许可证
 # 规则统计: 25
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN-SUFFIX: 23
+# DOMAIN-KEYWORD: 1
+# USER-AGENT: 1
 
 DOMAIN-KEYWORD,abematv.akamaized.net
 DOMAIN-SUFFIX,abema-tv.com

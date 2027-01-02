@@ -1,7 +1,12 @@
 # 规则名称: AWS
-# 上游: https://github.com/v2fly/domain-list-community
-# 规则统计: 80
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://github.com/v2fly/domain-list-community
+# LICENSE: MIT
+# 规则统计: 80
+# DOMAIN-SUFFIX: 77
+# DOMAIN-REGEX: 3
 
 DOMAIN-REGEX,.+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)$
 DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$

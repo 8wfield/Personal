@@ -1,7 +1,11 @@
 # 规则名称: Wikipedia
-# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Wikipedia.list
-# 规则统计: 12
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Wikipedia.list
+# LICENSE: CC BY-SA 4.0
+# 规则统计: 12
+# DOMAIN-SUFFIX: 12
 
 DOMAIN-SUFFIX,mediawiki.org
 DOMAIN-SUFFIX,wikibooks.org

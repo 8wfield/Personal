@@ -1,9 +1,13 @@
 # 规则名称: Huawei
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/HuaWei.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/HuaWei.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # 规则统计: 402
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN-SUFFIX: 402
 
 domain_suffix_set:
   - 26r9y.cn

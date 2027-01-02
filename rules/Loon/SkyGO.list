@@ -1,7 +1,13 @@
 # 规则名称: SkyGO
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/SkyGO.list
-# 规则统计: 17
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/SkyGO.list
+# LICENSE: 未声明许可证
+# 规则统计: 17
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 10
+# DOMAIN-KEYWORD: 3
 
 DOMAIN,7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com
 DOMAIN,clientstream.launchdarkly.com

@@ -1,12 +1,21 @@
 # 规则名称: Microsoft
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Microsoft.list
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Microsoft.yaml
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Microsoft.list
 # 上游: https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Microsoft.yaml
 # 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Microsoft.list
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # 规则统计: 943
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 99
+# DOMAIN-SUFFIX: 790
+# DOMAIN-KEYWORD: 49
+# DOMAIN-WILDCARD: 1
+# DOMAIN-REGEX: 1
+# USER-AGENT: 3
 
 DOMAIN,aurora-customization-usw2.lithium.com
 DOMAIN,az764295.vo.msecnd.net

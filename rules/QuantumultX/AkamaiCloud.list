@@ -1,7 +1,12 @@
 # 规则名称: AkamaiCloud
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/CCC-Global/Akamai.list
-# 规则统计: 357
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/CCC-Global/Akamai.list
+# LICENSE: 未声明许可证
+# 规则统计: 357
+# IP-CIDR: 207
+# IP-CIDR6: 150
 
 IP-CIDR,103.238.150.0/23,AkamaiCloud
 IP-CIDR,104.100.112.0/20,AkamaiCloud

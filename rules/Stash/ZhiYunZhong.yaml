@@ -1,7 +1,11 @@
 # 规则名称: ZhiYunZhong
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ZhiYunZhong.list
-# 规则统计: 8
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/ZhiYunZhong.list
+# LICENSE: 未声明许可证
+# 规则统计: 8
+# DOMAIN-SUFFIX: 8
 
 payload:
 - 'DOMAIN-SUFFIX,2taobao2jd.com'

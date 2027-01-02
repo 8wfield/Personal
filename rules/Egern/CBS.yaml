@@ -1,8 +1,15 @@
 # 规则名称: CBS
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/CBS.list
+# LICENSE: MIT; 未声明许可证
 # 规则统计: 40
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 4
+# DOMAIN-SUFFIX: 35
+# USER-AGENT: 1
+# PROCESS-NAME: 2
 
 domain_set:
   - cbsi.live.ott.irdeto.com

@@ -1,7 +1,12 @@
 # 规则名称: KuangShi
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/KuangShi.list
-# 规则统计: 26
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/KuangShi.list
+# LICENSE: 未声明许可证
+# 规则统计: 26
+# DOMAIN-SUFFIX: 23
+# IP-CIDR: 3
 
 no_resolve: true
 

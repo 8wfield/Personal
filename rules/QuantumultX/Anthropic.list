@@ -1,9 +1,19 @@
 # 规则名称: Anthropic
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/anthropic.list
 # 上游: https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/refs/heads/master/Anthropic.yaml
+# LICENSE: MIT; 未声明许可证
 # 规则统计: 47
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 9
+# DOMAIN-SUFFIX: 32
+# DOMAIN-KEYWORD: 3
+# IP-CIDR: 1
+# IP-CIDR6: 1
+# IP-ASN: 1
+# PROCESS-NAME: 5
 
 HOST,anthropic-com.ghost.io,Anthropic
 HOST,anthropic.auth0.com,Anthropic

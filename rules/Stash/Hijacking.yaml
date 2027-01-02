@@ -1,7 +1,13 @@
 # 规则名称: Hijacking
-# 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/Hijacking.list
-# 规则统计: 221
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/Hijacking.list
+# LICENSE: MIT
+# 规则统计: 221
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 177
+# IP-CIDR: 43
 
 payload:
 - 'DOMAIN,geo2.adobe.com'

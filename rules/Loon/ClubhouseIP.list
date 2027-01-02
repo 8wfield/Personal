@@ -1,7 +1,11 @@
 # 规则名称: ClubhouseIP
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://raw.githubusercontent.com/tengyuankoo/qx/main/Clubhouse_IP.list
 # 规则统计: 104
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 4
+# IP-CIDR: 100
 
 DOMAIN,ap-oversea-tls.agora.io
 DOMAIN,ap-oversea.agora.io

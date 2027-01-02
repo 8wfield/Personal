@@ -1,4 +1,7 @@
 # 规则名称: Lan
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list
 # 上游: https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/LAN.list
 # 上游: https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/lancidr.txt
@@ -7,8 +10,12 @@
 # 上游: https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/LAN.yaml
 # 上游: https://ruleset.skk.moe/List/ip/lan.conf
 # 上游: https://ruleset.skk.moe/List/non_ip/lan.conf
+# LICENSE: CC BY-SA 4.0; 未声明许可证; GPL-3.0; AGPL-3.0
 # 规则统计: 172
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 22
+# DOMAIN-SUFFIX: 136
+# IP-CIDR: 10
+# IP-CIDR6: 4
 
 payload:
 - 'DOMAIN,asusrouter.com'

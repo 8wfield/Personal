@@ -1,7 +1,11 @@
 # 规则名称: 56
-# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/56.list
-# 规则统计: 10
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/56.list
+# LICENSE: 未声明许可证
+# 规则统计: 10
+# DOMAIN-SUFFIX: 10
 
 HOST-SUFFIX,56.com,56
 HOST-SUFFIX,56img.com,56

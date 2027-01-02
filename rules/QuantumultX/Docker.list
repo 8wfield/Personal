@@ -1,9 +1,14 @@
 # 规则名称: Docker
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Docker.yaml
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Docker.list
+# LICENSE: MIT; 未声明许可证
 # 规则统计: 10
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 5
+# DOMAIN-SUFFIX: 5
 
 HOST,d1q6f0aelx0por.cloudfront.net,Docker
 HOST,d2wy8f7a9ursnm.cloudfront.net,Docker

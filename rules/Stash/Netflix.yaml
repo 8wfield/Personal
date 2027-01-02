@@ -1,4 +1,7 @@
 # 规则名称: Netflix
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
+# 更新时间：2027-01-02 18:04:21
 # 上游: https://github.com/v2fly/domain-list-community
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Netflix.yaml
 # 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Netflix.list
@@ -6,8 +9,17 @@
 # 上游: https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/Netflix.list
 # 上游: https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Netflix.list
 # 上游: https://raw.githubusercontent.com/QiuSimons/Netflix_IP/master/getflix.txt
+# LICENSE: MIT; CC BY-SA 4.0; 未声明许可证
 # 规则统计: 1352
-# 更新时间：2027-01-02 18:04:21
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 28
+# DOMAIN-KEYWORD: 4
+# DOMAIN-WILDCARD: 1
+# DOMAIN-REGEX: 4
+# USER-AGENT: 1
+# IP-CIDR: 1114
+# IP-CIDR6: 199
+# PROCESS-NAME: 1
 
 payload:
 - 'DOMAIN,netflix.com.edgesuite.net'

@@ -1,6 +1,10 @@
 # 规则名称: AppleNews
-# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AppleNews.list
-# 规则统计: 1
+# AUTHOR: 8wfield
+# REPO: https://github.com/8wfield/Personal
 # 更新时间：2027-01-02 18:04:21
+# 上游: https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/AppleNews.list
+# LICENSE: CC BY-SA 4.0
+# 规则统计: 1
+# DOMAIN: 1
 
 DOMAIN,gspe1-ssl.ls.apple.com
