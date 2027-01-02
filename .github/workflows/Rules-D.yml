@@ -50,6 +50,8 @@ jobs:
 
       - name: Build rules (Egern / Surge / Loon / QuantumultX / Stash)
         shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 - <<'PYEOF'
           import concurrent.futures as futures
@@ -99,18 +101,114 @@ jobs:
           # 行尾的 no-resolve 等标记，解析时先剥掉，输出时按平台再加
           TRAILING = re.compile(r"\s*,\s*(no-resolve|extended-matching|pre-matching)\s*$", re.I)
 
+          # 输出文件头里的作者/仓库信息
+          AUTHOR = "8wfield"
+          REPO = "https://github.com/8wfield/Personal"
+          # 各上游仓库许可证（文件头 LICENSE 行用，与 MultiClientProxyCore 审计表一致）
+          SOURCE_LICENSE = {"https://github.com/ACL4SSR/ACL4SSR": "CC BY-SA 4.0", "https://github.com/v2fly/domain-list-community": "MIT", "https://github.com/Loyalsoldier/surge-rules": "GPL-3.0", "https://github.com/Loyalsoldier/clash-rules": "GPL-3.0", "https://github.com/LM-Firefly/Rules": "未声明许可证", "https://github.com/sve1r/Rules-For-Quantumult-X": "MIT", "https://github.com/dler-io/Rules": "未声明许可证", "https://github.com/GeQ1an/Rules": "未声明许可证", "https://github.com/Hackl0us/SS-Rule-Snippet": "AGPL-3.0 / CC BY-NC-SA 4.0（声明冲突）", "https://github.com/VPSDance/ai-proxy-rules": "MIT", "https://github.com/AdguardTeam/AdGuardSDNSFilter": "GPL-3.0", "https://github.com/an0na/R": "未声明许可证", "https://github.com/NobyDa/Script": "GPL-3.0", "https://github.com/jinxinkai/clash-ai-rules": "未声明许可证", "https://github.com/Elysian-Realme/FuGfConfig": "MIT", "https://github.com/FQrabbit/SSTap-Rule": "Apache-2.0", "https://github.com/limbopro/Adblock4limbo": "MIT", "https://github.com/scomper/surge-list": "未声明许可证", "https://github.com/NobyDa/ND-AD": "MIT", "https://github.com/ttyyss2233/Tool": "未声明许可证", "https://github.com/LuzMasonj/Quantumult": "未声明许可证", "https://github.com/VirgilClyne/GetSomeFries": "GPL-3.0", "https://github.com/Hackl0us/GeoIP2-CN": "GPL-3.0", "https://github.com/misakaio/chnroutes2": "CC BY-SA 4.0", "https://github.com/tkzc11/QX-Rules": "未声明许可证", "https://github.com/QiuSimons/Netflix_IP": "未声明许可证", "https://github.com/tugepaopao/Image-Storage": "未声明许可证", "https://github.com/Semporia/Quantumult-X": "未声明许可证", "https://github.com/Mazetsz/ACL4SSR": "CC BY-SA 4.0", "https://github.com/JeffGu88/qx": "未声明许可证", "https://github.com/orsonleu/surge": "未声明许可证", "https://github.com/SukkaW/Surge": "AGPL-3.0", "https://core.telegram.org/resources/cidr.txt": "非代码数据（未附许可证声明）"}
+
+          def repo_key(url):
+              # 上游链接 -> 所属仓库，用于查许可证
+              if url.rstrip("/").endswith("v2fly/domain-list-community"):
+                  return "https://github.com/v2fly/domain-list-community"
+              m = re.match(r"https://raw\.githubusercontent\.com/([^/]+)/([^/]+)/", url)
+              if m:
+                  return f"https://github.com/{m.group(1)}/{m.group(2)}"
+              if "ruleset.skk.moe" in url:
+                  return "https://github.com/SukkaW/Surge"
+              if "adguardteam.github.io" in url:
+                  return "https://github.com/AdguardTeam/AdGuardSDNSFilter"
+              if "core.telegram.org" in url:
+                  return "https://core.telegram.org/resources/cidr.txt"
+              return url
+
           # 带重试的下载；失败返回 None，该源跳过不影响其他源
           def fetch(url, retries=3, timeout=45):
+              text, _ = fetch_full(url, retries, timeout)
+              return text
+
+          def fetch_full(url, retries=3, timeout=45):
+              # 返回 (正文, 响应头)；响应头用于取 Last-Modified 上游时间
               last = None
               for _ in range(retries):
                   try:
                       req = urllib.request.Request(url, headers=UA)
                       with urllib.request.urlopen(req, timeout=timeout) as resp:
-                          return resp.read().decode("utf-8", "replace")
+                          return resp.read().decode("utf-8", "replace"), resp.headers
                   except Exception as exc:
                       last = exc
               print(f"::warning::下载失败 {url} -> {last}", file=sys.stderr)
+              return None, None
+
+          # 上游文件头里的时间写法（UPDATED / date / 更新时间 / VER= 等）
+          TS_RULES = [
+              (re.compile(r"UPDATED\s*[:：]\s*(\d{4}-\d{2}-\d{2}[ T]\d{2}:\d{2}(?::\d{2})?)", re.I), "%Y-%m-%d %H:%M:%S"),
+              (re.compile(r"更新时间\s*[:：]\s*(\d{4}[/-]\d{2}[/-]\d{2}[ T]\d{2}:\d{2}(?::\d{2})?)"), "%Y-%m-%d %H:%M:%S"),
+              (re.compile(r"!?date\s*[=:：]\s*(\d{4}[/-]\d{2}[/-]\d{2}[ T]\d{2}:\d{2}(?::\d{2})?)", re.I), "%Y-%m-%d %H:%M:%S"),
+              (re.compile(r"VER\s*=\s*(\d{14})"), "%Y%m%d%H%M%S"),
+          ]
+
+          def upstream_time(text, headers):
+              # 优先文件头声明的时间，其次 HTTP Last-Modified；都没有返回 None
+              for raw in text.splitlines()[:40]:
+                  line = raw.strip()
+                  if line and not line.startswith("#"):
+                      break
+                  for pattern, fmt in TS_RULES:
+                      m = pattern.search(line)
+                      if not m:
+                          continue
+                      value = m.group(1).replace("/", "-").replace("T", " ")
+                      if fmt == "%Y%m%d%H%M%S":
+                          try:
+                              return dt.datetime.strptime(value, fmt)
+                          except ValueError:
+                              continue
+                      if len(value) == 16:
+                          value += ":00"
+                      try:
+                          return dt.datetime.strptime(value, "%Y-%m-%d %H:%M:%S")
+                      except ValueError:
+                          continue
+              lm = headers.get("Last-Modified") if headers else None
+              if lm:
+                  try:
+                      import email.utils
+                      return email.utils.parsedate_to_datetime(lm).astimezone(TZ).replace(tzinfo=None)
+                  except Exception:
+                      return None
               return None
+
+          _repo_time_cache = {}
+          def github_repo_time(url):
+              # 上游没声明时间时，用其仓库最近一次提交时间（带缓存，一仓库只查一次）
+              m = re.match(r"https://raw\.githubusercontent\.com/([^/]+)/([^/]+)/(.+)$", url)
+              if not m:
+                  return None
+              owner, repo, rest = m.group(1), m.group(2), m.group(3)
+              parts = rest.split("/")
+              ref = parts[2] if parts[0] == "refs" and len(parts) > 2 and parts[1] in ("heads", "tags") else parts[0]
+              key = f"{owner}/{repo}/{ref}"
+              if key not in _repo_time_cache:
+                  stamp = None
+                  try:
+                      headers = dict(UA)
+                      token = os.environ.get("GITHUB_TOKEN")
+                      if token:
+                          headers["Authorization"] = f"Bearer {token}"
+                      req = urllib.request.Request(
+                          f"https://api.github.com/repos/{owner}/{repo}/commits?sha={ref}&per_page=1",
+                          headers=headers)
+                      with urllib.request.urlopen(req, timeout=30) as resp:
+                          data = json.loads(resp.read().decode("utf-8", "replace"))
+                      if isinstance(data, list) and data and "commit" in data[0]:
+                          stamp = dt.datetime.fromisoformat(
+                              data[0]["commit"]["committer"]["date"].replace("Z", "+00:00")
+                          ).astimezone(TZ).replace(tzinfo=None)
+                  except Exception:
+                      stamp = None
+                  _repo_time_cache[key] = stamp
+              return _repo_time_cache[key]
 
           # 任意上游格式的一行 -> 统一模型 TYPE,value；不认的返回 None
           # 支持：Surge/Loon list、Clash/Stash YAML payload、QX HOST 前缀、
@@ -192,7 +290,7 @@ jobs:
           # 一组规则：遍历全部上游源抓取合并，set 去重后排序
           def collect(item):
               name, cfg = item
-              rules, used = set(), []
+              rules, used, newest = set(), [], None
               for url in cfg.get("providers", []):
                   if url.rstrip("/").endswith("v2fly/domain-list-community"):
                       got = dlc_rules(dlc_category(name))
@@ -200,20 +298,41 @@ jobs:
                           used.append(url)
                           rules.update(got)
                       continue
-                  text = fetch(url)
+                  text, headers = fetch_full(url)
                   if text is None:
                       continue
                   used.append(url)
+                  stamp = upstream_time(text, headers) or github_repo_time(url)
+                  if stamp and (newest is None or stamp > newest):
+                      newest = stamp
                   for raw in text.splitlines():
                       rule = normalize(raw)
                       if rule:
                           rules.add(rule)
-              return name, sorted(rules), used
+              return name, sorted(rules), used, newest
 
           # 每个输出文件的文件头：名称、上游来源、条数、更新时间
-          def header(name, count, stamp, srcs):
+          def header(name, count, stamp, srcs, rules=()):
+              # 文件头：名称/作者/仓库/更新时间/上游来源/许可证/分类型统计
+              licenses = []
+              for u in srcs:
+                  lic = SOURCE_LICENSE.get(repo_key(u))
+                  if lic and lic not in licenses:
+                      licenses.append(lic)
+              counts = {}
+              for r in rules:
+                  head = r.split(",", 1)[0]
+                  counts[head] = counts.get(head, 0) + 1
+              type_lines = "".join(f"# {t}: {counts[t]}\n" for t in
+                                   ["DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD",
+                                    "DOMAIN-REGEX", "USER-AGENT", "URL-REGEX", "IP-CIDR",
+                                    "IP-CIDR6", "IP-ASN", "GEOIP", "DEST-PORT", "PROTOCOL",
+                                    "PROCESS-NAME"] if counts.get(t))
               src = "".join(f"# 上游: {u}\n" for u in srcs)
-              return f"# 规则名称: {name}\n{src}# 规则统计: {count}\n# 更新时间：{stamp}\n\n"
+              lic_line = f"# LICENSE: {'; '.join(licenses)}\n" if licenses else ""
+              return (f"# 规则名称: {name}\n# AUTHOR: {AUTHOR}\n# REPO: {REPO}\n"
+                      f"# 更新时间：{stamp}\n{src}{lic_line}"
+                      f"# 规则统计: {count}\n{type_lines}\n")
 
           # 正文没变时沿用旧更新时间，避免每跑一次全仓库文件都变
           def existing_stamp(path, body):
@@ -227,8 +346,8 @@ jobs:
               return m.group(1).strip() if old.split("\n\n", 1)[-1].strip() == body.strip() else None
 
           # 写文件；内容与旧文件一致则跳过（不产生无意义提交）
-          def write(path, name, body, count, stamp, srcs):
-              content = header(name, count, existing_stamp(path, body) or stamp, srcs) + body
+          def write(path, name, body, count, stamp, srcs, rules=()):
+              content = header(name, count, existing_stamp(path, body) or stamp, srcs, rules) + body
               try:
                   if open(path, encoding="utf-8").read() == content:
                       return count
@@ -259,14 +378,14 @@ jobs:
                                 for v in values]
                       lines.append("")
                   counts["Egern"] = write(f"{DIRS['Egern']}/{name}.yaml", name,
-                                          "\n".join(lines).rstrip() + "\n", total, stamp, srcs)
+                                          "\n".join(lines).rstrip() + "\n", total, stamp, srcs, rules)
               # Surge / Loon：TYPE,value，IP 类带 no-resolve TYPE,value[,no-resolve]
               for platform in ("Surge", "Loon"):
                   out = [r + (",no-resolve" if r.split(",", 1)[0] in IP_TYPES else "")
                          for r in rules if not r.startswith("PROCESS-NAME,")]
                   if out:
                       counts[platform] = write(f"{DIRS[platform]}/{name}.list", name,
-                                               "\n".join(out) + "\n", len(out), stamp, srcs)
+                                               "\n".join(out) + "\n", len(out), stamp, srcs, rules)
               # QuantumultX：HOST 前缀，第三段策略名用规则名占位，导入后自行改 HOST,value,策略名
               out = []
               for rule in rules:
@@ -275,12 +394,12 @@ jobs:
                       out.append(f"{QX_EMIT.get(head, head)},{value},{name}")
               if out:
                   counts["QuantumultX"] = write(f"{DIRS['QuantumultX']}/{name}.list", name,
-                                                "\n".join(out) + "\n", len(out), stamp, srcs)
+                                                "\n".join(out) + "\n", len(out), stamp, srcs, rules)
               # Stash：classical payload YAML classical payload YAML
               out = [f"- '{r}'" for r in rules if not r.startswith("PROCESS-NAME,")]
               if out:
                   counts["Stash"] = write(f"{DIRS['Stash']}/{name}.yaml", name,
-                                          "payload:\n" + "\n".join(out) + "\n", len(out), stamp, srcs)
+                                          "payload:\n" + "\n".join(out) + "\n", len(out), stamp, srcs, rules)
               return counts
 
           # 主流程：拉种子表 -> 并发抓全部规则组 -> 五平台输出
@@ -298,11 +417,12 @@ jobs:
               with futures.ThreadPoolExecutor(max_workers=workers) as pool:
                   results = list(pool.map(collect, seed.items()))
               ok, empty = 0, []
-              for name, rules, srcs in sorted(results):
+              for name, rules, srcs, newest in sorted(results):
                   if not rules:
                       empty.append(name)
                       continue
-                  emit_all(name, rules, stamp, srcs)
+                  # 更新时间沿用上游原文件的时间（多源取最新）；上游都没声明才用本次运行时间
+                  emit_all(name, rules, newest.strftime("%Y-%m-%d %H:%M:%S") if newest else stamp, srcs)
                   ok += 1
               print(f"完成: {ok}/{len(seed)} 组规则 x 5 平台")
               if empty:
