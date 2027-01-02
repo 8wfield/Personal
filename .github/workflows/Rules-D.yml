@@ -1,0 +1,337 @@
+# ============================================================
+# 上游分流规则同步（五平台）
+# 作用：拉取 MultiClientProxyCore 种子表中的全部规则组，
+#       每组从多个上游源抓取、合并去重，生成五平台格式：
+#         rules/Egern/*.yaml        分组集合（domain_suffix_set 等）
+#         rules/Surge/*.list        TYPE,value[,no-resolve]
+#         rules/Loon/*.list         TYPE,value[,no-resolve]
+#         rules/QuantumultX/*.list  HOST,value,策略名
+#         rules/Stash/*.yaml        classical payload
+# 触发：每 8 小时自动跑一次，也可在 Actions 页面手动触发。
+# 说明：只有分流规则，不含图标/README；种子表每次拉最新版，
+#       上游新增规则组会自动包含，无需改本文件。
+# ============================================================
+name: 上游规则同步
+
+on:
+  schedule:
+    # 每 8 小时跑一次（UTC 0/8/16 点）
+    - cron: '0 */8 * * *'
+  workflow_dispatch:
+
+# 同一分支同时只跑一个，避免两次提交互相覆盖
+concurrency:
+  group: rules-sync-${{ github.ref }}
+  cancel-in-progress: false
+
+# 需要写权限把生成结果提交回仓库
+permissions:
+  contents: write
+
+env:
+  TZ: Asia/Shanghai
+  RULE_WORKERS: '16'  # 并发抓取上游的线程数
+
+jobs:
+  build:
+    name: 拉取合并五平台分流规则
+    runs-on: ubuntu-latest
+    timeout-minutes: 90  # 全量 1184 组抓取的上限，防卡死
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1  # 只拉最新一层，够用且快
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build rules (Egern / Surge / Loon / QuantumultX / Stash)
+        shell: bash
+        run: |
+          python3 - <<'PYEOF'
+          import concurrent.futures as futures
+          import datetime as dt
+          import json
+          import os
+          import re
+          import sys
+          import urllib.request
+
+          # 文件头更新时间用北京时间
+          TZ = dt.timezone(dt.timedelta(hours=8))
+          # Sukka 规则里的水印域名，混入时剔除
+          WATERMARK = "7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe"
+          # 部分上游对默认 UA 返回 403，伪装成 Safari
+          UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                              "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"}
+          # 种子表：MultiClientProxyCore 的全部规则组（每组挂多个上游源），每次运行拉最新版
+          SEED_URL = "https://raw.githubusercontent.com/Valiumlove/MultiClientProxyCore/main/config/providers.json"
+          DLC_BASE = "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/"
+          DLC_TREE = "https://api.github.com/repos/v2fly/domain-list-community/git/trees/master?recursive=1"
+          # 规则名与 v2fly DLC 分类文件名对不上的，手动映射
+          DLC_OVERRIDES = {"360": "qihoo360", "AppleTV": "apple-tvplus", "BaiShanYunKeJi": "baishancloud", "Bootcss": "bootcdn", "ChineseAcademyOfSciences": "cas", "Copilot": "github-copilot", "Epic": "epicgames", "GaoDe": "amap", "GlobalAI": "category-ai-!cn", "JingDong": "jd", "KakaoTalk": "kakao", "KugouKuwo": "kugou", "LeTV": "le", "NTPService": "category-ntp", "QiNiuYun": "qiniu", "Scholar": "category-scholar-!cn", "ShiJiChaoXing": "chaoxing", "TaiheMusic": "taihe", "TigerFintech": "itiger", "WangSuKeJi": "wangsu", "WanMeiShiJie": "wanmei", "XieCheng": "ctrip", "China": "geolocation-cn", "Game": "category-games", "Developer": "category-dev", "BiliBiliGame": "bilibili-game", "ByteDanceAI": "bytedance-ai-!cn", "CSPAN": "c-span", "CityUHK": "cityu-hk", "DoH": "category-doh", "ECommerce": "category-ecommerce", "Gemini": "google-gemini", "GoogleDeepMind": "google-deepmind", "JetBrainsAI": "jetbrains-ai", "NICru": "nic-ru", "NPM": "npmjs", "Showtime": "showtimeanytime", "SingTaoNews": "singtaonewscorp", "VoIP": "category-voip", "WholeFoods": "wholefoodsmarket", "ChinaGame": "category-games-cn", "GlobalGame": "category-games-!cn", "GlobalCDN": "category-cdn-!cn", "AndroidDownload": "category-android-app-download", "PasswordManager": "category-password-management", "Grok": "xai", "SocialMediaGlobal": "category-social-media-!cn", "URLShortener": "shorturl"}
+
+          # 五平台输出目录
+          DIRS = {"Egern": "rules/Egern", "Surge": "rules/Surge", "Loon": "rules/Loon",
+                  "QuantumultX": "rules/QuantumultX", "Stash": "rules/Stash"}
+          # QX 类型名 <-> 统一模型类型名
+          QX_MAP = {"HOST": "DOMAIN", "HOST-SUFFIX": "DOMAIN-SUFFIX", "HOST-KEYWORD": "DOMAIN-KEYWORD",
+                    "HOST-WILDCARD": "DOMAIN-WILDCARD", "IP6-CIDR": "IP-CIDR6"}
+          QX_EMIT = {v: k for k, v in QX_MAP.items()}
+          # 统一模型认得的规则类型，其余行丢弃
+          KNOWN = {"DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "DOMAIN-WILDCARD", "DOMAIN-REGEX",
+                   "IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP", "USER-AGENT", "URL-REGEX",
+                   "DEST-PORT", "PROTOCOL", "PROCESS-NAME"}
+          # 统一模型类型 -> Egern 集合名
+          EGERN_MAP = [("DOMAIN", "domain_set"), ("DOMAIN-SUFFIX", "domain_suffix_set"),
+              ("DOMAIN-KEYWORD", "domain_keyword_set"), ("DOMAIN-REGEX", "domain_regex_set"),
+              ("DOMAIN-WILDCARD", "domain_wildcard_set"), ("IP-CIDR", "ip_cidr_set"),
+              ("IP-CIDR6", "ip_cidr6_set"), ("GEOIP", "geoip_set"), ("USER-AGENT", "user_agent_set"),
+              ("URL-REGEX", "url_regex_set"), ("IP-ASN", "asn_set"), ("DEST-PORT", "dest_port_set"),
+              ("PROTOCOL", "protocol_set")]
+          # Egern 里这些类型的值要加单引号（正则/UA 含特殊字符）
+          QUOTED = {"DOMAIN-REGEX", "USER-AGENT", "URL-REGEX", "IP-ASN"}
+          # IP 类规则在 Surge/Loon 里要带 no-resolve，Egern 里开 no_resolve
+          IP_TYPES = ("IP-CIDR", "IP-CIDR6", "IP-ASN")
+          # 行尾的 no-resolve 等标记，解析时先剥掉，输出时按平台再加
+          TRAILING = re.compile(r"\s*,\s*(no-resolve|extended-matching|pre-matching)\s*$", re.I)
+
+          # 带重试的下载；失败返回 None，该源跳过不影响其他源
+          def fetch(url, retries=3, timeout=45):
+              last = None
+              for _ in range(retries):
+                  try:
+                      req = urllib.request.Request(url, headers=UA)
+                      with urllib.request.urlopen(req, timeout=timeout) as resp:
+                          return resp.read().decode("utf-8", "replace")
+                  except Exception as exc:
+                      last = exc
+              print(f"::warning::下载失败 {url} -> {last}", file=sys.stderr)
+              return None
+
+          # 任意上游格式的一行 -> 统一模型 TYPE,value；不认的返回 None
+          # 支持：Surge/Loon list、Clash/Stash YAML payload、QX HOST 前缀、
+          #       Sukka domainset（+.后缀）、AdGuard（||域名^）、纯域名行
+          def normalize(line):
+              line = line.strip().strip("'\"")
+              if not line or line.startswith(("#", ";", "//", "payload:")):
+                  return None
+              if line.startswith("- "):
+                  line = line[2:].strip().strip("'\"")
+              line = TRAILING.sub("", line)
+              m = re.match(r"^\|\|([a-zA-Z0-9.*-]+)\^", line)  # AdGuard ||domain^
+              if m:
+                  return f"DOMAIN-SUFFIX,{m.group(1).lower()}"
+              if line.startswith("+."):
+                  return f"DOMAIN-SUFFIX,{line[2:].lower()}"
+              if line.startswith(".") and "," not in line:
+                  return f"DOMAIN-SUFFIX,{line[1:].lower()}"
+              if "," not in line:
+                  if re.fullmatch(r"[a-zA-Z0-9.*-]+(\.[a-zA-Z0-9-]+)+", line):
+                      return f"{'DOMAIN-WILDCARD' if '*' in line else 'DOMAIN'},{line.lower()}"
+                  return None
+              parts = [p.strip() for p in line.split(",")]
+              head = QX_MAP.get(parts[0].upper(), parts[0].upper())
+              if head not in KNOWN or len(parts) < 2 or not parts[1] or WATERMARK in parts[1]:
+                  return None
+              value = parts[1].lower() if head.startswith("DOMAIN") and head != "DOMAIN-REGEX" else parts[1]
+              return f"{head},{value}"
+
+          # v2fly DLC 分类文件清单（只拉一次，缓存）
+          _dlc_files = None
+          # 规则名 -> DLC 分类文件名：先查手动映射，再按命名规律猜
+          def dlc_category(name):
+              global _dlc_files
+              if _dlc_files is None:
+                  text = fetch(DLC_TREE)
+                  tree = json.loads(text)["tree"] if text else []
+                  _dlc_files = {x["path"][5:] for x in tree
+                                if x["path"].startswith("data/") and x["type"] == "blob"}
+              if DLC_OVERRIDES.get(name) in _dlc_files:
+                  return DLC_OVERRIDES[name]
+              kebab = re.sub(r"([A-Z]+)([A-Z][a-z])", r"\1-\2",
+                             re.sub(r"([a-z0-9])([A-Z])", r"\1-\2", name)).lower()
+              for cand in [name.lower(), kebab, f"category-{kebab}", f"category-{kebab}s",
+                           f"geolocation-{kebab}"]:
+                  if cand in _dlc_files:
+                      return cand
+              return None
+
+          # 抓 DLC 分类并转统一模型；include: 递归展开，seen 防循环引用
+          def dlc_rules(cat, seen=None):
+              seen = seen or set()
+              if not cat or cat in seen:
+                  return []
+              seen.add(cat)
+              text = fetch(DLC_BASE + cat, retries=1)
+              if not text:
+                  return []
+              out = []
+              for raw in text.splitlines():
+                  line = raw.split("#")[0].strip()
+                  if not line:
+                      continue
+                  head = line.split()[0]
+                  if head.startswith("include:"):
+                      out += dlc_rules(head[8:], seen)
+                  elif head.startswith("full:"):
+                      out.append(f"DOMAIN,{head[5:].lower()}")
+                  elif head.startswith("keyword:"):
+                      out.append(f"DOMAIN-KEYWORD,{head[8:].lower()}")
+                  elif head.startswith("regexp:"):
+                      out.append(f"DOMAIN-REGEX,{head[7:]}")
+                  elif head.startswith("domain:"):
+                      out.append(f"DOMAIN-SUFFIX,{head[7:].lower()}")
+                  else:
+                      out.append(f"DOMAIN-SUFFIX,{head.lower()}")
+              return out
+
+          # 一组规则：遍历全部上游源抓取合并，set 去重后排序
+          def collect(item):
+              name, cfg = item
+              rules, used = set(), []
+              for url in cfg.get("providers", []):
+                  if url.rstrip("/").endswith("v2fly/domain-list-community"):
+                      got = dlc_rules(dlc_category(name))
+                      if got:
+                          used.append(url)
+                          rules.update(got)
+                      continue
+                  text = fetch(url)
+                  if text is None:
+                      continue
+                  used.append(url)
+                  for raw in text.splitlines():
+                      rule = normalize(raw)
+                      if rule:
+                          rules.add(rule)
+              return name, sorted(rules), used
+
+          # 每个输出文件的文件头：名称、上游来源、条数、更新时间
+          def header(name, count, stamp, srcs):
+              src = "".join(f"# 上游: {u}\n" for u in srcs)
+              return f"# 规则名称: {name}\n{src}# 规则统计: {count}\n# 更新时间：{stamp}\n\n"
+
+          # 正文没变时沿用旧更新时间，避免每跑一次全仓库文件都变
+          def existing_stamp(path, body):
+              try:
+                  old = open(path, encoding="utf-8").read()
+              except OSError:
+                  return None
+              m = re.search(r"^# 更新时间：(.+)$", old, re.M)
+              if not m or "\n\n" not in old:
+                  return None
+              return m.group(1).strip() if old.split("\n\n", 1)[-1].strip() == body.strip() else None
+
+          # 写文件；内容与旧文件一致则跳过（不产生无意义提交）
+          def write(path, name, body, count, stamp, srcs):
+              content = header(name, count, existing_stamp(path, body) or stamp, srcs) + body
+              try:
+                  if open(path, encoding="utf-8").read() == content:
+                      return count
+              except OSError:
+                  pass
+              with open(path, "w", encoding="utf-8") as fh:
+                  fh.write(content)
+              return count
+
+          # 同一组规则按五平台格式各写一份
+          def emit_all(name, rules, stamp, srcs):
+              counts = {}
+              # Egern：分组集合 YAML 分组集合 YAML
+              buckets = {k: [] for k, _ in EGERN_MAP}
+              for rule in rules:
+                  head, value = rule.split(",", 1)
+                  if head in buckets:
+                      buckets[head].append(value.strip())
+              total = sum(len(v) for v in buckets.values())
+              if total:
+                  lines = ["no_resolve: true", ""] if any(buckets[t] for t in IP_TYPES) else []
+                  for head, key in EGERN_MAP:
+                      values = sorted(set(buckets[head]))
+                      if not values:
+                          continue
+                      lines.append(f"{key}:")
+                      lines += ["  - '%s'" % v.replace("'", "''") if head in QUOTED else f"  - {v}"
+                                for v in values]
+                      lines.append("")
+                  counts["Egern"] = write(f"{DIRS['Egern']}/{name}.yaml", name,
+                                          "\n".join(lines).rstrip() + "\n", total, stamp, srcs)
+              # Surge / Loon：TYPE,value，IP 类带 no-resolve TYPE,value[,no-resolve]
+              for platform in ("Surge", "Loon"):
+                  out = [r + (",no-resolve" if r.split(",", 1)[0] in IP_TYPES else "")
+                         for r in rules if not r.startswith("PROCESS-NAME,")]
+                  if out:
+                      counts[platform] = write(f"{DIRS[platform]}/{name}.list", name,
+                                               "\n".join(out) + "\n", len(out), stamp, srcs)
+              # QuantumultX：HOST 前缀，第三段策略名用规则名占位，导入后自行改 HOST,value,策略名
+              out = []
+              for rule in rules:
+                  head, value = rule.split(",", 1)
+                  if head != "PROCESS-NAME":
+                      out.append(f"{QX_EMIT.get(head, head)},{value},{name}")
+              if out:
+                  counts["QuantumultX"] = write(f"{DIRS['QuantumultX']}/{name}.list", name,
+                                                "\n".join(out) + "\n", len(out), stamp, srcs)
+              # Stash：classical payload YAML classical payload YAML
+              out = [f"- '{r}'" for r in rules if not r.startswith("PROCESS-NAME,")]
+              if out:
+                  counts["Stash"] = write(f"{DIRS['Stash']}/{name}.yaml", name,
+                                          "payload:\n" + "\n".join(out) + "\n", len(out), stamp, srcs)
+              return counts
+
+          # 主流程：拉种子表 -> 并发抓全部规则组 -> 五平台输出
+          def main():
+              seed_text = fetch(SEED_URL)
+              if not seed_text:
+                  print("::error::种子表拉取失败", file=sys.stderr)
+                  sys.exit(1)
+              seed = json.loads(seed_text)
+              print(f"种子表: {len(seed)} 组规则")
+              for d in DIRS.values():
+                  os.makedirs(d, exist_ok=True)
+              stamp = dt.datetime.now(TZ).strftime("%Y-%m-%d %H:%M:%S")
+              workers = int(os.environ.get("RULE_WORKERS", "16"))
+              with futures.ThreadPoolExecutor(max_workers=workers) as pool:
+                  results = list(pool.map(collect, seed.items()))
+              ok, empty = 0, []
+              for name, rules, srcs in sorted(results):
+                  if not rules:
+                      empty.append(name)
+                      continue
+                  emit_all(name, rules, stamp, srcs)
+                  ok += 1
+              print(f"完成: {ok}/{len(seed)} 组规则 x 5 平台")
+              if empty:
+                  print(f"::warning::空规则组 {len(empty)}: {', '.join(empty[:20])}")
+
+          if __name__ == "__main__":
+              main()
+          PYEOF
+
+      # 有变化才提交推送；推送冲突时 rebase 后重试，最多 3 次
+      - name: Commit changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "没有变化，跳过提交"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: 同步上游规则 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            if git push; then
+              echo "推送成功"
+              exit 0
+            fi
+            git pull --rebase --autostash || true
+            sleep 5
+          done
+          echo "推送失败" >&2
+          exit 1
